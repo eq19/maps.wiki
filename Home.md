@@ -162,7 +162,7 @@ With the _MEC30_ one is now able to determine the distribution of primes in a gi
 
 ```note
 ***Euler's identity*** is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula 
-e<sup>ix</sup> = cos x + i sin x when evaluated for x = π. Euler's identity is considered to be an exemplar of mathematical beauty as it shows a profound connection between the most fundamental numbers in mathematics _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
+e^ix = cos x + i sin x when evaluated for x = π. Euler's identity is considered to be an exemplar of mathematical beauty as it shows a profound connection between the most fundamental numbers in mathematics _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
 [![image](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
