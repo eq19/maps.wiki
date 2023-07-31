@@ -150,7 +150,7 @@ This scale shows that the Mathematical Elementary Cell 30 (***MEC30***) standard
 
 [![Euler's identity](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
 
-Both assumptions assume a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15***. With the _MEC30_ one is now able to determine the distribution of primes in a given number space. So that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). This finaly bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+Both assumptions assume a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15***. With the _MEC30_ one is now able to determine the distribution of primes in a given number space. This finaly bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
 
 ```note
 ***Euler's identity*** is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula 
@@ -159,7 +159,7 @@ e^ix = cos x + i sin x when evaluated for x = π. _([Wikipedia](https://en.wikip
 
 [![image](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
 
-The finiteness position of middle zero axis = 15 by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857)_. 
+The finiteness position of middle zero axis = 15 by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/).. 
 
 ```tip
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
