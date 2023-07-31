@@ -150,21 +150,21 @@ This scale shows that the Mathematical Elementary Cell 30 (***MEC30***) standard
 
 [![Euler's identity](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
 
-Both assumptions assume a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15***. The finiteness position of middle zero axis = 15 by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857)_. 
-
-```tip
-Euler's identity is often cited as an example of deep mathematical beauty. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
-```
-
-[![image](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)](/identition).
-
-With the _MEC30_ one is now able to determine the distribution of primes in a given number space. So that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). This finaly bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+Both assumptions assume a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15***. With the _MEC30_ one is now able to determine the distribution of primes in a given number space. So that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). This finaly bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
 
 ```note
 ***Euler's identity*** is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula 
-e^ix = cos x + i sin x when evaluated for x = π. Euler's identity is considered to be an exemplar of mathematical beauty as it shows a profound connection between the most fundamental numbers in mathematics _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
+e^ix = cos x + i sin x when evaluated for x = π. _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
 [![image](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
+
+The finiteness position of middle zero axis = 15 by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857)_. 
+
+```tip
+Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
+```
+
+[![image](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)](/identition).
 
 Nothing is going to be easy about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
