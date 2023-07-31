@@ -1,6 +1,3 @@
----
-sort: 19
----
 # [Prime Identity](https://eq19.com/)
 
 By this part we are going to compile all topic we have discussed. Here we would like to explain the way we take on getting the arithmetic expresion of prime distribution to get an ***individual unit expression (identity)*** such as a taxicab number below.
