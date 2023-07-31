@@ -9,7 +9,7 @@
 
 {% include list.liquid all=true %}
 
-By prime hexagon we can see that seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
+By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
 
 ![image](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)
 
