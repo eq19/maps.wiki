@@ -33,7 +33,7 @@ Let's assume that the variable is originated the main of (2,60.40) and three ins
 
 The further mappimg of Scheme-33 out of the twelve (12) flows (A: to W:) is shown per ***Scheme-34*** below where it consist of bilteral 2x24=48 in pairs as been mentioned before. So the total will be 96 primes.
 
-```
+```scss
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
@@ -56,7 +56,7 @@ Since ***100^100=10^200*** and ***10000/200=50*** then the whole object tensors 
 
 So by the primes level then the tensor of 1's and 17's cells would form a multilinear relationship of ***π(π(10000))-Δ1=200***. Those objects of this Scheme-34 goes to _[Scheme-33](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-entrance-md)_ excatly on the highest operator of ***3^3=27*** via 68+1=50+19=60+9=69 objects.  
  
-```
+```scss
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 

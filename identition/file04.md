@@ -11,7 +11,7 @@ The process is carried out based on a combination of the numbers 2 and 3 by mult
 
 >19² can be written as the sum of three (3) consecutive squared triangular numbers 6²+10²+ 15²
 
-```
+```scss
 --+-----+-----
  1 | 1   |{15}
 ---+-----+-----
@@ -31,7 +31,7 @@ By our mapping the prime seven (7) is forming the prime pair of (5,7) with the p
 
 ***out (product) = in (joint) x out (last) = (1 + 5) x 19 = 6 x 19 = 114***
 
-```
+```scss
 $True Prime Pairs:
  (5,7), (11,13), (17,19)
  
@@ -59,7 +59,7 @@ By a DNA their tensor can be seen on hydrogen bonding where the form ***96 of A,
 
 This pairs is formed by the movement from the 17's and 11's and then precissely [landed on 5's](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-runner-md) explained before. So they have somethig to do with the anti paralel behaviour of Scheme-53 and Scheme-35 on a chromosom.
 
-```
+```scss
                 largest part=21 → 11+13+12=36 →| MEC30
                         ↓                      |
 ---+-----+-----+-----+-----+                   |
@@ -92,7 +92,7 @@ Note:
 By toucning the bilateral way of ***96+2=98*** we came to following tabulation. This is further compromizing between the prime five (5) and the prime seven (7) represent the segregation inside the first pair (5, 7). So it shows the tensor of twelve (12) numbers. 
  
 
-```liquid
+```scss
 
   #8 |----------- 5® --------|------------ 7® --------------|
      |  1  |---------------- 77 = 4² + 5² + 6² -------------|
@@ -114,7 +114,7 @@ By toucning the bilateral way of ***96+2=98*** we came to following tabulation. 
 
 So by defining the pattern of each individual numbers with the basic rule that the 19 is _[regenerated](https://gist.github.com/eq19/f21abd90f8d471390aad23d6ecc90d6d)_ out of 18 while the 7 is the _[recollection](https://gist.github.com/eq19/f1af4317b619154719546e615aaa2155)_ out of 6 and comparing with the _[Gann Chart](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-lexer-md)_ finaly we found how they look like.
 
-```
+```scss
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 

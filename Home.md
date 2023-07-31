@@ -10,7 +10,7 @@ These three (3) number are [twin primes](https://en.wikipedia.org/wiki/Twin_prim
 
 >The smallest square number expressible as the sum of **four (4) consecutive primes** in two ways (5 + 7 + 11 + 13 and 17 + 19) which are also **two (2) couples** of prime twins! _([Prime Curios!](https://en.wikipedia.org/wiki/1729_(number)](https://primes.utm.edu/curios/page.php?number_id=270)))_.
 
-```
+```scss
 $True Prime Pairs:
  (5,7), (11,13), (17,19)
  
@@ -34,7 +34,7 @@ Thus in short this is all about the method that we called as the ***[19 vs 18 Sc
 
 ***Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)***
 
-```
+```scss
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
  

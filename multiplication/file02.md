@@ -19,7 +19,7 @@ Herewith we would like to introduce something similar which is an existence of p
 
 By the primes numbers it could be stated that the power of this first prime is still much bigger than the power of the other primes is combined all together. Such of conclution is made since the [first presentation](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-implementation) ot our mapping system.
 
-```
+```scss
 Direction:
 - The initial of 168 & 329 brings the 102 as 100+2 to π(π(10000))-1=200 or 100 x 2.
 - Then the 289 lets this 100x2 to 100² so it brings 100 to 10000 by the power of 2.
@@ -37,7 +37,7 @@ Let's observe a living creature such as the objects of each human chromosomes. S
 
 This is actually the movement of the power of prime ***71 to 43*** while the form (29,30,31,32) and (33,34,35,36) act as the interface as per ***Scheme-33*** below. See how it makes an affect to the π(10) in relation with the 1's cell that consist of 31+37 or 68. The first of π(10) will work in conjuntion with (Δ1) which equivalent to 19. Same behaviour as the second that brings 19x2 or 38.  
 
-```
+```scss
 The Prime Recycling ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...**infinity**
 ----------------------+-----+-----+-----+                                    ---
