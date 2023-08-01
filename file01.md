@@ -26,10 +26,10 @@ So basically  there is a power transformation between an addition of 3 and 4 to 
  main|  -  |  9  | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
 -----+-----|-----+---+---+---+---+---+---+---+----+----+----+
                Δ | Δ             |                       Δ  |   Δ
-              Φ17|Φ29            |                     96-99|  200
-                 |--- A,T,G,C ---|                          |   └── 30
-                 Δ    2x2 = 4x   |-------  2x3 = 6x  -------|   └── 70
-                {98}                                        |   └── 100
+              Φ17|Φ29            |                     96-99|  168
+                 |--- A,T,G,C ---|                          |   └── 13
+                 Δ    2x2 = 4x   |-------  2x3 = 6x  -------|   └── 77
+                {98}                                        |   └── 78
 ```
 
 Therefore the 12 will consist of 11 groups runner and 1 profile of the transformation. We collect them in [18 gists](https://gist.github.com/eq19) as below.
