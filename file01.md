@@ -15,7 +15,7 @@ By prime hexagon we can see that the number seven (7), hold the power to make th
 
 So basically  there is a power transformation between an addition of 3 and 4 to 7 in to their multiplication in to 12 where this 7 will be treated as one of their member.
 
-```scss
+```
   #8 |----------- 5® --------|------------ 7® --------------|
      |  1  |---------------- 77 = 4² + 5² + 6² -------------|
 -----+-----|-----+---+---+---+---+---+---+---+----+----+----+
