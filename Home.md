@@ -163,7 +163,7 @@ The finiteness position of middle zero axis = 15 by the said _MEC30_ opens up th
 
 [![image](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)](/identition).
 
-See that there is a conversion of addition to multiplication objects which may lead to the (11) dimensions of string theory. This distribution is used as our project structure as you can see on the left sidebar (Please change to desktop view if you are on mobile device).
+See that there is a conversion of addition to multiplication objects which may lead to the (11) dimensions of string theory. This distribution is used as our project structure as you can see on the left sidebar. (Please change to desktop view if you are on mobile device).
 
 ```tip
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
