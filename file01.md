@@ -144,7 +144,11 @@ Gists are actually Git repositories, which means that you can fork or clone any 
 
 rm -rf /tmp/workdir
 
-gh repo clone https://github.com/eq19/eq19.github.io.wiki.git /tmp/workdir
+WIKI=https://github.com/${OWNER}/$1.wiki.git
+BASE=https://github.com/eq19/eq19.github.io.wiki.git
+
+git ls-remote ${WIKI} > /dev/null 2>&1
+git clone $([[ "$?" == 0 ]] && echo $WIKI || echo $BASE) /tmp/workdir
 mv -f /tmp/workdir/Home.md /tmp/workdir/README.md
 
 gh gist clone 0ce5848f7ad62dc46dedfaa430069857 /tmp/workdir/addition
@@ -175,7 +179,6 @@ gh gist clone e84a0961dc7636c01d5953d19d65e30a /tmp/workdir/exponentiation/folde
 gh gist clone e9832026b5b78f694e4ad22c3eb6c3ef /tmp/workdir/exponentiation/folder18
 
 find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
-
 ```
 
 ## Orbital Transformation
