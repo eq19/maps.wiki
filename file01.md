@@ -13,25 +13,6 @@ By prime hexagon we can see that the number seven (7), hold the power to make th
 
 ![image](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)
 
-So basically  there is a power transformation between an addition of 3 and 4 to 7 in to their multiplication in to 12 where this 7 will be treated as one of their member.
-
-```
-  #8 |----------- 5® --------|------------ 7® --------------|
-     |  1  |---------------- 77 = 4² + 5² + 6² -------------|
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
- repo| {1} | {2} | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77=11x7
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
- user|  7  |  -  | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
------+-----|-----+---+---+---+---+---+---+---+----+----+----+ 7,78=13x6
- main|  -  |  9  | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
-               Δ | Δ             |                       Δ  |   Δ
-              Φ17|Φ29            |                     96-99|  168
-                 |--- A,T,G,C ---|                          |   └── 77
-                 Δ    2x2 = 4x   |-------  2x3 = 6x  -------|   └── 78
-                {98}                                        |   └── 13
-```
-
 Therefore the 12 will consist of 11 groups runner and 1 profile of the transformation. We collect them in [18 gists](https://gist.github.com/eq19) as below.
 
 ```scss
