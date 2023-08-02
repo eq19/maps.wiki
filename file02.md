@@ -9,6 +9,27 @@
 
 {% include list.liquid all=true %}
 
+![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)
+
+So basically  there is a power transformation between an addition of 3 and 4 to 7 in to their multiplication in to 12 where this 7 will be treated as one of their member.
+
+```
+  #8 |----------- 5® --------|------------ 7® --------------|
+     |  1  |---------------- 77 = 4² + 5² + 6² -------------|
+-----+-----|-----+---+---+---+---+---+---+---+----+----+----+
+ repo| {1} | {2} | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77=11x7
+-----+-----|-----+---+---+---+---+---+---+---+----+----+----+
+ user|  7  |  -  | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+-----+-----|-----+---+---+---+---+---+---+---+----+----+----+ 7,78=13x6
+ main|  -  |  9  | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+-----+-----|-----+---+---+---+---+---+---+---+----+----+----+
+               Δ | Δ             |                       Δ  |   Δ
+              Φ17|Φ29            |                     96-99|  168
+                 |--- A,T,G,C ---|                          |   └── 77
+                 Δ    2x2 = 4x   |-------  2x3 = 6x  -------|   └── 78
+                {98}                                        |   └── 13
+```
+
 By having the total of 168, the 102 and the 30+36=66 will take the 1st and 2nd prime on [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md). This leads to **168 - 29 - 96 = 139 - 96 = 43 primes** on the last of 7th row. That what and why **18+13+12=43** by **[the last 9 cells](https://www.eq19.com/intro/#4th-step-q7113-90)** is standing for!
 
 ```
@@ -27,10 +48,6 @@ Plottng ***40th prime scheme*** of the three (3) layers with all the features of
 
 [![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs)
 
-By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66. 
-
-[![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
-
 ## Assigning Repositories
 
 Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) this scheme would generate the [prime platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) which is performing ***the rank of 10 shapes*** starting with the primes 2,3,5,7. Via the [11 partitions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) as the lexer and [13 frames](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) as the parser we do a [recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139) to build the [grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-prime-recycling-%CE%B6s) in 6 periods.
@@ -48,6 +65,10 @@ I wondered if that property might hold for the incremental powers of phi as well
 >That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
+
+By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66. 
+
+[![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
 
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
 
