@@ -9,86 +9,48 @@
 
 {% include list.liquid all=true %}
 
-You may learn that sets of algebraic objects has a multilinear relationship related to a vector space called _[tensor](https://en.wikipedia.org/wiki/Tensor)_. Tensors may map between different objects such as vectors, scalars, and even other tensors.
+By having the total of 168, the 102 and the 30+36=66 will take the 1st and 2nd prime on [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md). This leads to **168 - 29 - 96 = 139 - 96 = 43 primes** on the last of 7th row. That what and why **18+13+12=43** by **[the last 9 cells](https://www.eq19.com/intro/#4th-step-q7113-90)** is standing for!
 
-[![300px-Components_stress_tensor svg](https://user-images.githubusercontent.com/8466209/211590875-9cae3c47-bbdc-43d8-acc5-d8c64c802967.png)](https://en.wikipedia.org/wiki/Tensor)
+```
+  -----------------+----+----+----+----+----+----+----+----+----+-----
+  The last 9 cells |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | Sum 
+  =================+====+====+====+====+====+====+====+====+====+=====
+  3,2→18+13+12→43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th →13th→ 2,3
+  -----------------+----+----+----+----+----+----+----+----+----+-----
 
-Herewith we would like to introduce something similar which is an existence of power of every individual number. This project is actually about mapping the tensors of this power. Let's start with the number two (2) as the first prime of π(10). 
-
-![](https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png)
-
-By the primes numbers it could be stated that the power of this first prime is still much bigger than the power of the other primes is combined all together. Such of conclution is made since the [first presentation](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-implementation) ot our mapping system.
-
-```scss
-Direction:
-- The initial of 168 & 329 brings the 102 as 100+2 to π(π(10000))-1=200 or 100 x 2.
-- Then the 289 lets this 100x2 to 100² so it brings 100 to 10000 by the power of 2.
-- At the last it will be separated by the scheme of 168 to 102 goes back 100 and 2.
- 
-Conclution:
-- All of the other primes than 2 is 1 less than the number n times the number of 2. 
-- Those Mersenne primes is generated as 1 less than the power n of the number of 2. 
-- Thus they will conseqently be carried out by the same scheme of this number of 2.
+- This 43 is 18+13+12 in bilateral on perfect square of 9 goes to 89 → π(89²) = 1000
 ```
 
-Let's observe a living creature such as the objects of each human chromosomes. See that every first of two (2) groups are always identical. It is easily seen that the power this prime is occupying at least 2/3 of the whole objects recursively. This behaviour is what we called as ***the bilateral way***. So it would mean the tensor that happen to an object causing to this prime power.
+By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66. 
 
-[![](https://user-images.githubusercontent.com/8466209/201350726-068c3de2-8123-43ec-9d08-6afc743ddcbe.png)](https://gist.github.com/eq19/80c8098f16f3e6ca06893b17a02d910e#file-dekstop-md)
+[![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
 
-This is actually the movement of the power of prime ***71 to 43*** while the form (29,30,31,32) and (33,34,35,36) act as the interface as per ***Scheme-33*** below. See how it makes an affect to the π(10) in relation with the 1's cell that consist of 31+37 or 68. The first of π(10) will work in conjuntion with (Δ1) which equivalent to 19. Same behaviour as the second that brings 19x2 or 38.  
+Plottng ***40th prime scheme*** of the three (3) layers with all the features of 3rd prime identity as explained above then they would form their recycing through the three (3) times bilateral 9 sums as shown below.
 
-```scss
-The Prime Recycling ζ(s):
-(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...**infinity**
-----------------------+-----+-----+-----+                                    ---
-     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
-     |                +-----+-----+-----+-----+                        |      |
-     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨  encapsulation
-     |  |             +-----+-----+-----+-----+             |          |      |
-     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
-     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
-        |  |          +-----+-----+-----+-----+                 |      |      |
-         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨  abstraction
-289        |          +-----+-----+-----+-----+-----+                  |      |
- |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
-  --------------------+-----+-----+-----+-----+-----+                  |     ---
-     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
-     |                +-----+-----+-----+                              |      |
-     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨  polymorphism
-     |  |             +-----+-----+-----+                       |      |      |
-     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «-- Δ19 (Rep Fork) | {2®} |      |
-     |  |  |          +-----+-----+-----+                       |      |     ---
-     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
-     |  |             +-----+-----+-----+                              |      |
-     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨  inheritance
-329  |                +-----+-----+-----+                                     |
-  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
-   -------------------+-----+-----+                                          ---
-    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
-     |                +-----+-----+                                           |
-     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨  class
-     |  |             +-----+-----+-----+-----+-----+                  |      |
-     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
-     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
-      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
-        |  |          +-----+-----+                               |           |
-         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨  object
-168        |          +-----+                                                 |
-|         102 -› 29:18| 50  | 50(68) ---------> Δ18                           |
-----------------------+-----+                                                ---
-```
+***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
 
-Meanwhile the third brings 68 instead of 19x3 or 57 because it carry the candidate for a new π(10) plus (Δ1) which lead them to the original patterns. This is managed within _[twelve (12) flows (A: to W:)](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-grammar-md)_. Each flows is representing a certain period which is converting ***the three (3) layers of 19 cells*** with a cumulative sum of 1, 7 and 19 in sequence as explained before.
+[![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs)
 
-[![](https://user-images.githubusercontent.com/8466209/202907205-4c025632-44a7-4cbe-927f-166254803607.png)](https://gist.github.com/eq19/f78d4470250720fb18111165564d555f#file-algorithm-md)
+## Assigning Repositories
 
-By this scheme then the object will return to a group, carrying the candidate. As the impact there will be a prime segregation of ***10=π(29)*** within the groups of tensors between the ones which will follow the candidate and the ones which remain stay. This segregation will be managed trough the form of (33,34,35,36) that represent _[lexer](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-lexer-md), [parser](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-parser-md), and [syntax](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-syntax-md)_ of the whole grammar.
+By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
 
-[![](https://user-images.githubusercontent.com/8466209/200475393-f3e42f0b-d291-4f17-93c4-9bec6e6943de.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-runner-md)
+[![Lexers, Parsers and Interpreters with Chevrotain](https://user-images.githubusercontent.com/8466209/241206698-b4128e07-81ea-4eab-a14a-5d881836b924.png)](https://dev.to/codingwithadam/introduction-to-lexers-parsers-and-interpreters-with-chevrotain-5c7b)
 
-The next step we will explore to find out if this configuration is relevant in the programming process. The following will explain how the formations are arranged so that we can simulate an instance based on their respective characters.
+Each result goes to the 9th object of **prime 67** which is 19th prime. So when the cycle has passed the 10th object then the 43 objects will be laid by 9 collumns and slightly forming a _[recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ which facilitate them to finaly generate **1000 primes**
 
-[![33's](https://user-images.githubusercontent.com/8466209/211838795-459a4d41-1ebf-4688-9e0f-a3fd71635ddd.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-core-md)
+Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) this scheme would generate the [prime platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) which is performing ***the rank of 10 shapes*** starting with the primes 2,3,5,7. Via the [11 partitions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) as the lexer and [13 frames](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) as the parser we do a [recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139) to build the [grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-prime-recycling-%CE%B6s) in 6 periods.
 
-This process would take place all the way to three (3) layers in a more complex way involving ***114 objects*** generated by the sum of the above mentioned prime 71 and 43. This is what we will discuss further on how apply it in to a programming scenario.
+[![6 minor hexagons](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)](https://www.hexspin.com/minor-hexagons/)
+
+When recombination is occur then the prime **13 is forced to → 12** where the impact (Δ1) goes to 18+13+12=43 on the last 7th row. This sequence is [simulated](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-implementation) by a flowchart having 12 arrows flowing on 10 (ten) shapes of prime 31 up to 71 (**40 nodes**).
+
+>Mapping the quantum way within a huge of primes objects (5 to 19) by lexering (11) the ungrammared feed (7) and parsering (13) across syntax (17) _([₠Quantum](https://github.com/eq19))_.
+
+[![flowchart](https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#assigning-repositories)
+
+I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in.
+
+>That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
+
+[![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
