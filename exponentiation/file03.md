@@ -7,17 +7,17 @@
 
 # [Exponentiation Zones (31-36)](/exponentiation)
 
-```
-{% raw %}{% include list.liquid all=true %}{% endraw %}
-
-{% include list.liquid all=true %}
-```
-
 Gematria is the practice of assigning a numerical value to a name, word or phrase according to an alphanumerical cipher. Single word can yield several values depending on which cipher is used. This cipher is sometimes erroneously labelled as "Jewish" or "Hebrew" by popular numerology calculators, such as Gematrix and Gematrinator.
 
 [![A mathematical formula for finding a letter's corresponding number in Mispar Gadol](https://user-images.githubusercontent.com/8466209/226222755-1aa42385-145d-4fc5-81a3-54ebefa4e272.png)](https://en.wikipedia.org/wiki/Gematria#Standard_encoding)
 
 ![](https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg)
+
+```
+{% raw %}{% include list.liquid all=true %}{% endraw %}
+
+{% include list.liquid all=true %}
+```
 
 In the standard (Mispar hechrechi) version of gematria, each letter is given a numerical value between 1 and 400, as shown in the following table. In the Mispar gadol variation, the five final letters are given their own values, ranging from 500 to 900.
 
