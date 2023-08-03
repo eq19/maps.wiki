@@ -150,7 +150,7 @@ The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://gis
 
 [![Euler's identity](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
 
-This scale shows that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** able to determine the distribution of primes in a given number space. This finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
 
 ```note
 ***Euler's identity*** is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula 
