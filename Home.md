@@ -145,14 +145,12 @@ On the other hand, the possibility of obtaining the function of the distribution
 _[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
 
 ```note
-This scale shows that the Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#centralizing)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement*** _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_.
+The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#centralizing)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement*** _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_.
 ```
 
 [![Euler's identity](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
 
-Both assumptions assume a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15***. With the _MEC30_ one is now able to determine the distribution of primes in a given number space. 
-
-This finaly bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+The scale shows a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** able to determine the distribution of primes in a given number space. This finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
 
 ```note
 ***Euler's identity*** is named after the Swiss mathematician Leonhard Euler. It is a special case of Euler's formula 
