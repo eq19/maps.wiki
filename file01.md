@@ -9,6 +9,10 @@
 
 {% include list.liquid all=true %}
 
+```tips
+ The Prime Hexagon is a mathematical structure developed by mathematician [T. Gallion](https://www.hexspin.com/about-me/). A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered.
+```
+
 ```
 (5, 2, 1, 0)
 (7, 3, 1, 0)
@@ -176,6 +180,10 @@
 (983, 4, -1, -3)
 (991, 3, -1, -3)
 (997, 3, 1, -3)
+```
+
+```note
+Cell types are interesting, but they simply reflect a modulo 6 view of numbers.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
 ```
 
 [![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/218319845-23639b98-a087-4bf5-afd9-2af9dfabcdfb.jpg)](https://www.hexspin.com/minor-hexagons/)
