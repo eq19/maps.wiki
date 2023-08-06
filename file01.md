@@ -57,7 +57,7 @@ layer | node | sub |  i  |  f
 A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a 24-cell hexagon _([prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
-![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)
+[![rbital-transformation](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://www.eq19.com/identition/#orbital-transformation)
 
 By having the total of 168, the 102 and the 30+36=66 will take the 1st and 2nd prime on [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md). This leads to **168 - 29 - 96 = 139 - 96 = 43 primes** on the last of 7th row. That what and why **18+13+12=43** by **[the last 9 cells](https://www.eq19.com/intro/#4th-step-q7113-90)** is standing for!
 
