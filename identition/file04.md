@@ -83,8 +83,10 @@ As conclution the behaviour of this 7 is happen between the sequence of 30 and 3
 
 ![default](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)
 
-Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. 
+## Euler partition
 
-By observing more detail we spread the power of 7. 
+The function that appears in the denominator is the Euler function. The equality between the product on the first line and the formulas in the third and fourth lines is Euler's pentagonal number theorem where p(33) = 10143.
 
-*****168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102*****
+>Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.
+
+[![Euler_partition_function](https://upload.wikimedia.org/wikipedia/commons/0/05/Euler_partition_function.svg)](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)
