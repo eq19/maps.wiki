@@ -12,7 +12,7 @@
 ## Prime Hexagon
 
 ```note
- [The Prime Hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician [T. Gallion](https://www.hexspin.com/about-me/). A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+ [The Prime Hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician _[T. Gallion](https://www.hexspin.com/about-me/)_. A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
 ```
@@ -185,7 +185,7 @@
 ```
 
 ```note
-Cell types are interesting, but they simply reflect a modulo 6 view of numbers.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
+Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
 ```
 
 [![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/218319845-23639b98-a087-4bf5-afd9-2af9dfabcdfb.jpg)](https://www.hexspin.com/minor-hexagons/)
@@ -237,7 +237,7 @@ layer | node | sub |  i  |  f
 ```
 
 ```note
-A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a 24-cell hexagon _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a ***24-cell hexagon*** _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
 [![rbital-transformation](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://www.eq19.com/identition/#orbital-transformation)
@@ -259,7 +259,7 @@ By having the total of 168, the 102 and the 30+36=66 will take the 1st and 2nd p
 Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) this scheme would generate the [prime platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) which is performing ***the rank of 10 shapes*** starting with the primes 2,3,5,7. Via the [11 partitions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) as the lexer and [13 frames](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) as the parser we do a [recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139) to build the [grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-prime-recycling-%CE%B6s) in 6 periods.
 
 ```note
-We color-code the six hexagons, identifying patterns in key number sequences, including the Fibonacci sequence, powers of two and three, and power of pi. For the series of consecutive powers of pi, we have found that no two fall within the same six-cell hexagon. We have computed this for pi^32, which has less than a 1/400 chance of occurring randomly _([prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+We color-code the six hexagons, identifying patterns in key number sequences, including the ***Fibonacci sequence***, powers of two and three, and power of pi. For the series of consecutive powers of pi, we have found that no two fall within the same six-cell hexagon. We have computed this for pi^32, which has less than a 1/400 chance of occurring randomly _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
 [![6 minor hexagons](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)](https://www.hexspin.com/minor-hexagons/)
