@@ -5,7 +5,7 @@
 📂: zones
 ---
 
-# [Identition Zones (37-102)](/identition)
+# Identition Zones (37-102)
 
 ![](https://user-images.githubusercontent.com/8466209/223703153-6ea330bf-92e8-433b-9ebe-660430a87a29.gif)
 
