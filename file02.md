@@ -17,6 +17,8 @@ By prime hexagon we can see that the number seven (7), hold the power to make th
 
 So basically  there is a power transformation between an addition of 3 and 4 to 7 in to their multiplication in to 12 where this 7 will be treated as one of their member.
 
+***(11 x 7) + 13 x (6 + 1) = 24 x 7 = 168***
+
 ```
   #8 |----------- 5® --------|------------ 7® --------------|
      |  1  |---------------- 77 = 4² + 5² + 6² -------------|
@@ -159,3 +161,7 @@ gh gist clone e9832026b5b78f694e4ad22c3eb6c3ef /tmp/workdir/exponentiation/folde
 
 find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 ```
+
+Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13.
+
+[![Lexers, Parsers and Interpreters with Chevrotain](https://user-images.githubusercontent.com/8466209/241206698-b4128e07-81ea-4eab-a14a-5d881836b924.png)](https://dev.to/codingwithadam/introduction-to-lexers-parsers-and-interpreters-with-chevrotain-5c7b)
