@@ -9,7 +9,7 @@
 
 {% include list.liquid all=true %}
 
-## Prime Hexagon
+## Assigning Repositories
 
 By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
 
