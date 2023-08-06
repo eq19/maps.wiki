@@ -9,7 +9,7 @@
 
 {% include list.liquid all=true %}
 
-```tips
+```tip
  The Prime Hexagon is a mathematical structure developed by mathematician [T. Gallion](https://www.hexspin.com/about-me/). A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered.
 ```
 
