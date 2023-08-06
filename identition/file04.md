@@ -81,8 +81,6 @@ By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4
 
 As conclution the behaviour of this 7 is happen between the sequence of 30 and 36 while the 12 is happen between the sequence of 36 and 102.
 
-![default](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)
-
 ## Euler partition
 
 The function that appears in the denominator is the Euler function. The equality between the product on the first line and the formulas in the third and fourth lines is Euler's pentagonal number theorem where p(33) = 10143.
