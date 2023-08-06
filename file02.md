@@ -11,6 +11,10 @@
 
 ## Prime Hexagon
 
+By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
+
+![image](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)
+
 So basically  there is a power transformation between an addition of 3 and 4 to 7 in to their multiplication in to 12 where this 7 will be treated as one of their member.
 
 ```
@@ -29,10 +33,6 @@ So basically  there is a power transformation between an addition of 3 and 4 to 
                  Δ    2x2 = 4x   |-------  2x3 = 6x  -------|   └── 78
                 {98}                                        |   └── 13
 ```
-
-By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
-
-![image](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)
 
 Therefore the 12 will consist of 11 groups runner and 1 profile of the transformation. We collect them in [18 gists](https://gist.github.com/eq19) as below.
 
