@@ -53,6 +53,8 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
+## Prime Hexagon
+
 By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
 
 ![image](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)
@@ -109,6 +111,8 @@ https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
 ## Orbital Structure
+
+![](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
 
 This scheme will become the orbit as 7 days (sun) and 12 months (moon) so the cinfiguration is end up like this:
 
