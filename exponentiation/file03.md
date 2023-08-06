@@ -7,6 +7,8 @@
 
 # [Exponentiation Zones (31-36)](/exponentiation)
 
+![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/cbedf6df-d42e-4717-94a6-3b39d026a32c)
+
 [![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-fork-md)
 
 ```
@@ -82,8 +84,6 @@ In the standard (Mispar hechrechi) version of gematria, each letter is given a n
 =======+====+=====+====                        Δ         ====
  3:4:9 |{30}|3000 |{71}= 68 + log 10³ ---------¤         Δ900   
 ```
-
-![default](https://user-images.githubusercontent.com/8466209/222675157-3fef8fdf-7eed-4c24-b949-b8906c692aec.png)
 
 You may see this scheme is build by 3 (three) layers where the next layer will continue the primes object by carrying the tensor of prime [31 and 71](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) of previous layer. So it will return to the beginning position within **[60+40=100 nodes](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618)** per layer.
 
