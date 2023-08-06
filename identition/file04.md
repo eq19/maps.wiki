@@ -82,6 +82,8 @@ As conclution the behaviour of this 7 is happen between the sequence of 30 and 3
 
 By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66.
 
+***0 + 30 + 36 + 102 = 168***
+
 [![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
 
 The function that appears in the denominator is _[Partition function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas in the third and fourth lines is Euler's pentagonal number theorem where p(33) = 10143.
