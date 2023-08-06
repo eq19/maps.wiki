@@ -5,7 +5,7 @@
 📂: zones
 ---
 
-# [Addition Zones (1-18)](/addition)
+# Addition Zones (1-18)
 
 {% include list.liquid all=true %}
 
