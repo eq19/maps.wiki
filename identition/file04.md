@@ -17,12 +17,13 @@ Five consistent versions of superstring theory were developed before it was conj
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
+## Orbital Transformation
+
 Plottng ***40th prime scheme*** of the three (3) layers with all the features of 3rd prime identity as explained above then they would form their recycing through the three (3) times bilateral 9 sums as shown below.
 
 ***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
 
 [![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs)
-## Orbital Transformation
 
 The nodes is converted from 7 to 77 which is 7 times 11. By the prime pair 11 and 13, the total nodes is involving 1 + 7 + 29 + 77 = 37 + 77 = 114 nodes
 
@@ -75,13 +76,13 @@ The nodes is converted from 7 to 77 which is 7 times 11. By the prime pair 11 an
            -113 +150 = +37                                             +102 = +139    -113 -114
 ```
 
-By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66.
-
-[![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
-
 As conclution the behaviour of this 7 is happen between the sequence of 30 and 36 while the 12 is happen between the sequence of 36 and 102.
 
 ## Euler partition
+
+By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66.
+
+[![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
 
 The function that appears in the denominator is the Euler function. The equality between the product on the first line and the formulas in the third and fourth lines is Euler's pentagonal number theorem where p(33) = 10143.
 
