@@ -5,7 +5,7 @@
 📂: zones
 ---
 
-# [Exponentiation Zones (31-36)](/exponentiation)
+# Exponentiation Zones (31-36)
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/cbedf6df-d42e-4717-94a6-3b39d026a32c)
 
