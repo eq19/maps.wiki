@@ -12,7 +12,7 @@
 ## Prime Hexagon
 
 ```note
- The Prime Hexagon is a mathematical structure developed by mathematician [T. Gallion](https://www.hexspin.com/about-me/). A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+ [The Prime Hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician [T. Gallion](https://www.hexspin.com/about-me/). A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
 ```
@@ -237,7 +237,7 @@ layer | node | sub |  i  |  f
 ```
 
 ```note
-A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a 24-cell hexagon _([prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a 24-cell hexagon _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
 [![rbital-transformation](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://www.eq19.com/identition/#orbital-transformation)
