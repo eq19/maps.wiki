@@ -7,11 +7,7 @@
 
 # [Exponentiation Zones (31-36)](/exponentiation)
 
-Gematria is the practice of assigning a numerical value to a name, word or phrase according to an alphanumerical cipher. Single word can yield several values depending on which cipher is used. This cipher is sometimes erroneously labelled as "Jewish" or "Hebrew" by popular numerology calculators, such as Gematrix and Gematrinator.
-
-[![A mathematical formula for finding a letter's corresponding number in Mispar Gadol](https://user-images.githubusercontent.com/8466209/226222755-1aa42385-145d-4fc5-81a3-54ebefa4e272.png)](https://en.wikipedia.org/wiki/Gematria#Standard_encoding)
-
-![](https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg)
+[![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-fork-md)
 
 ```
 {% raw %}{% include list.liquid all=true %}{% endraw %}
@@ -94,3 +90,5 @@ You may see this scheme is build by 3 (three) layers where the next layer will c
 [![recycle](https://user-images.githubusercontent.com/8466209/241399304-54abb818-2af1-4d9f-80dc-0b1237b88be4.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/18)
 
 Let's combine them all then we will get 168 which is the total primes out of 1000 numbers. This 168 we will get it also when we combine the 1's and 17's cell of (31+37)+(35+65)=68+100=168.
+
+[![tensorflow](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://github.com/chetabahana/tensorflow/wiki#grounds)
