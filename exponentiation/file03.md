@@ -92,3 +92,9 @@ You may see this scheme is build by 3 (three) layers where the next layer will c
 Let's combine them all then we will get 168 which is the total primes out of 1000 numbers. This 168 we will get it also when we combine the 1's and 17's cell of (31+37)+(35+65)=68+100=168.
 
 [![tensorflow](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://github.com/chetabahana/tensorflow/wiki#grounds)
+
+Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. 
+
+By observing more detail we spread the power of 7. 
+
+*****168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102*****
