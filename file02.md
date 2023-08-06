@@ -5,7 +5,7 @@
 📂: zones
 ---
 
-# [Multiplication Zones (19-30)](/multiplication)
+# Multiplication Zones (19-30)
 
 {% include list.liquid all=true %}
 
