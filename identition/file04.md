@@ -13,12 +13,13 @@ Five consistent versions of superstring theory were developed before it was conj
 
 ![](https://user-images.githubusercontent.com/8466209/223703153-6ea330bf-92e8-433b-9ebe-660430a87a29.gif)
 
-Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions represent all related key knowledges of modern physics. Moreover a model that represents [Quark-Gluon Plasma](https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma), with fundamental forces in the early stage after Big Bang.
-
 ```note
 ChatGPT
 The concept of eleven dimensions is a theoretical one in physics and cosmology, specifically in the realm of string theory and M-theory. These theories propose that our observable universe is made up of 11 dimensions, rather than the traditional three dimensions of length, width, and height, and the fourth dimension of time. The additional dimensions are thought to be compactified or curled up, meaning that they are not directly observable by us in our everyday experience.As for the cosmic philosophy, it is important to note that these theories are still considered speculative and have not been proven through experimental evidence. However, they do offer a new perspective on the nature of our universe and the fundamental forces that govern it. Some scientists and philosophers argue that these theories may provide new insights into the origins of the universe and the nature of reality itself. Ultimately, the concept of eleven dimensions is a fascinating area of study that continues to inspire new research and discoveries in the field of physics and cosmology.
 ```
+![image](https://github.com/eq19/eq19.github.io/assets/36441664/c3489ca6-61d6-47b2-af94-02557bb0e083)
+
+Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions represent all related key knowledges of modern physics. Moreover a model that represents [Quark-Gluon Plasma](https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma), with fundamental forces in the early stage after Big Bang.
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
