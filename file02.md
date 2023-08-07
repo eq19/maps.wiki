@@ -164,7 +164,7 @@ find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 
 The implementation from addition folder 1 will be handled by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
 
-So they are `4 folders (1, 7, 11, 12)` will remain inviolable by the gist.
+So they are `4 folders (1, 7, 11, 12)` remain inviolable by the gist.
 
 ## Transformation to exponentiation
 
