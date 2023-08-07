@@ -162,7 +162,7 @@ gh gist clone e9832026b5b78f694e4ad22c3eb6c3ef /tmp/workdir/exponentiation/folde
 find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 ```
 
-The exponentiation zone will receive the interaction from folder 1 handled by folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders which are from folder 11. So they are 4 folders (1, 7, 11, 12) will remain intact in the gist.
+The exponentiation zone will receive the interaction frombaddition folder 1 handled by folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders. So they are 4 folders (1, 7, 11, 12) will remain intact in the gist.
 
 ## Transformation to exponentiation
 
