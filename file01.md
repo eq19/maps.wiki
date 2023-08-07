@@ -267,7 +267,7 @@ We color-code the six hexagons, identifying patterns in key number sequences, in
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in.
 
 ```note
-That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are  _([truncated](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/))_.
+That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated _([HexSpin](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/))_.
 ```
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.eq19.com/multiplication/)
