@@ -115,10 +115,4 @@ When the subclasses of partitions are flatten out into a matrix, you want to tak
 
 [![Batch Jacobian](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
 
-By observing more detail we spread the power of 7.
-
-***168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102***
-
-![](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)
-
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
