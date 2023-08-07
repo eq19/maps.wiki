@@ -93,6 +93,8 @@ Let's combine them all then we will get 168 which is the total primes out of 100
 
 The Ulam spiral or prime spiral is a graphical depiction of the set of prime numbers, devised by mathematician Stanisław Ulam in 1963 and popularized in Martin Gardner's Mathematical Games column in Scientific American a short time later.
 
+[![](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)
+
 >Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in the spiral correspond to quadratic polynomials, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
 
 [![prime Sacks_spiral](https://user-images.githubusercontent.com/8466209/229820606-b2bbd7fb-3300-4507-8080-fb27ed6fd512.png)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sacks_spiral.svg/120px-Sacks_spiral.svg.png)
