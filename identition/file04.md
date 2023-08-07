@@ -86,7 +86,7 @@ By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4
 
 [![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
 
-The function that appears in the denominator is _[Partition function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas ***in the third and fourth lines*** is _[Euler's pentagonal number theorem](https://en.m.wikipedia.org/wiki/Pentagonal_number_theorem)_ where `p(33) = 10143` landed exactly by [`n - 7`](https://eq19.com/addition/#structure-true-prime-pairs).
+The function that appears in the denominator is _[Partition Function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas ***in the third and fourth lines*** is _[Euler's pentagonal number theorem](https://en.m.wikipedia.org/wiki/Pentagonal_number_theorem)_ where `p(33) = 10143` landed exactly by [`n - 7`](https://eq19.com/addition/#structure-true-prime-pairs).
 
 >Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.
 
