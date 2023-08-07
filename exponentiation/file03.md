@@ -122,3 +122,5 @@ It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian
 [![Batch Jacobian](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.eq19.com/identition/)
 
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
+
+![121304b](https://github.com/eq19/eq19.github.io/assets/36441664/b2312b94-8463-49cd-9aa2-dba09ac23a73)
