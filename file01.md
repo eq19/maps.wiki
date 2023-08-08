@@ -270,6 +270,4 @@ I wondered if that property might hold for the incremental powers of phi as well
 That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated _([HexSpin](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/))_.
 ```
 
-[![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.eq19.com/multiplication/)
-
-![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/e2d316e9-f99a-478a-b36e-95f4215f4e9d)
+[![addition](https://github.com/eq19/eq19.github.io/assets/8466209/e2d316e9-f99a-478a-b36e-95f4215f4e9d)](https://www.eq19.com/multiplication/)
