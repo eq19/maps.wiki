@@ -164,6 +164,8 @@ find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 
 The implementation from addition folder 1 will be exposed by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
 
+![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)
+
 So they are `4 folders (1, 7, 11, 12)` remain inviolable by the gist.
 
 ## Transformation to exponentiation
