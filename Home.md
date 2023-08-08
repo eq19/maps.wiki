@@ -136,7 +136,7 @@ If both of the above statements are true then mathematically this Riemann Hypoth
 [![Riemann hypothesis,](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-parser-md)
 
 {:.bg-white.text-black.m-5}
-_Sehr leider Herr Riemann. Bis jetzt Leute können den Fall immer noch nicht lösen._
+_Sehr leider Herr Riemann. Leute können bis jetzt den Fall immer noch nicht lösen._
 
 On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced. Or may be ***start again from the Euleur Function***.
 
