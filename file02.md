@@ -9,7 +9,7 @@
 
 {% include list.liquid all=true %}
 
-## Assigning Repositories
+## Assigning a lexer
 
 By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
 
@@ -87,7 +87,7 @@ https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
-## Orbital Structure
+## Orbital structure
 
 ![](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
 
