@@ -13,7 +13,7 @@
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/cbedf6df-d42e-4717-94a6-3b39d026a32c)
 
-[![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-fork-md)
+[![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://www.eq19.com/multiplication/#transformation-to-exponentiation)
 
 In the standard (Mispar hechrechi) version of gematria, each letter is given a numerical value between 1 and 400, as shown in the following table. In the Mispar gadol variation, the five final letters are given their own values, ranging from 500 to 900.
 
