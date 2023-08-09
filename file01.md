@@ -184,12 +184,6 @@
 (997, 3, 1, -3)
 ```
 
-```note
-Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
-```
-
-[![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/218319845-23639b98-a087-4bf5-afd9-2af9dfabcdfb.jpg)](https://www.hexspin.com/minor-hexagons/)
-
 ## Structure: True Prime Pairs
 
 ```
