@@ -108,4 +108,4 @@ Each result goes to the 9th object of **prime 67** which is 19th prime. So when 
 
 By the next prime level within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/#prime-hexagon)_.
 
-The only difference is that the lexer to be added in to the zones is no more empty.<br>It is now carrying the above `p(33) = 10143`.
+The only difference is the lexer to be added in to the zones.<br>It is now carrying the above `p(33) = 10143`.
