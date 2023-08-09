@@ -104,4 +104,6 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 Each result goes to the 9th object of **prime 67** which is 19th prime. So when the cycle has passed the 10th object then the 43 objects will be laid by 9 collumns and slightly forming a _[recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ which facilitate them to finaly generate ***1000 primes***
 
+[![Euler's identity](https://github.com/eq19/eq19.github.io/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://www.eq19.com/#eulers-identity)
+
 By the next prime level within these 1000 there are fractions that taking identities as 168 primes within seven (7) pàrtitions in the same structure as _[the addition zones](https://www.eq19.com/addition/#prime-hexagon)_.
