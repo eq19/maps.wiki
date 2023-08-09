@@ -107,3 +107,5 @@ Each result goes to the 9th object of **prime 67** which is 19th prime. So when 
 [![Euler's identity](https://github.com/eq19/eq19.github.io/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://www.eq19.com/#eulers-identity)
 
 By the next prime level within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/#prime-hexagon)_.
+
+The only difference is that we shall start by a lexer which is carrying the above `p(33) = 10143`.
