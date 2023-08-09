@@ -264,7 +264,7 @@ We color-code the six hexagons, identifying patterns in key number sequences, in
 
 [![6 minor hexagons](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)](https://www.hexspin.com/minor-hexagons/)
 
-The developer found that phi and its members have a pisano period if the resulting fractional numbers are truncated:
+There is one thing with this prime hexagon. The developer found that phi and its members have a pisano period if the resulting fractional numbers are truncated:
 
 ```note
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated _([HexSpin](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/))_.
