@@ -89,13 +89,13 @@ https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 
 ## Orbital Structure
 
+![](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
+
 ```note
 Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
 ```
 
-[![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/218319845-23639b98-a087-4bf5-afd9-2af9dfabcdfb.jpg)](https://www.hexspin.com/minor-hexagons/)
-
-![](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
+[![Proof of Confinement](https://github.com/eq19/eq19.github.io/assets/8466209/ad0a0dc3-9f4d-4fb3-8a59-4c798fbe7bf7)](https://www.hexspin.com/proof-of-confinement/)
 
 This scheme will become the orbit as 7 days (sun) and 12 months (moon) so the cinfiguration is end up like this:
 
