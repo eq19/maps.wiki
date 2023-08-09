@@ -187,7 +187,9 @@ This code computes [168 prime numbers within 1000](https://github.com/tsgallion/
 (997, 3, 1, -3)
 ```
 
-Each time a prime number is encountered, the spin or ‘wall preference’ is switched. So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on.
+```note
+Each time a prime number is encountered, the spin or ‘wall preference’ is switched. So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
+```
 
 [![Defining the Prime Hexagon](https://github.com/eq19/eq19.github.io/assets/8466209/36aeac77-ecb2-4c94-b2ea-fe0f8b7e391c)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
