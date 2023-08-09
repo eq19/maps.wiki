@@ -270,4 +270,4 @@ I wondered if that property might hold for the incremental powers of phi as well
 
 [![](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.eq19.com/multiplication/)
 
-It would means that there should be a crucial fenomena with the residual of decimal value. You may find that the rest of topic will concern mainly to this matter.
+It would mean that there should be a crucial fenomena with the residual of decimal value. You may find that the rest of topics will concern mainly to this matter.
