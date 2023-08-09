@@ -131,6 +131,8 @@ It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian
 
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)
+
 ![forex-traders-lessons?page=330](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)
 
 [![gann hexagon chart](https://github.com/eq19/eq19.github.io/assets/8466209/c6c0f731-a482-40c0-8447-b959fbb9d06a)](https://www.eq19.com/identition/)
