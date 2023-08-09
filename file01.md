@@ -5,14 +5,17 @@
 📂: zones
 ---
 
+
 # Addition Zones (1-18)
 
 {% include list.liquid all=true %}
 
 ## Prime Hexagon
 
+This code computes [168 prime numbers within 1000](https://github.com/tsgallion/prime-hexagon/blob/master/tests/good-0000-1000-01.txt), their positons in the prime hexagon, the polarity of the number, and the prime hexagon's overall rotation.
+
 ```note
- [The Prime Hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician _[T. Gallion](https://www.hexspin.com/about-me/)_. A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+[The Prime Hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician _[Tad Gallion](https://www.hexspin.com/about-me/)_. A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
 ```
 
 ```
@@ -184,6 +187,8 @@
 (997, 3, 1, -3)
 ```
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/36aeac77-ecb2-4c94-b2ea-fe0f8b7e391c)
+
 ## Structure: True Prime Pairs
 
 ```
@@ -229,6 +234,9 @@ layer | node | sub |  i  |  f
       |      |     |  18 |
 ------|------|-----+-----+------
 ```
+
+The most obvious interesting feature of this 24-cell hexagon is it confines all numbers!  That is, as the number line winds about toward infinity, bending around prime numbers, it never exits the 24 cells.
+
 
 ```note
 A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a ***24-cell hexagon*** _([GitHub: prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
