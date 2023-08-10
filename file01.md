@@ -12,6 +12,8 @@ Addition is the form of an expression set equal to zero as the ***additive ident
 
 {% include list.liquid all=true %}
 
+By the Euler's identity this form should be one (1) unit of an object.
+
 ## Prime Hexagon
 
 Below is the list of primes spin along with their position, the polarity of the number, and the prime hexagon's overall rotation [within 1000 numbers](https://github.com/tsgallion/prime-hexagon/blob/master/tests/good-0000-1000-01.txt).
