@@ -187,6 +187,8 @@ Below is the list of primes spin along with their position, the polarity of the 
 (997, 3, 1, -3)
 ```
 
+Including the 1st (2) and 2nd prime (3) all together will have a total of ***168 primes***. The number of 168 it self is in between 39th (167) and 40th prime (173).
+
 ```note
 Each time a prime number is encountered, the spin or ‘wall preference’ is switched. So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
 ```
