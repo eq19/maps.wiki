@@ -8,6 +8,8 @@
 
 # Addition Zones (1-18)
 
+The addition is given in the form of an expression set equal to zero, the number 0, as the ***additive identity*** which is common practice in several areas of mathematics.
+
 {% include list.liquid all=true %}
 
 ## Prime Hexagon
