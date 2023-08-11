@@ -29,7 +29,7 @@ Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions repres
 
 Plottng ***40th prime scheme*** of the three (3) layers with all the features of 3rd prime identity as explained above then they would form their recycing through the three (3) times bilateral 9 sums as shown below.
 
-```
+```note
 I believe these data suggest prime numbers are linked in some way to pi. _([HexSpin](https://www.hexspin.com/minor-hexagons/))_
 ```
 
