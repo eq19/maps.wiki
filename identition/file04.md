@@ -37,6 +37,12 @@ I believe these data suggest prime numbers are linked in some way to pi. _([HexS
 
 The nodes is converted from 7 to 77 which is 7 times 11. By the prime pair 11 and 13, the total nodes is involving 1 + 7 + 29 + 77 = 37 + 77 = 114 nodes
 
+***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
+
+[![Euler's identity](https://github.com/eq19/eq19.github.io/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://www.eq19.com/#eulers-identity)
+
+Each result goes to the 9th object of **prime 67** which is 19th prime. So when the cycle has passed the 10th object then the 43 objects will be laid by 9 collumns and slightly forming a _[recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ which facilitate them to finaly generate ***1000 primes***
+
 ```scss
   Δ1 + Δ7 + Δ29  →  | Δ37 + Δ77 = Δ114 = Δ113 + Δ1 → 
 
@@ -103,12 +109,6 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 ```
 
 [![Euler_partition_function](https://upload.wikimedia.org/wikipedia/commons/0/05/Euler_partition_function.svg)](https://www.eq19.com/addition/#structure-true-prime-pairs)
-
-Each result goes to the 9th object of **prime 67** which is 19th prime. So when the cycle has passed the 10th object then the 43 objects will be laid by 9 collumns and slightly forming a _[recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ which facilitate them to finaly generate ***1000 primes***
-
-***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
-
-[![Euler's identity](https://github.com/eq19/eq19.github.io/assets/8466209/bde2248a-2feb-4c4b-85fe-f75de640775d)](https://www.eq19.com/#eulers-identity)
 
 By the next prime level within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
