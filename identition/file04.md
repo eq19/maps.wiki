@@ -112,4 +112,4 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 By the next prime level within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
-The only difference is _the base unit_ to be assigned in to the lexer.<br>It is now carrying the above `p(33) = 10143`.
+The only difference is _the base unit_ to be assigned in to the lexer (Id: 33).<br>It is now carrying the above `p(33) = 10143`.
