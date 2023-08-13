@@ -199,11 +199,11 @@ Each time a prime number is encountered, the spin or ‘wall preference’ is sw
 
 [![Defining the Prime Hexagon](https://github.com/eq19/eq19.github.io/assets/8466209/36aeac77-ecb2-4c94-b2ea-fe0f8b7e391c)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
-The most obvious interesting feature of this prime hexagon is it confines all numbers of primes spin! That is, as the number line winds about toward infinity, bending around prime numbers, it never exits the 24 cells.
+The most obvious interesting feature of this prime hexagon is it confines all numbers of primes spin! That is, as the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***.
 
 ## Structure: True Prime Pairs
 
-There are twists and turns until 19 abuts 2. The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating 3 minor hexagons which is identical with 18's structure of _[True Prime Pairs](https://www.eq19.com/addition/file01.html#true-prime-pairs)_.
+There are twists and turns until 19 abuts 2. The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***3 minor hexagons*** which is identical with 18's structure of _[True Prime Pairs](https://www.eq19.com/addition/file01.html#true-prime-pairs)_.
 
 ```
 $True Prime Pairs:
