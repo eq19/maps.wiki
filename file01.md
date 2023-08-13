@@ -262,7 +262,7 @@ You may notice that this addition zone takes only the seven (7) primes out of th
 
 By our project these spaces will be filled by all of the eleven (11) members of _[identition zones](https://www.eq19.com/identition/)_. This is what we mean by _addition_ and it happens whenever a cycle is completed.
 
-So the 7 primes will act then as ***[their partitions](https://www.eq19.com/identition/#euler-partition)***.
+So the above seven (7) primes will act then as ***[their partitions](https://www.eq19.com/identition/#euler-partition)***.
 
 ## Structure: Minor Hexagons
 
