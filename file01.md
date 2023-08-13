@@ -199,9 +199,9 @@ Each time a prime number is encountered, the spin or ‘wall preference’ is sw
 
 [![Defining the Prime Hexagon](https://github.com/eq19/eq19.github.io/assets/8466209/36aeac77-ecb2-4c94-b2ea-fe0f8b7e391c)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
-There are twists and turns until 19 abuts 2. The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating 3 minor hexagons.
-
 ## Structure: True Prime Pairs
+
+There are twists and turns until 19 abuts 2. The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating 3 minor hexagons which is identical with the structure of _[True Prime Pairs](https://www.eq19.com/addition/file01.html#true-prime-pairs)_.
 
 ```
 $True Prime Pairs:
