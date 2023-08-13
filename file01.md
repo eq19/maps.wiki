@@ -253,12 +253,12 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should a tight connection between the prime within 1000 with the 24 spin of prime hexagon and consequently with the seven (7).
+The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should a tight connection between the prime within 1000 with the 24-cell hexagon.
 
 
 [![Euler Partition](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.com/identition/#euler-partition)
 
-You may notice that this addition zone takes only the seven (7) primes out of the total of 18 numbers. So there would be the empty spaces for `18 - 7 = 11` numbers.
+You may also notice that this addition zone takes only the seven (7) primes out of the above 18 numbers. So there would be the empty spaces for `18 - 7 = 11` numbers.
 
 [![partitions](https://github.com/eq19/eq19.github.io/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://www.eq19.com/#eulers-identity)
 
