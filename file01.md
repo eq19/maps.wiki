@@ -205,10 +205,6 @@ The most obvious interesting feature of this prime hexagon is it confines all nu
 
 There are twists and turns until 19 abuts 2. The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating 3 minor hexagons which is identical with the structure of _[True Prime Pairs](https://www.eq19.com/addition/file01.html#true-prime-pairs)_.
 
-```note
-A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a ***24-cell hexagon*** _([GitHub: kaustubhcs/prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
-```
-
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -255,6 +251,9 @@ layer | node | sub |  i  |  f
 
 The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should be a tight connection between the prime within 1000 with the 24-cell hexagon.
 
+```note
+A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a ***24-cell hexagon*** _([GitHub: kaustubhcs/prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
+```
 
 [![Euler Partition](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.com/identition/#euler-partition)
 
