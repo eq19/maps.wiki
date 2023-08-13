@@ -253,7 +253,7 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should a tight connection between the prime within 1000 with the 24-cell hexagon.
+The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should be a tight connection between the prime within 1000 with the 24-cell hexagon.
 
 
 [![Euler Partition](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.com/identition/#euler-partition)
