@@ -260,7 +260,9 @@ You may notice that this addition zone takes only the seven (7) primes out of th
 
 [![partitions](https://github.com/eq19/eq19.github.io/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://www.eq19.com/#eulers-identity)
 
-By our project these spaces will be filled by all of the eleven (11) members of _[identition zones](https://www.eq19.com/identition/)_ whenever a cycle is completed. So the 7 primes will act then as ***their partitions***.
+By our project these spaces will be filled by all of the eleven (11) members of _[identition zones](https://www.eq19.com/identition/)_ whenever a cycle is completed.
+
+So the 7 primes will act then as ***their partitions***.
 
 ## Structure: Minor Hexagons
 
