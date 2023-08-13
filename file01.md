@@ -256,11 +256,11 @@ A Prime Hexagon is formed when integers are sequentially added to a field of tes
 
 [![Euler Partition](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.com/identition/#euler-partition)
 
-You may notice that this addition zone takes only the seven (7) primes out of the total of 18 numbers  which are `(2, 3, 5, 7. 11, 13, and 17)`. So they are missing `18 - 7 = 11` numbers which are `(1, 4, 6, 8. 9, 10, 12, 14. 15, 16, and 18)`.
+You may notice that this addition zone takes only the seven (7) primes out of the total of 18 numbers  which are `(2, 3, 5, 7. 11, 13, and 17)`. So there would be the empty spaces for  `18 - 7 = 11` numbers which are `(1, 4, 6, 8. 9, 10, 12, 14. 15, 16, and 18)`.
 
 [![partitions](https://github.com/eq19/eq19.github.io/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://www.eq19.com/#eulers-identity)
 
-By our project this space will be filled by all of the 11 members of _[identition zones](https://www.eq19.com/identition/)_ whenever a cycle is completed. So the 7 will act then as ***their partitions***.
+By our project these spaces will be filled by all of the eleven (11) members of _[identition zones](https://www.eq19.com/identition/)_ whenever a cycle is completed. So the 7 primes will act then as ***their partitions***.
 
 ## Structure: Minor Hexagons
 
