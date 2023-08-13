@@ -34,7 +34,7 @@ Besides many theories there is COMPOSITE and PRIMES as a self organized system (
 ![default](https://user-images.githubusercontent.com/36441664/73561001-b325dc80-448a-11ea-8042-f3be5fc7313e.gif)
 
 
-This scheme has a configuration of 30 nodes so the recombination is involving 2x30 or **60 nodes** out of the 72 nodes of _[True Prime Pairs](https://www.eq19.com/addition/file01.html#true-prime-pairs)_ will act as _the base platform_. The rest of 11 which is initially _[came out](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform)_ from **the prime 13** is the irrational.
+This scheme has a configuration of 30 nodes so the recombination is involving 2x30 or **60 nodes** out of the 72 nodes of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ will act as _the base platform_. The rest of 11 which is initially _[came out](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform)_ from **the prime 13** is the irrational.
 
 ```liquid
   #8 |----------- 5® --------|------------ 7® --------------|

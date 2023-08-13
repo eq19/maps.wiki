@@ -19,7 +19,7 @@ This recombination is taking a scheme called [DNA Recombination](https://en.wiki
 
 ![](https://user-images.githubusercontent.com/8466209/218370587-ec438d91-be88-408a-a746-ff1e6324a514.png)
 
-The 10 ranks will coordinate with the 18 to raise up the symmetrical behaviour of 12+24=36 which is prime pair 17+19=36 and let the 2 and 3 out of 2,3,5,7 to begin a new cycle while the 5,7 will pair the 11,13 and 17,19 as _[True Prime Pairs](https://www.eq19.com/addition/file01.html#true-prime-pairs)_.
+The 10 ranks will coordinate with the 18 to raise up the symmetrical behaviour of 12+24=36 which is prime pair 17+19=36 and let the 2 and 3 out of 2,3,5,7 to begin a new cycle while the 5,7 will pair the 11,13 and 17,19 as _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_.
 
 ![](https://user-images.githubusercontent.com/8466209/212930357-8cf2591b-a2be-4a2c-b6ae-dc43892efe73.png)
 
