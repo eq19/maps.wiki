@@ -256,17 +256,11 @@ A Prime Hexagon is formed when integers are sequentially added to a field of tes
 
 [![Euler Partition](https://github.com/eq19/eq19.github.io/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.com/identition/#euler-partition)
 
-By having the total of 168, the 102 and the 30+36=66 will take the 1st and 2nd prime on [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md). This leads to **168 - 29 - 96 = 139 - 96 = 43 primes** on the last of 7th row. That what and why **18+13+12=43** by **[the last 9 cells](https://www.eq19.com/intro/#4th-step-q7113-90)** is standing for!
+You may notice that thos addition zone take only the seven (7) primes out of the 18 numbers. So they are missing `18 - 7 = 11` numbers which are `(1, 4, 6, 8. 9, 10, 12, 14. 15, 16, and 18)`.
 
-```
-  -----------------+----+----+----+----+----+----+----+----+----+-----
-  The last 9 cells |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | Sum 
-  =================+====+====+====+====+====+====+====+====+====+=====
-  3,2→18+13+12→43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th →13th→ 2,3
-  -----------------+----+----+----+----+----+----+----+----+----+-----
+![partitions](https://github.com/eq19/eq19.github.io/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)
 
-- This 43 is 18+13+12 in bilateral on perfect square of 9 goes to 89 → π(89²) = 1000
-```
+By our project this space will be filled by all of the 11 members of _[identition zones](https://www.eq19.com/identition/)_ whenever a cycle is completed. So the 7 will act then as their partitions.
 
 ## Structure: Minor Hexagons
 
