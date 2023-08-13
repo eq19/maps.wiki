@@ -199,7 +199,7 @@ Each time a prime number is encountered, the spin or ‘wall preference’ is sw
 
 [![Defining the Prime Hexagon](https://github.com/eq19/eq19.github.io/assets/8466209/36aeac77-ecb2-4c94-b2ea-fe0f8b7e391c)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
-The most obvious interesting feature of this 24-cell hexagon is it confines all numbers!  That is, as the number line winds about toward infinity, bending around prime numbers, it never exits the 24 cells.
+The most obvious interesting feature of this prime hexagon is it confines all numbers of primes spin! That is, as the number line winds about toward infinity, bending around prime numbers, it never exits the 24 cells.
 
 ## Structure: True Prime Pairs
 
