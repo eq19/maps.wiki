@@ -167,6 +167,8 @@ gh gist clone e9832026b5b78f694e4ad22c3eb6c3ef /tmp/workdir/exponentiation/folde
 find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 ```
 
+## MEC30 structure
+
 [![4 zomes](https://github.com/eq19/eq19.github.io/assets/8466209/89c8d84d-5f1f-42fa-bd38-98e88eb4041a)](https://github.com/eq19/eq19.github.io/wiki)
 
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/e6566a7c-c7ba-4d9a-98f7-98a8a6e63ea0)
