@@ -169,6 +169,8 @@ find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 
 [![4 zomes](https://github.com/eq19/eq19.github.io/assets/8466209/89c8d84d-5f1f-42fa-bd38-98e88eb4041a)](https://github.com/eq19/eq19.github.io/wiki)
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/e6566a7c-c7ba-4d9a-98f7-98a8a6e63ea0)
+
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. By observing more detail we spread the power of 7.
 
 ***168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102***
