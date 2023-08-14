@@ -167,11 +167,13 @@ gh gist clone e9832026b5b78f694e4ad22c3eb6c3ef /tmp/workdir/exponentiation/folde
 find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 ```
 
+[![4 zomes](https://github.com/eq19/eq19.github.io/assets/8466209/89c8d84d-5f1f-42fa-bd38-98e88eb4041a)](https://github.com/eq19/eq19.github.io/wiki)
+
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. By observing more detail we spread the power of 7.
 
 ***168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102***
 
-[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://eq19.com/exponentiation/)
+[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
 
 The implementation from addition folder 1 will be exposed by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
 
