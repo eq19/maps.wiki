@@ -169,9 +169,9 @@ find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 
 ## MEC30 structure
 
-[![4 zomes](https://github.com/eq19/eq19.github.io/assets/8466209/4546951a-fbac-4397-90e2-442a6a17d627)](https://github.com/eq19/eq19.github.io/wiki)
+[![4 zomes](https://user-images.githubusercontent.com/8466209/260595027-4546951a-fbac-4397-90e2-442a6a17d627.png)](https://github.com/eq19/eq19.github.io/wiki)
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/e6566a7c-c7ba-4d9a-98f7-98a8a6e63ea0)
+[![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. By observing more detail we spread the power of 7.
 
