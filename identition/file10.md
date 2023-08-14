@@ -1,9 +1,11 @@
 ---
-💎: 25
+💎: 7
 🔨: output
 📂: intro
 ---
-# Enneagram (spin 7)
+# Enneagram (6th-dimension)
+
+{% include list.liquid all=true %}
 
 For some Enneagram theorists the lines connecting the points add further meaning to the information provided by the descriptions of the types. Sometimes called the "security" and "stress" points, or points of "integration" and "disintegration".
 

@@ -1,9 +1,11 @@
 ---
-💎: 28
+💎: 10
 🔨: exchange
 📂: intro
 ---
-# Exchange (spin 10)
+# Exchange (9th-dimension)
+
+{% include list.liquid all=true %}
 
 ![default](https://user-images.githubusercontent.com/8466209/203874503-4276074d-3270-437f-a675-858486afd126.png)
 

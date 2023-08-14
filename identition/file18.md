@@ -1,9 +1,11 @@
 ---
-💎: 30
+💎: 12
 🔨: manifest
 📂: spacetime
 ---
-# Manifest (spin 12)
+# Manifest (11th-dimension)
+
+{% include list.liquid all=true %}
 ```
 ---+-----+-----
  1 | {1} | {2}

@@ -1,9 +1,11 @@
 ---
-💎: 26
+💎: 8
 🔨: twisting
 📂: intro
 ---
-# Twisting (spin 8)
+# Twisting (7th-dimension)
+
+{% include list.liquid all=true %}
 
 ***1155 / 5 = 286 - 55 = 200 + 31 = 231***
 

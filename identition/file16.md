@@ -1,9 +1,11 @@
 ---
-💎: 29
+💎: 11
 🔨: runner
 📂: intro
 ---
-# Runners (spin 11)
+# Runners (10th-dimension)
+
+{% include list.liquid all=true %}
 
 >In this Feynman diagram, an electron (e−) and a positron (e+) annihilate, producing a photon (γ, represented by the blue sine wave) that becomes a quark–antiquark pair (quark q, antiquark q̄), after which the antiquark radiates a gluon (g, represented by the green helix).
 

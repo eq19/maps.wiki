@@ -1,9 +1,11 @@
 ---
-💎: 22
+💎: 4
 🔨: entrypoint
 📂: intro
 ---
-# Entrypoint (spin 4)
+# Entrypoint (3rd-dimension)
+
+{% include list.liquid all=true %}
 
 ```
 SUBMODULE=path/to/submodule

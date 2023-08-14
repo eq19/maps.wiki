@@ -1,9 +1,11 @@
 ---
-💎: 23
+💎: 5
 🔨: mapping
 📂: intro
 ---
-# Mapping (spin 5)
+# Mapping (4th-dimension)
+
+{% include list.liquid all=true %}
 
 When we come to a mapping of a Project, is critical to look for the future of Parts Unlimited otherwise the project will massively over budget and very late. So to deal with this we shall consider to move everything to the cloud…
 

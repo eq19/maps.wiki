@@ -1,9 +1,11 @@
 ---
-💎: 24
+💎: 6
 🔨: keyring
 📂: intro
 ---
-# Keyring (spin 6)
+# Keyring (5th-dimension)
+
+{% include list.liquid all=true %}
 
 A lexer is the part of an interpreter that turns a sequence of characters (plain text) into a sequence of tokens. The Parser which takes the tokens from the lexer and returns a syntax tree based on a grammar. The grammar is often expressed in a meta language.
 
