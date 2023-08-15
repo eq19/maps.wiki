@@ -171,8 +171,6 @@ find /tmp/gistdir -type d -name .git -prune -exec rm -rf {} \; && find /tmp/gist
 
 ## Parsering Structure
 
-[![Parsering](https://github.com/eq19/eq19.github.io/assets/8466209/2874b669-40d5-4b9e-a630-7a0da00102fb)](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)
-
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. By observing more detail we spread the power of 7.
@@ -182,5 +180,8 @@ Here we can see that the transformation from 7 to 12 is actually started from th
 [![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
 
 The implementation from addition folder 1 will be exposed by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
+
+[![Parsering](https://github.com/eq19/eq19.github.io/assets/8466209/2874b669-40d5-4b9e-a630-7a0da00102fb)](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)
+![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/50fbc0a0-7441-4800-97aa-265b0dfd2ac2)
 
 So they are `4 folders (1, 7, 11, 12)` remain inviolable by the gist.
