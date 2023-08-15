@@ -181,7 +181,6 @@ Here we can see that the transformation from 7 to 12 is actually started from th
 
 The implementation from addition folder 1 will be exposed by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
 
-[![Parsering](https://github.com/eq19/eq19.github.io/assets/8466209/2874b669-40d5-4b9e-a630-7a0da00102fb)](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)
-![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/50fbc0a0-7441-4800-97aa-265b0dfd2ac2)
+[![Parsering](https://github.com/eq19/eq19.github.io/assets/8466209/50fbc0a0-7441-4800-97aa-265b0dfd2ac2)](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)
 
 So they are `4 folders (1, 7, 11, 12)` remain inviolable by the gist.
