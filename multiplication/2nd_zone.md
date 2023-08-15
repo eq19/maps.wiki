@@ -173,6 +173,10 @@ find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/fac1da62-ebca-4995-8550-821b2d838305)
 
+## Parsering
+
+![](https://user-images.githubusercontent.com/8466209/212930357-8cf2591b-a2be-4a2c-b6ae-dc43892efe73.png)
+
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. By observing more detail we spread the power of 7.
