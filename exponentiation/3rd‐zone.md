@@ -95,9 +95,9 @@ Let's combine them all then we will get 168 which is the total primes out of 100
 Proceeding, the number line begins to coil upon itself; 20 lands on 2’s cell, 21 on 3’s cell. Prime number 23 sends the number line left to form the fourth hexagon, purple. As it is not a twin, the clockwise progression (rotation) reverses itself.   Twin primes 29 and 31 define the fifth hexagon, cyan. Finally, 37, again not a twin, reverses the rotation of the system, so 47 can define the yellow hexagon _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_.
 ```
 
-![](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
-
 [![Defining the Prime Hexagon](https://github.com/eq19/eq19.github.io/assets/8466209/71ba3b6c-54aa-4587-af5f-abd2af4b968a)](https://www.hexspin.com/defining-the-prime-hexagon/)
+
+![](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
 
 The Ulam spiral or prime spiral is a graphical depiction of the set of prime numbers, devised by mathematician Stanisław Ulam in 1963 and popularized in Martin Gardner's Mathematical Games column in Scientific American a short time later.
 
