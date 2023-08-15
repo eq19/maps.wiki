@@ -5,6 +5,8 @@
 ---
 # Power of **[168](https://www.eq19.com/intro/#tabulate-prime-by-%CF%801000168)** vs **[618](https://www.eq19.com/intro/#tabulate-prime-by-1000%CF%86618)**
 
+{% include list.liquid all=true %}
+
 You may learn that sets of algebraic objects has a multilinear relationship related to a vector space called _[tensor](https://en.wikipedia.org/wiki/Tensor)_. Tensors may map between different objects such as vectors, scalars, even other tensors contained in a group of _[partitions](https://en.wikipedia.org/wiki/Partition_(number_theory))_.
 
 [![300px-Components_stress_tensor svg](https://user-images.githubusercontent.com/8466209/211590875-9cae3c47-bbdc-43d8-acc5-d8c64c802967.png)](https://en.wikipedia.org/wiki/Tensor)

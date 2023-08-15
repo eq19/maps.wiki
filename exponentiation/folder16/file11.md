@@ -5,6 +5,8 @@
 ---
 # The Scheme 13:9
 
+{% include list.liquid all=true %}
+
 This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
 
 ```liquid
