@@ -173,7 +173,7 @@ find /tmp/workdir -type d -name .git -prune -exec rm -rf {} \;
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/fac1da62-ebca-4995-8550-821b2d838305)
 
-## Parsering
+## Parsering Structure
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
