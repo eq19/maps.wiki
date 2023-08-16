@@ -25,13 +25,11 @@ Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions repres
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
+Despite the theories of 11th dimensions are still considered speculative we are going to take them in to our topics. Below is our way to generate the separation between them.
+
 ## Orbital Transformation
 
 Plottng ***40th prime scheme*** of the three (3) layers with all the features of 3rd prime identity as explained above then they would form their recycing through the three (3) times bilateral 9 sums as shown below.
-
-```note
-I believe these data suggest prime numbers are linked in some way to pi. _([HexSpin](https://www.hexspin.com/minor-hexagons/))_
-```
 
 [![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs)
 
