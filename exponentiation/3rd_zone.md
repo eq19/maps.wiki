@@ -111,12 +111,6 @@ The Ulam spiral or prime spiral is a graphical depiction of the set of prime num
 
 [![prime Sacks_spiral](https://user-images.githubusercontent.com/8466209/229820606-b2bbd7fb-3300-4507-8080-fb27ed6fd512.png)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sacks_spiral.svg/120px-Sacks_spiral.svg.png)
 
-According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
-
-***37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)***
-
-![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
-
 In the second opposing member, the position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 11 as a prime number is now forced to determine _a new axis-symmetrical zero position_.
 
 >Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
