@@ -38,7 +38,7 @@ So basically  there is a power transformation between an addition of 3 and 4 to 
 
 Therefore the 12 will consist of 11 groups runner and 1 profile of the transformation. We collect them in [18 gists](https://gist.github.com/eq19) as below.
 
-```scss
+```sh
 $ gh api -H "${HEADER}" /users/eq19/gists --jq '.[].url'
 
 https://api.github.com/gists/e9832026b5b78f694e4ad22c3eb6c3ef 18 grammar 36
@@ -64,7 +64,7 @@ https://api.github.com/gists/0ce5848f7ad62dc46dedfaa430069857 1 eq19/* 37
 
 By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as bilateral way:
 
-```scss
+```sh
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 https://api.github.com/gists/80c8098f16f3e6ca06893b17a02d910e 11 group10
 https://api.github.com/gists/b541275ab7deda356feef32d600e44d8 10 group9
@@ -99,7 +99,7 @@ Cell types are interesting, but they simply reflect a ***modulo 6 view of number
 
 This scheme will become the orbit as 7 days (sun) and 12 months (moon) so the cinfiguration is end up like this:
 
-```scss
+```sh
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 1
 https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/b9f901cda16e8a11dd24ee6b677ca288 15 lexer
@@ -128,7 +128,7 @@ https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 
 Gists are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author.
 
-```scss
+```bash
 #!/usr/bin/env bash
 
 WIKI=https://github.com/$2/$1.wiki.git
