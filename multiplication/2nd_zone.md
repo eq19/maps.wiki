@@ -179,6 +179,8 @@ According to the results of Princeton University USA in 1972, the distribution o
 
 ![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
 
+![](https://user-images.githubusercontent.com/8466209/223529165-0e4c1172-47cc-422f-8e44-1dd67de25828.png)
+
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. By observing more detail we spread the power of 7.
 
 ***168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102***
