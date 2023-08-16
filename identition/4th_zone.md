@@ -25,7 +25,7 @@ Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions repres
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
-Despite the theories are still considered speculative, we are going to take them in to our main topics. Below is our way to generate the separation between them.
+Despite the theories are still considered speculative, we are going to take them in to our main topics. Below is our way to generate the separation between each others.
 
 ## Orbital Transformation
 
