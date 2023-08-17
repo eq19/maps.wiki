@@ -7,6 +7,8 @@
 
 # Identition Zones (37-102)
 
+By this image you would see how the exponentiation zones should work. But there is still not enough. Nowadays scientist come in to the conclusion that there should be an extra dimensions involved.
+
 ```note
 Five consistent versions of superstring theory were developed before it was conjectured in the mid-1990s that they were all different limiting cases of a single theory in **11 dimensions** known as M-theory _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
 ```
