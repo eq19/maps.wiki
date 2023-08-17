@@ -272,6 +272,8 @@ Similarly, I have a six colored dice in the form of the hexagon.  If I take a kn
 That is, if the powers of 10 all returned with blue spin, or as a series of rainbows, or evenly alternating colors or other non-random results, ***then I’d say prime numbers appear to have a linkage to 10.  I may not know what the the linkage is, just that it appears to exist**" _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
 ```
 
+![image](https://github.com/eq19/eq19.github.io/assets/36441664/8997b388-e0b8-481f-a763-76a46a07e085)
+
 There is one other thing with this prime hexagon. The developer found that phi and its members have a pisano period if the resulting fractional numbers are truncated:
 
 ```note
