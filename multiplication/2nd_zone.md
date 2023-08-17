@@ -11,11 +11,11 @@
 
 ## Assigning a lexer
 
-By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to twelve (12) spins. 
+By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to ***twelve (12) spins***. 
 
 [![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)](https://www.eq19.com/addition/#structure-minor-hexagons)
 
-So basically  there is a power transformation between an addition of `3 + 4 = 7` in to their multiplication of `3 x 4 = 12` where this 7 will be treated as one of 12's member.
+So basically  there is a power transformation between ***addition*** of `3 + 4 = 7` in to their ***multiplication*** of `3 x 4 = 12` where this 7 will be treated as one of 12's member.
 
 ***(11 x 7) + 13 x (6 + 1) = 24 x 7 = 168***
 
@@ -36,7 +36,7 @@ So basically  there is a power transformation between an addition of `3 + 4 = 7`
                 {98}                                        |   └── 13
 ```
 
-Therefore this 12's treatment will involve at least 11 groups runner and one (1) profile of the 7's transformation. We collect them in [`11 + 7 = 18 gists`](https://gist.github.com/eq19) as below.
+Therefore this 12's treatment will involve at least ***11 groups of runner*** and one (1) profile of the 7's transformation. We collect them in [`11 + 7 = 18 gists`](https://gist.github.com/eq19) as below.
 
 ```sh
 $ gh api -H "${HEADER}" /users/eq19/gists --jq '.[].url'
@@ -62,7 +62,7 @@ https://api.github.com/gists/b32915925d9d365e2e9351f0c4ed786e 2 group1
 https://api.github.com/gists/0ce5848f7ad62dc46dedfaa430069857 1 eq19/* 37
 ```
 
-By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as bilateral way and twisted them by such a kind of double strands:
+By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as ***bilateral way*** and twisted them by such a kind of double strands:
 
 ```sh
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
@@ -87,9 +87,9 @@ https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
-Later we concluded that these strands would not be possible if we assign only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
+Later we concluded that this bilateral would not be possible if we assign only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
 
-By these `11 and 13` we will bring you to the 168 primes of _[24 cell hexagons](https://www.eq19.com/addition/#structure-true-prime-pairs)_
+By these `11 + 13 = 24` we will bring you to the ***168 primes*** of _[24 cell hexagons](https://www.eq19.com/addition/#structure-true-prime-pairs)_
 
 ## Orbital structure
 
