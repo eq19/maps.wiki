@@ -118,6 +118,6 @@ Plotting ***40th prime scheme*** of the three (3) layers with all the features o
 
 [![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/addition/file02.html#reversal-behaviour)
 
-By the next prime level within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
+By [the next prime level](https://www.eq19.com/maps/) within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
 The only difference is _the base unit_ to be assigned in to the lexer `(Id: 33)`.<br>It is now carrying the above `p(33) = 10143`.
