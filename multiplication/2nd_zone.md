@@ -62,7 +62,7 @@ https://api.github.com/gists/b32915925d9d365e2e9351f0c4ed786e 2 group1
 https://api.github.com/gists/0ce5848f7ad62dc46dedfaa430069857 1 eq19/* 37
 ```
 
-Later we came to a conclusion that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be 13 all together:
+By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as bilateral way:
 
 ```sh
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
@@ -87,7 +87,7 @@ https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
-By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as bilateral way.
+Later we came to a conclusion that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be 13 all together.
 
 ## Orbital structure
 
