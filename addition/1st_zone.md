@@ -267,9 +267,12 @@ So the above seven (7) primes will act then as ***[their partitions](https://www
 
 ## Structure: Minor Hexagons
 
+When you refer to the website of prime hexagon, there are statements mentioned by the provider which bring us in to an attention. We put some of them below.
+
 ```note
-Similarly, I have a six colored dice in the form of the hexagon.  If I take a known, logical sequence of numbers, say 10, 100, 1000, 10000, and look at their spins in the hexagon, the resulting colors associated with each number should appear random – ***unless the sequence I’m investigating is linked to the nature of the prime numbers***.<br><br>
-That is, if the powers of 10 all returned with blue spin, or as a series of rainbows, or evenly alternating colors or other non-random results, ***then I’d say prime numbers appear to have a linkage to 10.  I may not know what the the linkage is, just that it appears to exist**" _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
+Similarly, I have a six colored dice in the form of the hexagon.  If I take a known, logical sequence of numbers, say 10, 100, 1000, 10000, and look at their spins in the hexagon, the resulting colors associated with each number should appear random – ***unless the sequence I’m investigating is linked to the nature of the prime numbers***.
+
+That is, if the powers of 10 all returned with blue spin, or as a series of rainbows, or evenly alternating colors or other non-random results, ***then I’d say prime numbers appear to have a linkage to 10.  I may not know what the the linkage is, just that it appears to exist*** _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
 ```
 
 ![image](https://github.com/eq19/eq19.github.io/assets/36441664/8997b388-e0b8-481f-a763-76a46a07e085)
