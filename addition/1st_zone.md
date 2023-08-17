@@ -249,7 +249,7 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should be a tight connection between the prime within 1000 with the 24-cell hexagon.
+The fact is that the number of 168 divided by 24 is ***exactly seven (7)***. So there should be a tight connection between the prime within 1000 with the _[24-cell hexagon](https://www.eq19.com/multiplication/#assigning-a-lexer)_.
 
 ```note
 A Prime Hexagon is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime number is encountered. Since prime numbers are never multiples of two or three, all numbers from "2" to infinity are confined within a ***24-cell hexagon*** _([GitHub: kaustubhcs/prime-hexagon](https://github.com/kaustubhcs/prime-hexagon#prime-hexagon))_.
