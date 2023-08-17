@@ -89,7 +89,7 @@ https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 
 Later we concluded that this bilateral would not be possible if we assign only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
 
-By these `11 + 13 = 24` we will bring you to the ***168 primes*** of _[24 cell hexagons](https://www.eq19.com/addition/#structure-true-prime-pairs)_
+These are the ones that will bring [`11 + 13 = 24 cell hexagons`](https://www.eq19.com/addition/#structure-true-prime-pairs) of ***168 primes***.
 
 ## Orbital structure
 
