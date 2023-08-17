@@ -7,7 +7,7 @@
 
 # Identition Zones (37-102)
 
-By this image you would see how the exponentiation zones should work. But there is still not enough. Nowadays scientist come in to the conclusion that there should be an extra dimensions involved.
+By this image you would see how the exponentiation zones should actually work on our solar system. But there is still not enough. Nowadays scientist come in to the conclusion that there should be an extra dimensions involved.
 
 ```note
 Five consistent versions of superstring theory were developed before it was conjectured in the mid-1990s that they were all different limiting cases of a single theory in **11 dimensions** known as M-theory _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
@@ -15,7 +15,7 @@ Five consistent versions of superstring theory were developed before it was conj
 
 [![Solar Ststem](https://user-images.githubusercontent.com/8466209/223703153-6ea330bf-92e8-433b-9ebe-660430a87a29.gif)](https://www.eq19.com/exponentiation/#subclasses-of-partition)
 
-The extra dimensions play a crucial role in string theory and typically it would take a very complicated form. It is not even showed in the function of _Euler Identity_ which brings the three (3) operations of addition, multiplication and exponentiation. That is the reason why we bring this identition zones.
+The extra dimensions play a crucial role in string theory and typically it would take a very complicated form. It is not even showed in the function of _[Euler Identity](https://www.eq19.com/#eulers-identity)_ which brings the three (3) operations of addition, multiplication and exponentiation.
 
 ```tip
 The concept of eleven dimensions is a theoretical one in physics and cosmology, specifically in the realm of string theory and M-theory. These theories propose that our observable universe is made up of 11 dimensions, rather than the traditional three dimensions of length, width, and height, and the fourth dimension of time. The additional dimensions are thought to be compactified or curled up, meaning that they are not directly observable by us in our everyday experience.As for the cosmic philosophy, it is important to note that these theories are still considered speculative and have not been proven through experimental evidence. However, they do offer a new perspective on the nature of our universe and the fundamental forces that govern it. Some scientists and philosophers argue that these theories may provide new insights into the origins of the universe and the nature of reality itself. Ultimately, the concept of eleven dimensions is a fascinating area of study that continues to inspire new research and discoveries in the field of physics and cosmology. _(ChatGPT)_
@@ -27,7 +27,9 @@ Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions repres
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
-Despite the theories are still considered speculative, we are going to take them in to our main topics. Below is our way to generate the separation between each others.
+Despite the theories are still considered speculative, we are going to take them in to our main topics. That is the reason why we bring this identition zones of 11 dimensions. 
+
+Below is our way to generate the separation between each others.
 
 ## Orbital Transformation
 
