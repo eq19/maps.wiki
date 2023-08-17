@@ -62,7 +62,7 @@ https://api.github.com/gists/b32915925d9d365e2e9351f0c4ed786e 2 group1
 https://api.github.com/gists/0ce5848f7ad62dc46dedfaa430069857 1 eq19/* 37
 ```
 
-By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as bilateral way:
+By the prime hexagon the 19th spin is touching back to the first node. So the workflow will be proceeded as bilateral way and twisted them by such a kind of double strands:
 
 ```sh
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
@@ -87,7 +87,7 @@ https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
-Later we came to a case that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
+Later we concluded that these strands would not be possible if we assign only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
 
 By these `11 and 13` we will bring you to the 168 primes of _[24 cell hexagons](https://www.eq19.com/addition/#structure-true-prime-pairs)_
 
