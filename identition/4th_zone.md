@@ -116,7 +116,7 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 Plotting ***40th prime scheme*** of the three (3) layers with all the features of 3rd prime identity as explained above then they would form their recycing through the three (3) times bilateral 9 sums as shown below.
 
-[![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs)
+[![default](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/addition/file02.html#reversal-behaviour)
 
 By the next prime level within these 1000 there are fractions that taking identities as 168 primes in the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
