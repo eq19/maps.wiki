@@ -98,7 +98,7 @@ Proceeding, the number line begins to coil upon itself; 20 lands on 2’s cell, 
 [![Defining the Prime Hexagon](https://github.com/eq19/eq19.github.io/assets/8466209/71ba3b6c-54aa-4587-af5f-abd2af4b968a)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
 ```note
-I believe these data suggest prime numbers are linked in some way to pi. _([HexSpin](https://www.hexspin.com/minor-hexagons/))_
+The spin states for the powers of pi. The Prime Hexagon is an integer environment, so pi powers are truncated. I believe these data suggest ***prime numbers are linked in some way to pi***. _([HexSpin](https://www.hexspin.com/minor-hexagons/))_
 ```
 
 ![](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
