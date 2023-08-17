@@ -36,7 +36,7 @@ So basically  there is a power transformation between an addition of `3 + 4 = 7`
                 {98}                                        |   └── 13
 ```
 
-Therefore this 12's treatment will involve at least 11 groups runner and one (1) profile of the 7's transformation. We collect them in [18 gists](https://gist.github.com/eq19) as below.
+Therefore this 12's treatment will involve at least 11 groups runner and one (1) profile of the 7's transformation. We collect them in [`11 + 7 = 18 gists`](https://gist.github.com/eq19) as below.
 
 ```sh
 $ gh api -H "${HEADER}" /users/eq19/gists --jq '.[].url'
