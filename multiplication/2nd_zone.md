@@ -15,7 +15,7 @@ By prime hexagon we can see that the number seven (7), hold the power to make th
 
 [![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)](https://www.eq19.com/addition/#structure-minor-hexagons)
 
-So basically  there is a power transformation between an addition of `3 + 4 = 7` in to their multiplication in to `3 x 4 = 12` where this 7 will be treated as one of 12's member.
+So basically  there is a power transformation between an addition of `3 + 4 = 7` in to their multiplication of `3 x 4 = 12` where this 7 will be treated as one of 12's member.
 
 ***(11 x 7) + 13 x (6 + 1) = 24 x 7 = 168***
 
@@ -87,7 +87,7 @@ https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
-Later we came to a conclusion that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
+Later we came to a case that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be `11 + 2 = 13's` all together.
 
 ## Orbital structure
 
