@@ -87,7 +87,7 @@ https://api.github.com/gists/765ddc69e339079a5a64b56c1d46e00f 14 feed
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 ```
 
-Later we came to a conclusion that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be 11+2=13's all together.
+Later we came to a conclusion that it would not be possible if we use only one (1) profile. Therefore we add another profile so they would be `11+2=13's` all together.
 
 ## Orbital structure
 
