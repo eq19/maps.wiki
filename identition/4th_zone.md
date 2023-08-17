@@ -23,15 +23,15 @@ The concept of eleven dimensions is a theoretical one in physics and cosmology, 
 
 ![M-theory](https://github.com/eq19/eq19.github.io/assets/8466209/38b6bb71-6e4b-4020-aa59-03d83873ffc5)
 
-Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions represent all related key knowledges of modern physics. Moreover a model that represents [Quark-Gluon Plasma](https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma), with fundamental forces in the early stage after Big Bang.
-
-[![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
-
 Despite the theories are still considered speculative, we are going to take them in to our main topics. That is the reason why we bring this identition zones of 11 dimensions. 
 
 Below is our way to generate the separation between each others.
 
 ## Orbital Transformation
+Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions represent all related key knowledges of modern physics. Moreover a model that represents [Quark-Gluon Plasma](https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma), with fundamental forces in the early stage after Big Bang.
+
+[![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
+
 
 ```note
 The concept was introduced by [Freeman Dyson](https://en.m.wikipedia.org/wiki/Freeman_Dyson) in a paper published in the journal [Eureka](https://en.m.wikipedia.org/wiki/Eureka_(University_of_Cambridge_magazine)). It was [presented](https://en.m.wikipedia.org/wiki/Rank_of_a_partition#cite_note-Dyson-1) in the context of a study of certain [congruence](https://en.m.wikipedia.org/wiki/Congruence_relation) properties of the [partition function](https://en.m.wikipedia.org/wiki/Partition_function_(number_theory)) discovered by the Indian mathematical genius [Srinivasa Ramanujan](https://en.m.wikipedia.org/wiki/Srinivasa_Ramanujan). _([Wikipedia](https://en.wikipedia.org/wiki/Rank_of_a_partition))_
