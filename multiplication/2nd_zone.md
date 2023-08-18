@@ -187,8 +187,7 @@ The main different with gist is that wiki is allowing folder. So we can sort the
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/fac1da62-ebca-4995-8550-821b2d838305)
 
-This feature are the solution to arrange 30 files located in in four (4) of zone folders. 
-to cope with the _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_. Let's find what we can do with it.
+This feature are the solution to arrange 30 files located in in four (4) of zone folders to cope with the _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_. Let's find what we can do with it.
 
 ## Parsering Structure
 
