@@ -179,8 +179,11 @@ Gists and Wiki are actually Git repositories, which means that you can fork or c
 
 [![4 zomes](https://user-images.githubusercontent.com/8466209/260595027-4546951a-fbac-4397-90e2-442a6a17d627.png)](https://github.com/eq19/eq19.github.io/wiki)
 
+The main different with gist is that wiki is allowing folder. So we can sort the files regardless where it is located in every folders. 
+
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/fac1da62-ebca-4995-8550-821b2d838305)
 
+This feature are the solution to arrange file get the MEC30 structure.
 ## Parsering Structure
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
