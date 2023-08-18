@@ -144,6 +144,10 @@ This eleven (11) things will be discussed later in _[identition zones](https://w
 
 We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. Here is the example of the code:
 
+```tip
+Gists provide a simple way to share code snippets with others. Every gist is a Git repository, which means that it can be forked and cloned. If you are signed in to GitHub when you create a gist, the gist will be associated with your account and you will see it in your list of gists when you navigate to your gist home page. _([GitHub](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists#about-gists))_
+```
+
 ```bash
 #!/usr/bin/env bash
 
@@ -183,7 +187,7 @@ find /tmp/gistdir -type d -name .git -prune -exec rm -rf {} \; && find /tmp/gist
 
 Gists and Wiki are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author. The wiki will look like as below;
 
-```note
+```tip
 Every repository on GitHub.com comes equipped with a section for hosting documentation, called a wiki. You can use your repository's wiki to share long-form content about your project, such as how to use it, how you designed it, or its core principles. _([GitHub](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis))_
 ```
 
