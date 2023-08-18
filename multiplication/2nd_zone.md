@@ -89,11 +89,15 @@ https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 30
 
 We concluded later on that this bilateral would not come to be possible if only one (1) profile is assigned. Therefore we add another profile so they would be `11 + 2 = 13's`.
 
-These are the ones that will bring `11 + 13 = 24 cell hexagons` of ***[168 primes](https://www.eq19.com/addition/#structure-true-prime-pairs)***.
+These are the ones that bring [`11 + 13 = 24 cell hexagons`](https://www.eq19.com/addition/#structure-true-prime-pairs).
 
 ## Orbital structure
 
-![](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
+The the main reason of assigning two (2) profiles instead of only one (1) is that we have to accommodate the two (2) major types of primes numbers.
+
+![twin primes](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
+
+There are primes number called twin primes. Their profile reflect module 6 view of numbers which is the same as happens with the minor hexagons.
 
 ```note
 Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
