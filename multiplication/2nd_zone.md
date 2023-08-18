@@ -132,7 +132,7 @@ https://api.github.com/gists/80c8098f16f3e6ca06893b17a02d910e 11 group10
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 ```
 
-So by the exponentiation zone they will end up as 7 days (***sun***) and 12 months (***moon**") while the 11 will represent outside the orbit such as ***11 stars*** or galaxys.
+So by the exponentiation zone they will end up as 7 days (***sun***) and 12 months (***moon***) while the 11 will represent outside the orbit (***stars*** or ***galaxies***).
 
 ## MEC30 structure
 
