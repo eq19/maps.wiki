@@ -136,7 +136,7 @@ So by the exponentiation zone they will end up as 7 days (***sun***) and 12 mont
 
 ## MEC30 structure
 
-We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. Here is the example of the programming code using bash:
+We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. Here is the example of the code:
 
 ```bash
 #!/usr/bin/env bash
