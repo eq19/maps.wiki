@@ -105,7 +105,7 @@ Cell types are interesting, but they simply reflect a ***modulo 6 view of number
 
 [![Proof of Confinement](https://github.com/eq19/eq19.github.io/assets/8466209/ad0a0dc3-9f4d-4fb3-8a59-4c798fbe7bf7)](https://www.hexspin.com/proof-of-confinement/)
 
-By our project the scheme will be treated as the sun and the moon orbit where this 31 is the maximum days of a month so they will end up ***7 days*** (sun) and ***12 months*** (moon):
+By our project the scheme will be treated as the sun and the moon orbit where this 31 is the maximum days of a month:
 
 ```sh
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 1
@@ -131,6 +131,8 @@ https://api.github.com/gists/b541275ab7deda356feef32d600e44d8 10 group9
 https://api.github.com/gists/80c8098f16f3e6ca06893b17a02d910e 11 group10
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 ```
+
+So by the exponentiation zone they will end up as ***7 days*** (sun) and ***12 months*** (moon) while the 11 will represent 11 stars or galaxys.
 
 ## MEC30 structure
 
