@@ -134,7 +134,7 @@ https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 
 So by the exponentiation zone they will end up as 7 days (***sun***) and 12 months (***moon***) while the 11 will represent the ones outside the orbit (***stars*** or ***galaxies***).
 
-## MEC30 structure
+## MEC30 Structure
 
 We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. Here is the example of the code:
 
@@ -183,9 +183,11 @@ The main different with gist is that wiki is allowing folder. So we can sort the
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/fac1da62-ebca-4995-8550-821b2d838305)
 
-This feature are the solution to arrange file get the MEC30 structure.
+This feature are the solution to arrange the files to cope with the _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_.
 
 ## Parsering Structure
+
+By this point we come to the position where the lexer is being assigned per MEC30. 
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
