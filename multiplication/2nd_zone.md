@@ -132,11 +132,11 @@ https://api.github.com/gists/80c8098f16f3e6ca06893b17a02d910e 11 group10
 https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 ```
 
-So by the exponentiation zone they will end up as 7 days (***sun***) and 12 months (***moon***) while the 11 will represent outside the orbit (***stars*** or ***galaxies***).
+So by the exponentiation zone they will end up as 7 days (***sun***) and 12 months (***moon***) while the 11 will represent the ones outside the orbit (***stars*** or ***galaxies***).
 
 ## MEC30 structure
 
-Gists are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author.
+We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. 
 
 ```bash
 #!/usr/bin/env bash
@@ -174,6 +174,8 @@ find /tmp/workdir/identition -type f -name "*.md" -prune -exec sh -c 'mv -f "$1"
 find /tmp/workdir/exponentiation -type f -name "*.md" -prune -exec sh -c 'mv -f "$1" "${1%/*}/README.md"' sh {} \;
 find /tmp/gistdir -type d -name .git -prune -exec rm -rf {} \; && find /tmp/gistdir -type f -name "README.md" -exec rm -rf {} \;
 ```
+
+Gists and Wiki are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author.
 
 [![4 zomes](https://user-images.githubusercontent.com/8466209/260595027-4546951a-fbac-4397-90e2-442a6a17d627.png)](https://github.com/eq19/eq19.github.io/wiki)
 
