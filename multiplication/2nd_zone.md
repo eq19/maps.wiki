@@ -42,6 +42,10 @@ So basically  there is a power transformation between ***addition*** of `3 + 4 =
 
 Therefore this 12's treatment will involve at least ***11 groups of runner*** and one (1) profile of the 7's transformation. We collect them in [`11 + 7 = 18 gists`](https://gist.github.com/eq19) as below.
 
+```tip
+Gists provide a simple way to share code snippets with others. Every gist is a Git repository, which means that it can be forked and cloned. If you are signed in to GitHub when you create a gist, the gist will be associated with your account and you will see it in your list of gists when you navigate to your gist home page. _([GitHub](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists#about-gists))_
+```
+
 ```sh
 $ gh api -H "${HEADER}" /users/eq19/gists --jq '.[].url'
 
@@ -147,10 +151,6 @@ This eleven (11) things will be discussed later in _[identition zones](https://w
 ## MEC30 Structure
 
 We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. Here is the example of the code:
-
-```tip
-Gists provide a simple way to share code snippets with others. Every gist is a Git repository, which means that it can be forked and cloned. If you are signed in to GitHub when you create a gist, the gist will be associated with your account and you will see it in your list of gists when you navigate to your gist home page. _([GitHub](https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists#about-gists))_
-```
 
 ```bash
 #!/usr/bin/env bash
