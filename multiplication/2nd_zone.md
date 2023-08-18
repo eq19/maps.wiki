@@ -138,6 +138,8 @@ https://api.github.com/gists/4ffc4d02579d5cfd336a553c6da2f267 12 group11 77
 
 So by the exponentiation zone they will end up as 7 days (***sun***) and 12 months (***moon***) while the 11 will represent the ones outside the orbit (***stars*** or ***galaxies***).
 
+This eleven (11) things will be discussed later in _[identition zones](https://www.eq19.com/identition/)_.
+
 ## MEC30 Structure
 
 We are going to manage the relation of all the involved things in the scheme above using wiki and gist available by GitHub. Here is the example of the code:
