@@ -97,7 +97,7 @@ The the main reason of assigning two (2) profiles instead of only one (1) is tha
 
 ![twin primes](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
 
-There are primes number called twin primes. Their profile reflect module 6 view of numbers which is the same as happens with the minor hexagons.
+There are primes number called twin primes. They have a profile reflect module 6 view of numbers which is the same as happens with the minor hexagons.
 
 ```note
 Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
