@@ -175,7 +175,7 @@ find /tmp/workdir/exponentiation -type f -name "*.md" -prune -exec sh -c 'mv -f 
 find /tmp/gistdir -type d -name .git -prune -exec rm -rf {} \; && find /tmp/gistdir -type f -name "README.md" -exec rm -rf {} \;
 ```
 
-Gists and Wiki are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author.
+Gists and Wiki are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author. The wiki will look like as below;
 
 [![4 zomes](https://user-images.githubusercontent.com/8466209/260595027-4546951a-fbac-4397-90e2-442a6a17d627.png)](https://github.com/eq19/eq19.github.io/wiki)
 
