@@ -105,7 +105,7 @@ Cell types are interesting, but they simply reflect a ***modulo 6 view of number
 
 [![Proof of Confinement](https://github.com/eq19/eq19.github.io/assets/8466209/ad0a0dc3-9f4d-4fb3-8a59-4c798fbe7bf7)](https://www.hexspin.com/proof-of-confinement/)
 
-By our project the scheme of this 31 will be treated as the same as the maximum days of a month so the configuration will end up as an orbital structure of time which is comprising ***7 days*** (sun) and ***12 months*** (moon):
+By our project the scheme will be treated as the sun and the moon orbit where this 31 is the maximum days of a month so they will end up ***7 days*** (sun) and ***12 months*** (moon):
 
 ```sh
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 1
