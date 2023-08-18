@@ -183,6 +183,10 @@ find /tmp/gistdir -type d -name .git -prune -exec rm -rf {} \; && find /tmp/gist
 
 Gists and Wiki are actually Git repositories, which means that you can fork or clone any gist, even if you aren't the original author. The wiki will look like as below;
 
+```note
+Every repository on GitHub.com comes equipped with a section for hosting documentation, called a wiki. You can use your repository's wiki to share long-form content about your project, such as how to use it, how you designed it, or its core principles. _([GitHub](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis))_
+```
+
 [![4 zomes](https://user-images.githubusercontent.com/8466209/260595027-4546951a-fbac-4397-90e2-442a6a17d627.png)](https://github.com/eq19/eq19.github.io/wiki)
 
 The main different with gist is that wiki is allowing folder. So we can sort the files regardless where the folder that contained the file is located. 
