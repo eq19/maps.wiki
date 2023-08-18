@@ -187,7 +187,7 @@ This feature are the solution to arrange the files to cope with the _[MEC30 Stru
 
 ## Parsering Structure
 
-By this point we come to the position where the lexer is being assigned per MEC30. 
+By this point we come to the position where the lexer is being assigned per MEC30 using 30 files located in in four (4) of zone folders. 
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
