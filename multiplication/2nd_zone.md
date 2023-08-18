@@ -13,6 +13,10 @@
 
 By prime hexagon we can see that the number seven (7), hold the power to make the prime spin remain on the track. This power is then transfered to ***twelve (12) spins***. 
 
+```note
+Surprisingly, the 24-cell hexagon confines all natural numbers. The reason: no prime numbers occupy a cell with a right or left wall on the t-hexagon’s outer boundary, other than 2 and 3, the initial primes that forced the number line into this complex coil. Without a prime number in the outer set of triangles, the number line does not change to an outward course and remains forever contained in the 24 cells shown above. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
+```
+
 [![Structure: Minor Hexagons](https://user-images.githubusercontent.com/8466209/253148724-8dffc1e4-e2a9-478e-ae13-7bb1c0303406.png)](https://www.eq19.com/addition/#structure-minor-hexagons)
 
 So basically  there is a power transformation between ***addition*** of `3 + 4 = 7` in to their ***multiplication*** of `3 x 4 = 12` where this 7 will be treated as one of 12's member.
