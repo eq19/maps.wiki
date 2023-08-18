@@ -191,7 +191,9 @@ By this point we come to the position where the lexer is being assigned per MEC3
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
+```note
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
+```
 
 ***37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)***
 
