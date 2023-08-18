@@ -188,11 +188,11 @@ The main different with gist is that wiki is allowing folder. So we can sort the
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/fac1da62-ebca-4995-8550-821b2d838305)
 
 This feature are the solution to arrange 30 files located in in four (4) of zone folders. 
-to cope with the _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_.
+to cope with the _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_. Let's find what we can do with it.
 
 ## Parsering Structure
 
-By this point we come to the position where the lexer is being assigned per MEC30. Let's find what we can do with it.
+By this point we come to the position where the lexer is being assigned per MEC30. 
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
 
