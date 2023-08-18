@@ -97,7 +97,7 @@ The the main reason of assigning two (2) profiles instead of only one (1) is tha
 
 ![twin primes](https://user-images.githubusercontent.com/8466209/199381132-1c2beef1-d8a1-4bdf-8e11-37c71c5aaa39.png)
 
-There are primes number called twin primes. By a group of number up to 31 they have a profile reflect module 6 view of numbers as happens with the minor hexagons.
+There are primes number called twin primes. By a group of number ***up to 31*** they have a profile reflect module 6 view of numbers as happens with the minor hexagons.
 
 ```note
 Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered.   The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
@@ -105,7 +105,7 @@ Cell types are interesting, but they simply reflect a ***modulo 6 view of number
 
 [![Proof of Confinement](https://github.com/eq19/eq19.github.io/assets/8466209/ad0a0dc3-9f4d-4fb3-8a59-4c798fbe7bf7)](https://www.hexspin.com/proof-of-confinement/)
 
-By our project this scheme of 31 will be treated as the same as the maximum days of a month so they will become an orbital structure of time which is comprising 7 days (sun) and 12 months (moon):
+By our project this scheme of 31 will be treated as the same as the maximum days of a month so the configuration will end up as an orbital structure of time which is comprising 7 days (sun) and 12 months (moon):
 
 ```sh
 https://api.github.com/gists/f78d4470250720fb18111165564d555f 13 maps 1
