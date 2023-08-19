@@ -201,13 +201,19 @@ The main different with gist is that wiki is allowing folder. So we can sort the
 
 [![main spin](https://github.com/eq19/eq19.github.io/assets/8466209/d29de686-b885-40aa-a585-0665a56cca9a)](https://www.eq19.com/#eulers-identity)
 
-This feature are the solution to arrange 30 files located in in four (4) of zone folders to cope with the _[Prime Spin]()_ and _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_. Let's find what we can do with it.
+This feature are the solution to arrange 30 files located in in four (4) of zone folders to cope with the _[Prime Spin](https://www.eq19.com/addition/#prime-hexagon)_ and _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_. Let's find what we can do with it.
 
 ## Parsering Structure
 
-By this point we come to the position where the lexer is being assigned per MEC30. 
+By this point we come to the position where the lexer is being assigned per MEC30. Base on the its spin as shown in the above picture this lexer is assigned by `Id: 33`.
+
+```note
+Because the value 30 is the first (common) product of the first 3 primes. And this 30th order repeats itself to infinity. Even in the first 30s system, therefore, the positions are fixed in which the number information positions itself to infinity. We call it the first member of the MEC 30. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en))_ 
+```
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/#eulers-identity)
+
+You may see that the spins are going backward starting with `Id: 31`. This is identical with the rotation curve of energy distribution by the MEC30.
 
 ```note
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
@@ -217,9 +223,15 @@ According to the results of Princeton University USA in 1972, the distribution o
 
 ![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
 
+Below is the scheme showing how the parsering will take the place. These positions: 1 7 11 13 17 19 23 29. We refer to this basic system as MEC30. By repeating the positions we show the function of the basic system in the next step.
+
 ![](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
 
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. 
+
+```note
+We call this double strand a convolution, which results in an opposite arrangement. It represents the natural vibration, thus also the redundant vibrations in the energy transfer. In the 6 For example, in the graph, the even number 60 is folded. At folding of the even number 60 6 result in ***8 prime pairs***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en))_
+```
 
 ![](https://user-images.githubusercontent.com/8466209/244855108-b80b3c2e-1a13-4b55-828a-72ed15b448dd.png)
 
