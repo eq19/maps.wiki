@@ -225,7 +225,7 @@ According to the results of Princeton University USA in 1972, the distribution o
 
 Below is the scheme showing how the parsering will take the place. These positions: 1 7 11 13 17 19 23 29. We refer to this basic system as MEC30. By repeating the positions we show the function of the basic system in the next step.
 
-![](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
+[![parsering](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)](https://www.eq19.com/#eulers-identity)
 
 Here we can see that the transformation from 7 to 12 is actually started from the prime 13. So the power of 7 is transfered to 77 by the prime pair 11 and 13. 
 
