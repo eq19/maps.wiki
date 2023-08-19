@@ -235,14 +235,16 @@ We call this double strand a convolution, which results in an opposite arrangeme
 
 ![](https://user-images.githubusercontent.com/8466209/244855108-b80b3c2e-1a13-4b55-828a-72ed15b448dd.png)
 
-By observing more detail we spread the power of 7.
+By observing more detail we spread the power of 7. As you can see on the left sidebar (dekstop mode) A total of 102 items will be reached by the end of `Id: 35`. So when they transfered to `Id: 36` it will cover [`11 x 6 = 66 items`](https://www.eq19.com/exponentiation/) thus the total will be `102 + 66 = 168`
 
 ***168 + 329 + 289 - 619 - 30 - 30 - 5 = 786 - 619 - 65 = 102***
 
 [![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
 
-The implementation from addition folder 1 will be exposed by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
+Using the javascript library from _Chevotrain_ and data parser from _Jekyll/Liquid_ finally we found the correlation between the lexer and parser as below:
 
 [![Parsering](https://github.com/eq19/eq19.github.io/assets/8466209/50fbc0a0-7441-4800-97aa-265b0dfd2ac2)](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)
+
+The implementation from addition folder 1 will be exposed by the exponentiation folder 7 meanwhile the folder 12 of multiplication goes to identition zone of 11 folders.
 
 So they are `4 folders (1, 7, 11, 12)` remain inviolable by the gist.
