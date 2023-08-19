@@ -215,7 +215,7 @@ Because the value 30 is the first (common) product of the first 3 primes. And th
 
 You may see that the spins are going backward starting with `Id: 31`. This is identical with the rotation curve of energy distribution by the MEC30.
 
-```note
+```tip
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
 ```
 
