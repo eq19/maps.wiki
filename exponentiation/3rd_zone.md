@@ -147,6 +147,10 @@ By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000
 
 ![forex-traders-lessons?page=330](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)
 
+```tip
+W.D. Gann: “Stocks make important changes in trend every 30,60,120,150,210,240,300,330,360 days or degrees from any important top or bottom. April 20th is 120 days or 120° from December 22nd”
+```
+
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/defe3aa5-ab70-4fd6-9412-b19c21a4ffaf)
 
 [![gann hexagon chart](https://github.com/eq19/eq19.github.io/assets/8466209/c6c0f731-a482-40c0-8447-b959fbb9d06a)](https://www.eq19.com/identition/)
