@@ -11,11 +11,18 @@
 
 ## Background of exponentiation
 
+```note
+In 1748, [Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) introduced variable exponents, and, implicitly, non-integer exponents by writing:
+Consider exponentials or powers in which the exponent itself is a variable. It is clear that quantities of this kind are not [algebraic functions](https://en.m.wikipedia.org/wiki/Algebraic_function), since in those the exponents must be constant. _(Wikipedia)_
+```
+
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/cbedf6df-d42e-4717-94a6-3b39d026a32c)
 
 [![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://www.eq19.com/multiplication/#transformation-to-exponentiation)
 
+```tip
 In the standard (Mispar hechrechi) version of gematria, each letter is given a numerical value between 1 and 400, as shown in the following table. In the Mispar gadol variation, the five final letters are given their own values, ranging from 500 to 900.
+```
 
 ***Δ prime = 114th prime - 19 = (6 x 19)th prime - 19 = 619 - 19 = 600***
 
@@ -103,17 +110,23 @@ The spin states for the powers of pi. The Prime Hexagon is an integer environmen
 
 ![](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
 
+```tip
 The Ulam spiral or prime spiral is a graphical depiction of the set of prime numbers, devised by mathematician Stanisław Ulam in 1963 and popularized in Martin Gardner's Mathematical Games column in Scientific American a short time later.
+```
 
 [![](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)
 
->Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in the spiral correspond to quadratic polynomials, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
+```note
+Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in the spiral correspond to quadratic polynomials, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
+```
 
 [![prime Sacks_spiral](https://user-images.githubusercontent.com/8466209/229820606-b2bbd7fb-3300-4507-8080-fb27ed6fd512.png)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sacks_spiral.svg/120px-Sacks_spiral.svg.png)
 
 In the second opposing member, the position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 11 as a prime number is now forced to determine _a new axis-symmetrical zero position_.
 
->Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
+```tip
+Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
+```
 
 ![MEC30 Localization](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
 
