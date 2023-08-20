@@ -17,6 +17,10 @@
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/cbedf6df-d42e-4717-94a6-3b39d026a32c)
 
+```note
+In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant. Both the matrix and (if applicable) the determinant are often referred to simply as the Jacobian in literature. _(Wikipedia)_
+```
+
 [![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://www.eq19.com/multiplication/#transformation-to-exponentiation)
 
 ```tip
