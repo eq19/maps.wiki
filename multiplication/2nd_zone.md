@@ -215,8 +215,8 @@ Because the value 30 is the first (common) product of the first 3 primes. And th
 
 You may see that the spins are going backward starting with `Id: 31`. This is identical with the rotation curve of energy distribution by the MEC30.
 
-```tip
-According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
+```note
+In the second opposing member, the position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 11 as a prime number is now forced to determine _a new axis-symmetrical zero position_.
 ```
 
 ***37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)***
@@ -224,6 +224,10 @@ According to the results of Princeton University USA in 1972, the distribution o
 ![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
 
 Below is the scheme showing how the parsering will take the place. These positions: 1 7 11 13 17 19 23 29. We refer to this basic system as MEC30. By repeating the positions we show the function of the basic system in the next step.
+
+```tip
+According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
+```
 
 [![parsering](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)](https://www.eq19.com/#eulers-identity)
 
