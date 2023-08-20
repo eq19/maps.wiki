@@ -116,4 +116,4 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 Within identition zones this `p(40)` stands as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs). By [the next prime level](https://www.eq19.com/maps/) there are fractions within these 1000 primes which end up with 168 identities of the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
-The only difference is _the base unit_ to be assigned in to the lexer of [`Id: 33`](https://www.eq19.com/multiplication/#parsering-structure).<br>It is now carrying the above `p(33) = 10143`.
+The only difference is _the base unit_ of the lexer [`(Id: 33)`](https://www.eq19.com/multiplication/#parsering-structure).<br>It is now carrying the above `p(33) = 10143`.
