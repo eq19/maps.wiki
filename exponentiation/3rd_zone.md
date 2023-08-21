@@ -11,7 +11,7 @@
 
 ## Background of exponentiation
 
-In mathematics, exponentiation is an operation involving two numbers, the base and the exponent or power. Exponentiation is written as b<sup>n</sup>, where b is the base and n is the power.
+Exponentiation is an operation involving two numbers, the base and the exponent or power. Exponentiation is written as b<sup>n</sup>, where b is the base and n is the power.
 
 ```note
 [Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) started to use the letter e for the constant in 1727 or 1728, in an unpublished paper on explosive forces in cannons, and in a letter to [Christian Goldbach](https://en.m.wikipedia.org/wiki/Christian_Goldbach) on 25 November 1731. The first appearance of e in a printed publication was in Euler's [Mechanica](https://en.m.wikipedia.org/wiki/Mechanica) (1736). It is unknown why Euler chose the letter e. _([Wikipedia](https://en.wikipedia.org/wiki/E_(mathematical_constant)))_
