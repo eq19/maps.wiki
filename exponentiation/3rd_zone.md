@@ -12,10 +12,10 @@
 ## Background of exponentiation
 
 ```note
-[Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) started to use the letter e for the constant in 1727 or 1728, in an unpublished paper on explosive forces in cannons, and in a letter to [Christian Goldbach](https://en.m.wikipedia.org/wiki/Christian_Goldbach) on 25 November 1731. The first appearance of e in a printed publication was in Euler's [Mechanica](https://en.m.wikipedia.org/wiki/Mechanica) (1736). It is unknown why Euler chose the letter e. _([Wikipedia](https://en.m.wikipedia.org/wiki/E_(mathematical_constant)))_
+[Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) started to use the letter e for the constant in 1727 or 1728, in an unpublished paper on explosive forces in cannons, and in a letter to [Christian Goldbach](https://en.m.wikipedia.org/wiki/Christian_Goldbach) on 25 November 1731. The first appearance of e in a printed publication was in Euler's [Mechanica](https://en.m.wikipedia.org/wiki/Mechanica) (1736). It is unknown why Euler chose the letter e. _([Wikipedia](https://en.wikipedia.org/wiki/E_(mathematical_constant)))_
 ```
 
-[![Letter e](https://user-images.githubusercontent.com/36441664/262036287-d8128613-6bfa-4e14-b63b-3347085ac5f6.png)](https://en.m.wikipedia.org/wiki/E_(mathematical_constant))
+[![Letter e](https://user-images.githubusercontent.com/36441664/262036287-d8128613-6bfa-4e14-b63b-3347085ac5f6.png)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
 
 ```note
 In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant. Both the matrix and (if applicable) the determinant are often referred to simply as the Jacobian in literature. _([Wikipedia](https://en.m.wikipedia.org/wiki/Jacobian_matrix_and_determinant))_
