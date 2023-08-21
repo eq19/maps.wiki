@@ -95,7 +95,7 @@ In the standard (Mispar hechrechi) version of gematria, each letter is given a n
 
 You may see this scheme is build by 3 (three) layers where the next layer will continue the primes object by carrying the tensor of prime [31 and 71](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) of previous layer. So it will return to the beginning position within **[60+40=100 nodes](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618)** per layer.
 
-### Relation to the primes
+### Hexagonal formation
 
 Let's combine them all then we will get 168 which is the total primes out of 1000 numbers. This 168 we will get it also when we combine the 1's and 17's cell of (31+37)+(35+65)=68+100=168.
 
