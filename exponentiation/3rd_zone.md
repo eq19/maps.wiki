@@ -16,6 +16,7 @@
 ```
 
 ![Untitled](https://github.com/eq19/eq19.github.io/assets/8466209/cbedf6df-d42e-4717-94a6-3b39d026a32c)
+![258620913-cbedf6df-d42e-4717-94a6-3b39d026a32c](https://github.com/eq19/eq19.github.io/assets/36441664/d8128613-6bfa-4e14-b63b-3347085ac5f6)
 
 ```note
 In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant. Both the matrix and (if applicable) the determinant are often referred to simply as the Jacobian in literature. _([Wikipedia](https://en.m.wikipedia.org/wiki/Jacobian_matrix_and_determinant))_
