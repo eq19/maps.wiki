@@ -104,6 +104,10 @@ By this tabulation you may see that all the numbers between 37 and 102 are locat
 
 The nodes is converted from 7 to 77 which is 7 times 11. By the prime pair 11 and 13, the total nodes is involving `1 + 7 + 29 + 77 = 37 + 77 = 114 nodes`.
 
+```tip
+Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
+```
+
 ![](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)
 
 ## Euler partition
