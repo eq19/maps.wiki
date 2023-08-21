@@ -223,7 +223,7 @@ The position 19 in the second term gives a redundant value of the template 7 of 
 
 ![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
 
-Below is the scheme showing how the parsering will take the place. These positions: 1 7 11 13 17 19 23 29. We refer to this basic system as MEC30. By repeating the positions we show the function of the basic system in the next step.
+Below is the parsering scheme showing result by repeating the positions in the next step. These positions: 1 7 11 13 17 19 23 29 refer as basic system of the MEC30.
 
 ```tip
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
