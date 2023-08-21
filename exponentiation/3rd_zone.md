@@ -145,7 +145,11 @@ It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian
 
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)
+```note
+With collaborators, we regularly work on projects where we want to understand the taxonomic and functional diversity of microbial community in the context of metadata often recorded under specific hypotheses. Integrating (N-/P- integration; see figure below) these datasets require a fair deal of multivariate statistical analysis for which I have shared the [code](https://userweb.eng.gla.ac.uk/umer.ijaz/bioinformatics/ecological.html) on this website.
+```
+
+![N-/P- integration](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)
 
 ```note
 He designed a new approach to predicting market behavior using several disciplines, including geometry, astrology, astronomy, and ancient mathematics. They say that not long before his death, Gann developed a unique trading system. ***However, he preferred not to make his invention public or share it with anyone***. _([PipBear](https://pipbear.com/price-action-pattern/gann-square-of-9/))_
