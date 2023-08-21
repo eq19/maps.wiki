@@ -131,7 +131,7 @@ Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the prod
 
 ![MEC30 Localization](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
 
-## Subclasses of partition
+## Exponentiation patterns
 
 [![Tensorflow - Batch Jacobian](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
 
