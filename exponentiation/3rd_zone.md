@@ -147,6 +147,10 @@ By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000
 
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)
 
+```note
+He designed a new approach to predicting market behavior using several disciplines, including geometry, astrology, astronomy, and ancient mathematics. They say that not long before his death, Gann developed a unique trading system. ***However, he preferred not to make his invention public or share it with anyone***.
+```
+
 ![forex-traders-lessons?page=330](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)
 
 ```tip
