@@ -133,7 +133,7 @@ Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the prod
 
 ## Subclasses of partition
 
-[![tensorflow](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://github.com/chetabahana/tensorflow/wiki#grounds)
+[![Tensorflow - Batch Jacobian](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian## )
 
 When the subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent .
 
@@ -141,7 +141,7 @@ When the subclasses of partitions are flatten out into a matrix, you want to tak
 It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. You would first flatten out its axes into a matrix, and flatten out the gradient into a vector _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_. 
 ```
 
-[![Batch Jacobian](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))
+[![Hessian matrix for Newton Method](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://en.wikipedia.org/wiki/Hessian_matrix))
 
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
 
@@ -149,19 +149,19 @@ By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000
 With collaborators, we regularly work on projects where we want to understand the taxonomic and functional diversity of microbial community in the context of metadata often recorded under specific hypotheses. Integrating (N-/P- integration; see figure below) these datasets require a fair deal of multivariate statistical analysis for which I have shared the [code](https://userweb.eng.gla.ac.uk/umer.ijaz/bioinformatics/ecological.html) on this website. _([Umer.Ijaz](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro))_
 ```
 
-![N-/P- integration](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)
+[![N-/P- integration](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
 
 ```note
 He designed a new approach to predicting market behavior using several disciplines, including geometry, astrology, astronomy, and ancient mathematics. They say that not long before his death, Gann developed a unique trading system. ***However, he preferred not to make his invention public or share it with anyone***. _([PipBear](https://pipbear.com/price-action-pattern/gann-square-of-9/))_
 ```
 
-![forex-traders-lessons?page=330](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)
+[![The Square of 9](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)](https://pipbear.com/price-action-pattern/gann-square-of-9/)
 
 ```note
 The Hexagon chart begins with a 0 in the center, surrounded by the numbers 1 through 6. ***Each additional layer adds 6 more numbers as we move out, and these numbers are arranged into a Hexagon formation***. This is pretty much as far as Gann went in his descriptions. He basically said, "This works, but you have to figure out how."One method that I've found that works well on ***all these kinds of charts is plotting planetary longitude values on them, and looking for patterns***. On the chart above, each dot represents the location of a particular planet. The red one at the bottom is the Sun, and up from it is Mars. These are marked on the chart. Notice that the Sun and Mars are connected along a pink line running through the center of the chart. The idea is that when two planets line up along a similar line, we have a signal event similar to a conjunction in the sky. ***Any market vibrating to the Hexagon arrangement should show some kind of response to this situation***. _([Wave59](https://www.wave59.com/showcase/121304.asp))_
 ```
 
-[![gann hexagon chart](https://github.com/eq19/eq19.github.io/assets/8466209/c6c0f731-a482-40c0-8447-b959fbb9d06a)](https://www.wave59.com/showcase/121304.asp)
+[![Patterns of planetary longitude](https://github.com/eq19/eq19.github.io/assets/8466209/c6c0f731-a482-40c0-8447-b959fbb9d06a)](https://www.wave59.com/showcase/121304.asp)
 
 ```tip
 W.D. Gann: “Stocks make important changes in trend every ***30, 60, 120, 150, 210, 240, 300, 330, 360*** days or degrees from any important top or bottom. April 20th is 120 days or 120° from December 22nd”
