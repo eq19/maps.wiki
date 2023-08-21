@@ -216,7 +216,7 @@ Because the value 30 is the first (common) product of the first 3 primes. And th
 You may see that the spins are going backward starting with `Id: 31`. This is identical with the rotation curve of energy distribution by the MEC30.
 
 ```note
-In the second opposing member, the position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 11 as a prime number is now forced to determine _a new axis-symmetrical zero position_.
+The position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 11 which is the 11th-prime number 31 is now forced to determine ***a new axis-symmetrical zero position***.  _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en))_ 
 ```
 
 ***37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)***
