@@ -108,7 +108,7 @@ Let's combine them all then we will get 168 which is the total primes out of 100
 
 ### Hexagonal formation
 
-See that we will get it also when we combine the 1's and 17's cell of `(31+37)+(35+65)=68+100=168`.
+Observing more detail of the discussed scheme of 168 we will get it also when we combine the 19's and 17's cell of `(31+37)+(35+65)=68+100=168`.
 
 ```note
 Proceeding, the number line begins to coil upon itself; 20 lands on 2’s cell, 21 on 3’s cell. Prime number 23 sends the number line left to form the fourth hexagon, purple. As it is not a twin, the clockwise progression (rotation) reverses itself. Twin primes ***29 and 31 define the fifth hexagon***, cyan. Finally, 37, again not a twin, reverses the rotation of the system, so 47 can define the yellow hexagon _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_.
