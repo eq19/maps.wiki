@@ -110,7 +110,7 @@ By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4
 
 [![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://eq19.com/addition/#prime-hexagon)
 
-The function that appears in the denominator is _[Partition Function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas ***in the third and fourth lines*** is _[Euler's pentagonal number theorem](https://en.m.wikipedia.org/wiki/Pentagonal_number_theorem)_ where `p(33) = 10143` landed exactly by [`n - 7`](https://eq19.com/addition/#structure-true-prime-pairs).
+The function that appears in the denominator is _[Partition Function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas ***in the third and fourth lines*** is _[Euler's pentagonal number theorem](https://en.m.wikipedia.org/wiki/Pentagonal_number_theorem)_ where `p(33) = 10143` landed exactly by `n - 7`.
 
 ```tip
 Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.
@@ -118,7 +118,7 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 [![Euler_partition_function](https://upload.wikimedia.org/wikipedia/commons/0/05/Euler_partition_function.svg)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
-As explicitly indicated by `n - 7` within identition zones this `p(40)` behave reversal to the exponentiation  zones so it would stands as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs).
+As explicitly indicated by `n - 7` within identition zones this `p(33)` behave reversal to the exponentiation  zones so it would stands as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs).
 
 ```tip
 Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
