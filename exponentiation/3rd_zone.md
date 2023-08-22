@@ -11,19 +11,19 @@
 
 ## Background of exponentiation
 
-Exponentiation is an operation involving two numbers, the base and the exponent or power. Exponentiation is written as b<sup>n</sup>, where b is the base and n is the power.
+Exponentiation is an operation involving two numbers, the base and the exponent or power. Exponentiation is written as ***b<sup>n</sup>***, where ***b*** is the base and ***n*** is the power.
 
 ```note
-[Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) started to use the letter e for the constant in 1727 or 1728, in an unpublished paper on explosive forces in cannons, and in a letter to [Christian Goldbach](https://en.m.wikipedia.org/wiki/Christian_Goldbach) on 25 November 1731. The first appearance of e in a printed publication was in Euler's [Mechanica](https://en.m.wikipedia.org/wiki/Mechanica) (1736). It is unknown why Euler chose the letter e. _([Wikipedia](https://en.wikipedia.org/wiki/E_(mathematical_constant)))_
+[Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) started to use ***the letter e*** for the constant in 1727 or 1728, in an unpublished paper on explosive forces in cannons, and in a letter to [Christian Goldbach](https://en.m.wikipedia.org/wiki/Christian_Goldbach) on 25 November 1731. The first appearance of e in a printed publication was in Euler's [Mechanica](https://en.m.wikipedia.org/wiki/Mechanica) (1736). It is unknown why Euler chose the letter e. _([Wikipedia](https://en.wikipedia.org/wiki/E_(mathematical_constant)))_
 ```
 
 [![Letter e](https://user-images.githubusercontent.com/36441664/262249679-b5d6fc1a-6e42-4775-b09d-965ddd046171.png)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
 
-This exponentiation takes important roles since by the _[multiplication zones](https://www.eq19.com/multiplication/#parsering-structure)_ the MEC30 forms a matrix which is square. So the power of 2 stands as the exponent.
+This exponentiation takes important roles since by the _[multiplication zones](https://www.eq19.com/multiplication/#parsering-structure)_ the MEC30 forms a matrix which is square of  `8 x 8 64 = 8²`. So the power of 2 stands as the exponent.
 
 ![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
 
-Since the first member is 30 then the form is initiated by a matrix of `5 x 6 = 30` which has to be transformed first to `6 x 6 = 36` and finally to MEC30's square of `8 x 8 = 64`. 
+Since the first member is 30 then the form is initiated by a matrix of `5 x 6 = 30` which has to be transformed first to `6 x 6 = 36 = 6²` and finally to the above MEC30's square. 
 
 [![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://www.eq19.com/multiplication/#transformation-to-exponentiation)
 
