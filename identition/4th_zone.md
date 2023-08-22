@@ -102,14 +102,6 @@ By this tabulation you may see that all the numbers between 37 and 102 are locat
            -113 +150 = +37                                             +102 = +139    -113 -114
 ```
 
-The nodes is converted from 7 to 77 which is 7 times 11. By the prime pair 11 and 13, the total nodes is involving `1 + 7 + 29 + 77 = 37 + 77 = 114 nodes`.
-
-```tip
-Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
-```
-
-![](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)
-
 ## Euler partition
 
 By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66.
@@ -125,6 +117,14 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 ```
 
 [![Euler_partition_function](https://upload.wikimedia.org/wikipedia/commons/0/05/Euler_partition_function.svg)](https://www.eq19.com/addition/#structure-true-prime-pairs)
+
+The nodes is converted from 7 to 77 which is 7 times 11. By the prime pair 11 and 13, the total nodes is involving `1 + 7 + 29 + 77 = 37 + 77 = 114 nodes`.
+
+```tip
+Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
+```
+
+![](https://user-images.githubusercontent.com/8466209/253148763-4a982982-4f70-4d7d-b524-51b72c6f17e9.png)
 
 Within identition zones this `p(40)` stands as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs). By [the next prime level](https://www.eq19.com/maps/) there are fractions within these 1000 primes which end up with 168 identities of the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
