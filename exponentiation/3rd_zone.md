@@ -138,15 +138,15 @@ Both Ulam and Gardner noted that the existence of such prominent lines ***is not
 ![MEC30 Localization](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
 
 ```note
-In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. ***When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant***. Both the matrix and (if applicable) the determinant are often referred to simply as the Jacobian in literature. _([Wikipedia](https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant))_
+It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. ***You would first flatten out its axes into a matrix, and flatten out the gradient into a vector.*** _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_
 ```
 
 [![Tensorflow - Batch Jacobian](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
 
-When the subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent .
+When the subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent.
 
 ```note
-It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. ***You would first flatten out its axes into a matrix, and flatten out the gradient into a vector.*** _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_
+In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. ***When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant***. Both the matrix and (if applicable) the determinant are often referred to simply as the Jacobian in literature. _([Wikipedia](https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant))_
 ```
 
 [![Hessian matrix for Newton Method](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://en.wikipedia.org/wiki/Hessian_matrix))
