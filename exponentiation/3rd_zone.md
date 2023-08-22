@@ -17,7 +17,7 @@ Exponentiation is an operation involving two numbers, the base and the exponent 
 [Leonhard Euler](https://en.m.wikipedia.org/wiki/Leonhard_Euler) started to use the letter e for the constant in 1727 or 1728, in an unpublished paper on explosive forces in cannons, and in a letter to [Christian Goldbach](https://en.m.wikipedia.org/wiki/Christian_Goldbach) on 25 November 1731. The first appearance of e in a printed publication was in Euler's [Mechanica](https://en.m.wikipedia.org/wiki/Mechanica) (1736). It is unknown why Euler chose the letter e. _([Wikipedia](https://en.wikipedia.org/wiki/E_(mathematical_constant)))_
 ```
 
-[![Letter e](https://user-images.githubusercontent.com/36441664/262036287-d8128613-6bfa-4e14-b63b-3347085ac5f6.png)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
+[![Letter e](https://user-images.githubusercontent.com/36441664/262249679-b5d6fc1a-6e42-4775-b09d-965ddd046171.png)](https://en.wikipedia.org/wiki/E_(mathematical_constant))
 
 This exponentiation takes important roles since by the _[multiplication zones](https://www.eq19.com/multiplication/#parsering-structure)_ the MEC30 forms a matrix which is square. So the power of 2 stands as the exponent.
 
