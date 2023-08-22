@@ -118,7 +118,7 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 [![Euler_partition_function](https://upload.wikimedia.org/wikipedia/commons/0/05/Euler_partition_function.svg)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
-As explicitly indicated by `n - 7` within identition zones this `p(33)` behave reversal to the exponentiation  zones so it would stands as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs).
+As explicitly indicated by `n - 7` within identition zones this `p(33)` behave reversal to the _[exponentiation zones](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)_ so it would stands as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs).
 
 ```tip
 Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
