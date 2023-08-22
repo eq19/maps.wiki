@@ -21,15 +21,15 @@ Exponentiation is an operation involving two numbers, the base and the exponent 
 
 This exponentiation takes important roles since by the _[multiplication zones](https://www.eq19.com/multiplication/#parsering-structure)_ the MEC30 forms a matrix which is square. So the power of 2 stands as the exponent.
 
+![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
+
+Since the first member is 30 then the form is initiated by a matrix of `5 x 6 = 30` which has to be transformed first to `6 x 6 = 36` and finally to MEC30's square of `8 x 8 = 64`. 
+
 ```note
 In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. ***When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant***. Both the matrix and (if applicable) the determinant are often referred to simply as the Jacobian in literature. _([Wikipedia](https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant))_
 ```
 
 [![gradien](https://user-images.githubusercontent.com/36441664/128025898-187ba576-795f-4578-af71-ff02a8b682b1.png)](https://www.eq19.com/multiplication/#transformation-to-exponentiation)
-
-Since the first member is 30 then the form is initiated by a matrix of `5 x 6 = 30` which has to be transformed first to `6 x 6 = 36` and finally to MEC30's square of `8 x 8 = 64`. 
-
-![IMG_20230822_103932](https://github.com/eq19/eq19.github.io/assets/36441664/414acc5b-9ea7-4779-a5e9-db51168ef837)
 
 So the exponentiation become complex. We end up by the tabulation as below.
 
