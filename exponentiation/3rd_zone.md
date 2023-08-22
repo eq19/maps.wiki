@@ -104,7 +104,7 @@ You may see this scheme is build by 3 (three) layers where the next layer will c
 
 [![recycle](https://user-images.githubusercontent.com/8466209/241399304-54abb818-2af1-4d9f-80dc-0b1237b88be4.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/18)
 
-Let's combine them all then we will get 168 which is the total primes out of 1000. So by simple words this exponentiation brings us back to the Hexagonal formation. 
+Let's combine them all then we will get 168 which is the total primes out of 1000. So by simple words this exponentiation brings us back to the hexagonal formation. 
 
 ### Hexagonal formation
 
