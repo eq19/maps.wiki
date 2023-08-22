@@ -152,7 +152,7 @@ In vector calculus, the Jacobian matrix of a vector-valued function of several v
 
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. 
 
-```note
+```tip
 With collaborators, we regularly work on projects where we want to understand the taxonomic and functional diversity of microbial community in the context of metadata often recorded under specific hypotheses. Integrating (***N-/P- integration***; see figure below) these datasets require a fair deal of multivariate statistical analysis for which I have shared the [code](https://userweb.eng.gla.ac.uk/umer.ijaz/bioinformatics/ecological.html) on this website. _([Umer.Ijaz](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro))_
 ```
 
