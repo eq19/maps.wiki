@@ -104,7 +104,7 @@ You may see this scheme is build by 3 (three) layers where the next layer will c
 
 [![recycle](https://user-images.githubusercontent.com/8466209/241399304-54abb818-2af1-4d9f-80dc-0b1237b88be4.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/18)
 
-The sum of `31 + 71 = 102`. Meanwhile they are formed by 66 items. Let's combine them all then we will get 168 which is the total primes out of 1000. By further observation we finally come to the connection of primes with golden ratio (pi).
+The sum of `31 + 71 = 102`. Meanwhile they are formed by 66 items. Let's combine them all then we will get 168 which is the total primes out of 1000.
 
 ```note
 The spin states for the powers of pi. The Prime Hexagon is an integer environment, so pi powers are truncated. I believe these data suggest ***prime numbers are linked in some way to pi***. _([HexSpin](https://www.hexspin.com/minor-hexagons/))_
@@ -112,7 +112,7 @@ The spin states for the powers of pi. The Prime Hexagon is an integer environmen
 
 ![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
 
-So by simple words this exponentiation brings us back to the hexagonal formation. 
+By further observation we finally come to the connection of primes with ***pi***. So by simple words this exponentiation brings us back to the hexagonal formation. 
 
 ### Hexagonal formation
 
