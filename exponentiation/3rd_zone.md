@@ -106,6 +106,7 @@ You may see this scheme is build by 3 (three) layers where the next layer will c
 
 Let's combine them all then we will get 168 which is the total primes out of 1000. So by simple words this exponentiation brings us back to the hexagonal formation. 
 
+![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
 ### Hexagonal formation
 
 Observing more detail of the discussed scheme of 168 we will get it also when we take the 19's and 17's cell of `(31+37)+(35+65)=68+100=168`.
