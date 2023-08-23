@@ -128,13 +128,15 @@ We therefore set them both on _[the wiki](https://github.com/eq19/eq19.github.io
 
 ![](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
 
-By the spin above you can see that the 4 zones of these `19's to 17's` is represent the `1 to 5`. Since the module 6 is occured all over the spin then so we could say that this 4 zones as default of primes spin. Such of formation can be seen on _Ulam Spiral_ as below.
+By the spin above you can see that the 4 zones of these `19's to 17's` is represent the `1 to 5`. Such of formation can be seen on _Ulam Spiral_ as below.
 
 ```tip
 The Ulam spiral or prime spiral is a graphical depiction of the set of prime numbers, devised by mathematician Stanisław Ulam in 1963 and popularized in Martin Gardner's Mathematical Games column in Scientific American a short time later.
 ```
 
 [![](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)
+
+Since the module 6 is occured all over the spin then so we defined that this 4 zones as default as you can see on the left sidebar. 
 
 ```note
 Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in ***the spiral correspond to quadratic polynomials***, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
