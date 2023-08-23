@@ -126,6 +126,6 @@ Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the prod
 
 [![114 Nodes](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)
 
-By [the next term](https://www.eq19.com/maps/) there are fractions within these 1000 primes which end up with 168 identities of the same structure as the seven (7) pàrtitions of _[addition(https://www.eq19.com/addition/)_.
+By [the next term](https://www.eq19.com/maps/) there are fractions within these 1000 primes which end up with 168 identities of the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
 
 The only difference is _the base unit_ of the lexer [`(Id: 33)`](https://www.eq19.com/multiplication/#parsering-structure).<br>It is now carrying the above `p(33) = 10143`.
