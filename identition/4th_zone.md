@@ -118,14 +118,13 @@ Using Euler's method to find p(40): A ruler with plus and minus signs (grey box)
 
 [![Euler_partition_function](https://upload.wikimedia.org/wikipedia/commons/0/05/Euler_partition_function.svg)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
-As explicitly indicated by `n - 7` within identition zones this `p(33)` behave reversal to the _[exponentiation zones](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)_ so it would stand as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs).
+As explicitly indicated by `n - 7` within identition zones this `p(33)` behave reversal to the _[exponentiation zones](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)_ so it would stand as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs). By the prime pair 11 and 13 the nodes is converted from 7 to 77 which is 7 times 11.
 
 ```tip
 Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
 ```
 
-[![114 Nodes](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)](https://www.eq19.com/#eulers-identity)
-
-By [the next term](https://www.eq19.com/maps/) there are fractions within these 1000 primes which end up with 168 identities of the same structure as the seven (7) pàrtitions of _[addition zones](https://www.eq19.com/addition/)_.
+[![114 Nodes](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.pn
+By [the next term](https://www.eq19.com/maps/) there are fractions within these 1000 primes which end up with 168 identities of the same structure as the seven (7) pàrtitions of _[addition(https://www.eq19.com/addition/)_.
 
 The only difference is _the base unit_ of the lexer [`(Id: 33)`](https://www.eq19.com/multiplication/#parsering-structure).<br>It is now carrying the above `p(33) = 10143`.
