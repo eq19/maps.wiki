@@ -189,3 +189,6 @@ W.D. Gann: “Stocks make important changes in trend every ***30, 60, 120, 150, 
 ```
 
 [![WD Gann - Hexagonal Chart](https://github.com/eq19/eq19.github.io/assets/8466209/defe3aa5-ab70-4fd6-9412-b19c21a4ffaf)](https://www.eq19.com/identition/)
+
+
+The 330 is located of 10th layer. Since the base unit repeats it self then this 330 will be pushed to the `10 + 1 = 11th layer`. This correlation will continue to be discussed on _[identition zone](https://www.eq19.com/identition/)_.
