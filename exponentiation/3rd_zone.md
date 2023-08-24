@@ -172,7 +172,7 @@ With collaborators, we regularly work on projects where we want to understand th
 
 [![N-/P- integration](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
 
-We found also a similar method called ***Square of Nine*** developed by _WD Gann_ to analyze stock market base on astrological pattern.
+We found also a similar method called ***Square of Nine*** developed by _[WD Gann](https://en.wikipedia.org/wiki/William_Delbert_Gann)_ to analyze stock market base on astrological pattern.
 
 ```note
 He designed a new approach to predicting market behavior using several disciplines, ***including geometry, astrology, astronomy, and ancient mathematics***. They say that not long before his death, Gann developed a unique trading system. ***However, he preferred not to make his invention public or share it with anyone***. _([PipBear](https://pipbear.com/price-action-pattern/gann-square-of-9/))_
