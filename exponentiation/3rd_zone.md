@@ -176,7 +176,7 @@ He designed a new approach to predicting market behavior using several disciplin
 
 [![The Square of 9](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)](https://pipbear.com/price-action-pattern/gann-square-of-9/)
 
-By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. As you may guess they will slightly forms the hexagonal patterns.
+By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(100 x 100))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. As you may guess they will slightly forms the ***hexagonal patterns***.
 
 ```note
 The Hexagon chart begins with a 0 in the center, surrounded by the numbers 1 through 6. ***Each additional layer adds 6 more numbers as we move out, and these numbers are arranged into a Hexagon formation***. This is pretty much as far as Gann went in his descriptions. He basically said, "This works, but you have to figure out how."One method that I've found that works well on ***all these kinds of charts is plotting planetary longitude values on them, and looking for patterns***. On the chart above, each dot represents the location of a particular planet. The red one at the bottom is the Sun, and up from it is Mars. These are marked on the chart. Notice that the Sun and Mars are connected along a pink line running through the center of the chart. The idea is that when two planets line up along a similar line, we have a signal event similar to a conjunction in the sky. ***Any market vibrating to the Hexagon arrangement should show some kind of response to this situation***. _([Wave59](https://www.wave59.com/showcase/121304.asp))_
@@ -184,14 +184,14 @@ The Hexagon chart begins with a 0 in the center, surrounded by the numbers 1 thr
 
 [![Patterns of planetary longitude](https://github.com/eq19/eq19.github.io/assets/8466209/c6c0f731-a482-40c0-8447-b959fbb9d06a)](https://www.wave59.com/showcase/121304.asp)
 
-We are focusing to MEC30 so we end up this exponentiation by the famous quote from WD Gann himself stating an important changes by certain repetition of 30.
+We are focusing to MEC30 so we end up this exponentiation by the famous quote from _WD Gann_ himself stating an important changes by certain ***repetition of 30***.
 
 ```tip
-W.D. Gann: “Stocks make important changes in trend every ***30, 60, 120, 150, 210, 240, 300, 330, 360*** days or degrees from any important top or bottom. April 20th is 120 days or 120° from December 22nd”
+W.D. Gann: “Stocks make important changes in trend every ***30, 60, 120, 150, 210, 240, 300, 330, 360*** days or degrees from any important top or bottom.”
 ```
 
 [![WD Gann - Hexagonal Chart](https://github.com/eq19/eq19.github.io/assets/8466209/defe3aa5-ab70-4fd6-9412-b19c21a4ffaf)](https://www.eq19.com/identition/)
 
-In line with 168 there is 330 located of 10th layer. Since the base unit of 30 repeats it self on the center then this `11 x 30 = 330` is pushed to the `10 + 1 = 11th layer`. 
+***In line with 168 there is 330 located of 10th layer***. Since the base unit of 30 repeats it self on the center then this `11 x 30 = 330` is pushed to the `10 + 1 = 11th layer`. 
 
 This eleven (11) will continue to be discussed on _[identition zone](https://www.eq19.com/identition/)_.
