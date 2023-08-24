@@ -148,7 +148,7 @@ Since the module 6 is occured all over the spin then we have defined that this 4
 
 ## Exponentiation patterns
 
-By this exponentiation zones we will get multiple layers. So we need to go further to get in to the patterns of the hexagonal forms through _[deep learning](https://en.wikipedia.org/wiki/Deep_learning)_.
+By this exponentiation zones we will get multiple layers of primes density. So we need to get in to the patterns of the above hexagonal forms through _[deep learning](https://en.wikipedia.org/wiki/Deep_learning)_.
 
 ```note
 It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. ***You would first flatten out its axes into a matrix, and flatten out the gradient into a vector.*** _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_
