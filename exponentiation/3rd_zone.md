@@ -136,7 +136,7 @@ The Ulam spiral or prime spiral is a graphical depiction of the set of prime num
 
 [![](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)
 
-Since the module 6 is occured all over the spin then so we defined that this 4 zones as default as you can see on the left sidebar. 
+By MEC30 we will also discuss the high density of 40 primes where 60 number is folded. So it will return to the beginning position within [`60+40=100 nodes`](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) per layer.
 
 ```note
 Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in ***the spiral correspond to quadratic polynomials***, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
@@ -144,7 +144,9 @@ Both Ulam and Gardner noted that the existence of such prominent lines ***is not
 
 [![prime Sacks_spiral](https://user-images.githubusercontent.com/8466209/229820606-b2bbd7fb-3300-4507-8080-fb27ed6fd512.png)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sacks_spiral.svg/120px-Sacks_spiral.svg.png)
 
-So it will return to the beginning position within [`60+40=100 nodes`](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) per layer.
+Since the module 6 is occured all over the spin then so we defined that this 4 zones as default as you can see on the left sidebar. 
+
+By this exponentiation zones we will go further to analyze through deep learning.
 
 ## Exponentiation patterns
 
