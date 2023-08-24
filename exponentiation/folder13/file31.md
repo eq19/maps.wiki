@@ -3,7 +3,7 @@
 🔨: prime
 📂: intro
 ---
-# Primes Platform
+# Primes Platform (maps)
 
 {% include list.liquid all=true %}
 

@@ -3,7 +3,7 @@
 🔨: recycling
 📂: intro
 ---
-# Prime Recycling ζ(s)
+# Prime Recycling ζ(s) (syntax)
 
 {% include list.liquid all=true %}
 

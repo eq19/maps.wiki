@@ -3,7 +3,7 @@
 🔨: prime
 📂: intro
 ---
-# Δ([19 vs 18](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)) Scenario
+# Δ(19 vs 18) Scenario (feed)
 
 {% include list.liquid all=true %}
 
