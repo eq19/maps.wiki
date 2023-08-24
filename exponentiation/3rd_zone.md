@@ -176,7 +176,7 @@ He designed a new approach to predicting market behavior using several disciplin
 
 [![The Square of 9](https://github.com/eq19/eq19.github.io/assets/8466209/e21c7bfc-0d91-4bc6-8a28-e61a2cdadece)](https://pipbear.com/price-action-pattern/gann-square-of-9/)
 
-By parsering 168 primes of the 1000 id's across `π(π(100 x 100)) - 1 = 200` then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. As you may guess they will slightly forms the ***hexagonal patterns***.
+By parsering 168 primes of 1000 id's across `π(π(100 x 100)) - 1 = 200` then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. As you may guess they will slightly forms the ***hexagonal patterns***.
 
 ```note
 The Hexagon chart begins with a 0 in the center, surrounded by the numbers 1 through 6. ***Each additional layer adds 6 more numbers as we move out, and these numbers are arranged into a Hexagon formation***. This is pretty much as far as Gann went in his descriptions. He basically said, "This works, but you have to figure out how."One method that I've found that works well on ***all these kinds of charts is plotting planetary longitude values on them, and looking for patterns***. On the chart above, each dot represents the location of a particular planet. The red one at the bottom is the Sun, and up from it is Mars. These are marked on the chart. Notice that the Sun and Mars are connected along a pink line running through the center of the chart. The idea is that when two planets line up along a similar line, we have a signal event similar to a conjunction in the sky. ***Any market vibrating to the Hexagon arrangement should show some kind of response to this situation***. _([Wave59](https://www.wave59.com/showcase/121304.asp))_
