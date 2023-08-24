@@ -184,7 +184,7 @@ The Hexagon chart begins with a 0 in the center, surrounded by the numbers 1 thr
 
 [![Patterns of planetary longitude](https://github.com/eq19/eq19.github.io/assets/8466209/c6c0f731-a482-40c0-8447-b959fbb9d06a)](https://www.wave59.com/showcase/121304.asp)
 
-The famous quote from WD Gann stating an important changes by the repetition of 30.
+This topics of exponentiation might be but we would end it up to the point by the famous quote from WD Gann himself stating an important changes by the repetition of 30.
 
 ```tip
 W.D. Gann: “Stocks make important changes in trend every ***30, 60, 120, 150, 210, 240, 300, 330, 360*** days or degrees from any important top or bottom. April 20th is 120 days or 120° from December 22nd”
