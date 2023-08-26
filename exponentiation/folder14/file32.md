@@ -11,7 +11,7 @@
 
 The following sample information is exposed to Jekyll templates in the [site.github](https://github.com/jekyll/github-metadata/blob/main/docs/site.github.md#using-sitegithub) namespace:
 
-```
+```liquid
 {% raw %}
 {% for item in site.github %}
   * {{ item | jsonify }}: {{ site.github[item] | jsonify }}
@@ -20,7 +20,7 @@ The following sample information is exposed to Jekyll templates in the [site.git
 ```
 
 Output:
-```
+```json
 {
     "versions": {
         "jekyll": <version>,
