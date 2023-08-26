@@ -97,7 +97,7 @@ echo "[" > _data/orgs.json
 for ((i=0; i < ${#array[@]}; i++)); do
   gh api -H "${HEADER}" /orgs/${array[$i]} >> _data/orgs.json
   if [[ "$i" -lt "${#array[@]}-1" ]]; then echo "," >> _data/orgs.json; fi
-  done
+done
 echo "]" >> _data/orgs.json
 ```
 
