@@ -110,9 +110,9 @@ Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, 
 {% endraw %}
 ```
 
-{%- for item in site.data.orgs -%}
+{% for item in site.data.orgs %}
   - {{ item.name | jsonify }}
-{%- endfor -%}
+{%- endfor %}
 
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here the path of the integers is changed whenever a prime number is encountered.
 
