@@ -90,16 +90,15 @@ Output:
 Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the _data directory. Note that CSV and TSV files must contain a header row.
 
 ```bash
-    gh api -H "${HEADER}" /user/orgs  --jq '.[].login' | sort -uf | yq eval -P | sed "s/ /, /g" > /tmp/user_orgs
-    IFS=', '; array=($(cat /tmp/user_orgs))
+gh api -H "${HEADER}" /user/orgs  --jq '.[].login' | sort -uf | yq eval -P | sed "s/ /, /g" > /tmp/user_orgs
+IFS=', '; array=($(cat /tmp/user_orgs))
 
-    echo "[" > _data/orgs.json
-    for ((i=0; i < ${#array[@]}; i++)); do
-	  gh api -H "${HEADER}" /orgs/${array[$i]} >> _data/orgs.json
-      if [[ "$i" -lt "${#array[@]}-1" ]]; then echo "," >> _data/orgs.json; fi
-    done
-    echo "]" >> _data/orgs.json
-  fi
+echo "[" > _data/orgs.json
+for ((i=0; i < ${#array[@]}; i++)); do
+  gh api -H "${HEADER}" /orgs/${array[$i]} >> _data/orgs.json
+  if [[ "$i" -lt "${#array[@]}-1" ]]; then echo "," >> _data/orgs.json; fi
+  done
+echo "]" >> _data/orgs.json
 ```
 
 ```liquid
