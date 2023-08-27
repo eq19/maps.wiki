@@ -141,6 +141,7 @@ echo "]" >> _data/orgs.json
 
 {% for item in site.data.orgs %}
   - {{ item.name | jsonify }}
+    - {{ item.key1 | jsonify }}
     - {{ item.key2 | jsonify }}
 {%- endfor %}
 
