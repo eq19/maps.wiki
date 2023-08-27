@@ -85,6 +85,34 @@ Output:
 }
 ```
 
+### Working with json
+
+For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***[jq](https://stedolan.github.io/jq/)***.
+
+```bash
+$ echo '[ "data1" ]' | jq '. + [ "data2" ]'
+[
+  "data1",
+  "data2"
+]
+
+$ echo '{"key1": "value1"}' | jq '. + {"key2": "value2"}'
+{
+  "key1": "value1",
+  "key2": "value2"
+}
+
+$ echo '[ {"key1": "value1"} ]' | jq '. + [{"key2": "value2"}]'
+[
+  {
+    "key1": "value1"
+  },
+  {
+    "key2": "value2"
+  }
+]
+```
+
 ## GitHub API
 
 Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the _data directory. Note that CSV and TSV files must contain a header row.
@@ -113,9 +141,7 @@ echo "]" >> _data/orgs.json
   - {{ item.name | jsonify }}
 {%- endfor %}
 
-##
-
-For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***jq***.
+## Hexagon Cells
 
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here the path of the integers is changed whenever a prime number is encountered.
 
