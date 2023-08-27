@@ -135,16 +135,16 @@ echo "]" >> _data/orgs.json
 {% raw %}
 {% for item in site.data.orgs %}
   1. {{ item.name | jsonify }}
-    - {{ item.key1 | jsonify }}
-    - {{ item.key2 | jsonify }}
+     - {{ item.key1 | jsonify }}
+     - {{ item.key2 | jsonify }}
 {% endfor %}
 {% endraw %}
 ```
 
 {% for item in site.data.orgs %}
   1. {{ item.name | jsonify }}
-    - {{ item.key1 | jsonify }}
-    - {{ item.key2 | jsonify }}
+     - {{ item.key1 | jsonify }}
+     - {{ item.key2 | jsonify }}
 {%- endfor %}
 
 ## Hexagon Cells
