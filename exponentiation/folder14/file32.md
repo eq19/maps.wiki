@@ -20,7 +20,7 @@ The following sample information is exposed to Jekyll templates in the [site.git
 ```
 
 Output:
-```json
+```
 {
     "versions": {
         "jekyll": <version>,
@@ -112,6 +112,10 @@ echo "]" >> _data/orgs.json
 {% for item in site.data.orgs %}
   - {{ item.name | jsonify }}
 {%- endfor %}
+
+##
+
+For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***jq***.
 
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here the path of the integers is changed whenever a prime number is encountered.
 
