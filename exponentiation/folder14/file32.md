@@ -145,7 +145,7 @@ echo "]" >> _data/orgs.json
   1. {{ item.name | jsonify }}
      - {{ item.key1 | jsonify }}
      - {{ item.key2 | jsonify }}
-{%- endfor %}
+{% endfor %}
 
 ## Hexagon Cells
 
