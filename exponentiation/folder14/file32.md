@@ -9,6 +9,8 @@
 
 ## GitHub Profile
 
+![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)
+
 ### User Profile
 
 The following sample information is exposed to Jekyll templates in the [site.github](https://github.com/jekyll/github-metadata/blob/main/docs/site.github.md#using-sitegithub) namespace:
