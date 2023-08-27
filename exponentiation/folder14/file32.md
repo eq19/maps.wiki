@@ -134,13 +134,15 @@ echo "]" >> _data/orgs.json
 ```liquid
 {% raw %}
 {% for item in site.data.orgs %}
-  - {{ item.name | jsonify }}
+  1. {{ item.name | jsonify }}
+    - {{ item.key1 | jsonify }}
+    - {{ item.key2 | jsonify }}
 {% endfor %}
 {% endraw %}
 ```
 
 {% for item in site.data.orgs %}
-  - {{ item.name | jsonify }}
+  1. {{ item.name | jsonify }}
     - {{ item.key1 | jsonify }}
     - {{ item.key2 | jsonify }}
 {%- endfor %}
