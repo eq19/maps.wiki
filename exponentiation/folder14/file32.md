@@ -7,7 +7,9 @@
 
 {% include list.liquid all=true %}
 
-## Site GitHub
+## GitHub Profile
+
+### User Profile
 
 The following sample information is exposed to Jekyll templates in the [site.github](https://github.com/jekyll/github-metadata/blob/main/docs/site.github.md#using-sitegithub) namespace:
 
@@ -113,7 +115,7 @@ $ echo '[ {"key1": "value1"} ]' | jq '. + [{"key2": "value2"}]'
 ]
 ```
 
-## GitHub API
+### Organization Profile
 
 Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the _data directory. Note that CSV and TSV files must contain a header row.
 
