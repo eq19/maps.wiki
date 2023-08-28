@@ -143,7 +143,7 @@ echo "]" >> _data/orgs.json
 {% endraw %}
 ```
 
-*****(11 x 13) + (11 x 1) + (2 x 7) = 24 x 7 = 168*****
+***(11 x 1) + (11 x 13) + (2 x 7) = 24 x 7 = 168***
 
 {% for item in site.data.orgs %}
   1. {{ item.name | jsonify }}
