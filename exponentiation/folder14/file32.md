@@ -179,4 +179,4 @@ According to the results of Princeton University USA in 1972, the distribution o
 
 [![Pinning repositories](https://user-images.githubusercontent.com/36441664/264038737-f7785285-fb1f-4351-9a3b-07a692f43791.png)](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#about-your-organizations-profile-page)
 
-Thus it will enable us to [explore the prime hexagon](https://github.com/kaustubhcs/prime-hexagon) quickly and discover patterns that can be further analyzed
+Thus the arrangement of all repositories will be the key point to enable us to [explore the prime hexagon](https://github.com/kaustubhcs/prime-hexagon) quickly and discover patterns that can be further analyzed
