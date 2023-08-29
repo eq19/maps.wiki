@@ -89,7 +89,7 @@ Output:
 }
 ```
 
-### Working with json
+### Organization Profile
 
 For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***[jq](https://stedolan.github.io/jq/)***.
 
@@ -117,8 +117,6 @@ $ echo '[ {"key1": "value1"} ]' | jq '. + [{"key2": "value2"}]'
 ]
 ```
 
-### Organization Profile
-
 Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the _data directory. Note that CSV and TSV files must contain a header row.
 
 ```bash
@@ -141,6 +139,8 @@ done
 echo "]" >> _data/orgs.json
 ```
 
+## Hexagon Cells
+
 ```liquid
 {% raw %}
 {% for item in site.data.orgs %}
@@ -158,8 +158,6 @@ echo "]" >> _data/orgs.json
      - {{ item.key1 | jsonify }}
      - {{ item.key2 | jsonify }}
 {% endfor %}
-
-## Hexagon Cells
 
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here the path of the integers is changed whenever a prime number is encountered.
 
