@@ -171,7 +171,9 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 
 [![zeta-function](https://camo.githubusercontent.com/492732f872ab84bf8c013f106230ea47d355661f5faf6a6e3b0661b30cb9bc28/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f662f66632f5269656d616e6e5a6574615f5a65726f732e737667)](https://www.eq19.com/#zeta-function)
 
+```note
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution.
+```
 
 [![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
 
