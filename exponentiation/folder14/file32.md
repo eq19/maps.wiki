@@ -139,7 +139,7 @@ done
 echo "]" >> _data/orgs.json
 ```
 
-## Hexagon Cells
+## 24-cell hexagon
 
 ```liquid
 {% raw %}
