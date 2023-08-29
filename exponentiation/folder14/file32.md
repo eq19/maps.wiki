@@ -159,13 +159,15 @@ echo "]" >> _data/orgs.json
      - {{ item.key2 | jsonify }}
 {% endfor %}
 
-This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here the path of the integers is changed whenever a prime number is encountered.
+This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. 
 
 [![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/36)
 
 Now let's plot the above polariation in to a _[complex number](https://en.wikipedia.org/wiki/Complex_number)_. Thus all together would complement _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)_ which is contained in the ***[Riemann hypothesis](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf)***, a conjecture about the distribution of complex zeros of the _[Riemann zeta function](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)_ that is considered by many mathematicians to be ***the most important*** of  [unsolved problems](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics) in pure mathematics.
 
->The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the Functional equations of Riemann
+```note
+The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the Functional equations of Riemann
+```
 
 ![](https://camo.githubusercontent.com/492732f872ab84bf8c013f106230ea47d355661f5faf6a6e3b0661b30cb9bc28/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f662f66632f5269656d616e6e5a6574615f5a65726f732e737667)
 
