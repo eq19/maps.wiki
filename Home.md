@@ -133,6 +133,10 @@ The Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of
 
 If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
 
+```note
+The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta - pdf](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf))_
+```
+
 [![Riemann hypothesis,](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-parser-md)
 
 {:.bg-white.text-black.m-5}
