@@ -175,7 +175,7 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution.
 ```
 
-Because the cluster is managed over the internet, so [new compute nodes](https://langui.sh/2009/03/07/generating-very-large-primes/) can be [added](https://github.com/FeedMapping/setup#example-workflow) with minimal effort Visualization tools.
+Because the cluster is managed over the internet, so [new compute nodes](https://langui.sh/2009/03/07/generating-very-large-primes/) can be [added](https://github.com/FeedMapping/setup#example-workflow) with minimal effort in to each of repositories without Visualization tools.
 
 [![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
 
