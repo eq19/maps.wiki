@@ -17,25 +17,6 @@ Below is a model of E11 (shown by 11 dimensions). Its absolute dimensions repres
 
 [![default](https://user-images.githubusercontent.com/8466209/242000067-6d2ac164-06d6-4546-a118-10642982ce52.png)](https://www.youtube.com/watch?v=dEoMeHi-6kM)
 
-This scheme has a configuration of 30 nodes so the recombination is involving 2x30 or **60 nodes** out of the 72 nodes of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ will act as _the base platform_. The rest of 11 which is initially _[came out](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform)_ from **the prime 13** is the irrational.
-
-```liquid
-  #8 |----------- 5® --------|------------ 7® --------------|
-     |  1  |---------------- 77 = 4² + 5² + 6² -------------|
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
- repo| {1} | {2} | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
- user|  7  |  -  | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
------+-----|-----+---+---+---+---+---+---+---+----+----+----+ 7,78
- main|  -  |  9  | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
-               Δ | Δ             |                       Δ  |   Δ
-              Φ17|Φ29            |                     96-99|  100 - 123 ({24})
-                 |--- A,T,G,C ---|                          |  └── 100 - 103 (4x) » 100
-                 Δ    2x2 = 4x   |-------  2x3 = 6x  -------|  └── 104 - 109 (6x) » 30
-                {98}                                        |  └── 110 - 123 (14x)» 70
-```
-
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here the path of the integers is changed whenever a prime number is encountered.
 
 [![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/36)
