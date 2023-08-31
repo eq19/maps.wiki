@@ -9,7 +9,9 @@
 
 [Prime hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician T. Gallion that is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime is encountered.
 
-> This is not easy as they are linked to the nature of prime numbers, and nothing is easy about the nature of prime numbers.  But I begin with this assumption: if the hexagons participate in the Universe in any way other than haphazardly, they must be demonstrably ***congruent to something organized*** _([T. Gallion](https://www.hexspin.com/minor-hexagons/))_.
+```nte
+This is not easy as they are linked to the nature of prime numbers, and nothing is easy about the nature of prime numbers.  But I begin with this assumption: if the hexagons participate in the Universe in any way other than haphazardly, they must be demonstrably ***congruent to something organized*** _([T. Gallion](https://www.hexspin.com/minor-hexagons/))_.
+```
 
 ![](https://user-images.githubusercontent.com/8466209/226643815-f8c926cd-ae36-43d3-b271-8df07272f429.png)
 
@@ -22,6 +24,8 @@ The "cut-and-paste" method is used in conservative transposition. The enzyme tra
 This behaviour in a fundamental causal relation to the primes when the products are entered into the  _[partitions](https://en.wikipedia.org/wiki/Partition_(number_theory))_ system. The subclasses of partitions systemically develops characters similar to the distribution of prime numbers. 
 
 [![Rank of a partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
+
+[![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)](https://www.eq19.com/multiplication/#mec30-structure)
 
 By [True Prime Pars](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) we shall take **36 nodes** to conjugate partitions. So the most possible way is taking the 3rd layer which hold the sum 36 of prime pair 19 and 17. Here we start by taking the 2 of **first primes 2 and 3** to 4 as 2x2 and 8 as 2x2x2.
 
