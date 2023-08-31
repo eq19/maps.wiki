@@ -25,9 +25,11 @@ This behaviour in a fundamental causal relation to the primes when the products 
 
 [![Rank of a partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
 
-[![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)](https://www.eq19.com/addition/#structure-true-prime-pairs)
+[![True Prime Pairs](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
-[![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)](https://www.eq19.com/multiplication/#mec30-structure)
+[![Partition Function](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)](https://www.eq19.com/identition/#partition-function)
+
+[![MEC30 Structure](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)](https://www.eq19.com/multiplication/#mec30-structure)
 
 By [True Prime Pars](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) we shall take **36 nodes** to conjugate partitions. So the most possible way is taking the 3rd layer which hold the sum 36 of prime pair 19 and 17. Here we start by taking the 2 of **first primes 2 and 3** to 4 as 2x2 and 8 as 2x2x2.
 
@@ -41,23 +43,23 @@ By [True Prime Pars](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa4300698
   loop(100) = π(100)-π(10)-1th = 25-4-2 = 19
   loop(1000) = π(1000) - π(100) - 10th = 168-25-29 = 114
 
-  -----------------------+----+----+----+----+----+----+----+----+----+-----
-   True Prime Pairs Δ    |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | Sum 
-  =======================+====+====+====+====+====+====+====+====+====+=====
+  ------------------------+----+----+----+----+----+----+----+----+----+-----
+   True Prime Pairs Δ     |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | Sum 
+  ========================+====+====+====+====+====+====+====+====+====+=====
    19 → π(10)            |  2 |  3 |  5 |  7 |  - |  - |  - |  - |  - | 4th  4 x Root
-  -----------------------+----+----+----+----+----+----+----+----+----+-----
+  ------------------------+----+----+----+----+----+----+----+----+----+-----
    17 → π(20)            | 11 | 13 | 17 | 19 |  - |  - |  - |  - |  - | 8th  4 x Twin
-  -----------------------+----+----+----+----+----+----+----+----+----+-----
+  ------------------------+----+----+----+----+----+----+----+----+----+-----
    13 → π(30) → 12 (Δ1)  | 23 | 29 |  - |  - |  - |  - |  - |  - |  - |10th
-  =======================+====+====+====+====+====+====+====+====+====+===== 1st Twin
-   11 → π(42)            | 31 | 37 | 41 |  - |  - |  - |  - |  - |  - |13th
-  -----------------------+----+----+----+----+----+----+----+----+----+----- 2nd Twin
+  ========================+====+====+====+====+====+====+====+====+====+===== 1st Twin
+   11 → π(42)             | 31 | 37 | 41 |  - |  - |  - |  - |  - |  - |13th
+  ------------------------+----+----+----+----+----+----+----+----+----+----- 2nd Twin
     7 → π(60) → 19 (Δ12) | 43 | 47 | 53 | 59 |  - |  - |  - |  - |  - |17th
-  -----------------------+----+----+----+----+----+----+----+----+----+----- 3rd Twin
+  ------------------------+----+----+----+----+----+----+----+----+----+----- 3rd Twin
     5 → π(72) → 18 (Δ13) | 61 | 67 | 71 |  - |  - |  - |  - |  - |  - |20th
-  =======================+====+====+====+====+====+====+====+====+====+===== 4th Twin
+  ========================+====+====+====+====+====+====+====+====+====+===== 4th Twin
     3,2 → 18+13+12 → 43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th 
-  =======================+====+====+====+====+====+====+====+====+====+=====
+  ========================+====+====+====+====+====+====+====+====+====+=====
            Δ                                                            Δ
   12+13+(18+18)+13+12   ← 36th-Δ1=151-1=150=100+2x(13+12)   ←   30th = 113 = 114-1
 
