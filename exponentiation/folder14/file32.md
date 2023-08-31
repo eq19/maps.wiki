@@ -171,6 +171,8 @@ The configuration of ***13 repositories*** per organization above is not arrange
 Each repositories has their own wiki of 37 files which are organized by seven (7) gists. So by the ***11 organizations*** then they will come to a total set of [`11 x 7 = 77`](https://www.eq19.com/multiplication/#mec30-structure) repositories which are organized by the rest of eleven (11) gists.
 ```
 
+![](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)
+
 Now let's plot the above polariation in to a _[complex number](https://en.wikipedia.org/wiki/Complex_number)_. Thus all together would complement _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)_ which is contained in the ***[Riemann hypothesis](https://www.eq19.com/#zeta-function)***.
 
 ```note
