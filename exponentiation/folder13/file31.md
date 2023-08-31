@@ -29,6 +29,8 @@ This behaviour in a fundamental causal relation to the primes when the products 
 
 ![](https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg)
 
+![](https://user-images.githubusercontent.com/8466209/225830554-007fbd06-9d7d-44e8-867d-c7b0188bf488.png)
+
 [![True Prime Pairs](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
 [![Partition Function](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)](https://www.eq19.com/identition/#partition-function)
