@@ -173,16 +173,6 @@ Each repositories has their own wiki of 37 files which are organized by seven (7
 
 ![](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)
 
-### Curve rotation
-
-Now let's plot the above polarization in to a _[complex number](https://en.wikipedia.org/wiki/Complex_number)_. Thus all together should comply to _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)_ which is contained in the ***[Riemann hypothesis](https://www.eq19.com/#zeta-function)***.
-
-```note
-According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution.
-```
-
-[![zeta-function](https://camo.githubusercontent.com/492732f872ab84bf8c013f106230ea47d355661f5faf6a6e3b0661b30cb9bc28/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f662f66632f5269656d616e6e5a6574615f5a65726f732e737667)](https://www.eq19.com/#zeta-function)
-
 Because the cluster is managed over the internet, so [new compute nodes](https://langui.sh/2009/03/07/generating-very-large-primes/) can be [added](https://github.com/FeedMapping/setup#example-workflow) with minimal effort in to each of repositories without Visualization tools.
 
 ```tip
