@@ -162,7 +162,7 @@ echo "]" >> _data/orgs.json
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. 
 
 ```warning
-The configuration of 13 repositories per organization above is not set to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_. Each repositories has their own wiki of 37 files which are organized by seven (7) gists. Therefore by the 11 organizations they come to a total of 77 repositories which are organized by the rest of eleven (11) gists. All of the result of the arrangement could only be viewed on this website (not by the wiki nor the gist).
+The configuration of 13 repositories per organization above is not set to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_. Each repositories has their own wiki of 37 files which are organized by seven (7) gists. By the 11 organizations they come to a total of 77 repositories which are organized by the rest of eleven (11) gists. All of the result of the arrangement could only be viewed on this website (not by the wiki nor the gist).
 ```
 
 [![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/36)
