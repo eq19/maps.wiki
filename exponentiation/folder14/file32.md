@@ -162,10 +162,14 @@ echo "]" >> _data/orgs.json
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. 
 
 ```warning
-The configuration of ***13 repositories*** per organization above is not arranged to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_. Each repositories has their own wiki of 37 files which are organized by seven (7) gists. So by the ***11 organizations*** then they will come to a total set of [`11 x 7 = 77`](https://www.eq19.com/multiplication/#mec30-structure) repositories which are organized by the rest of eleven (11) gists.
+The configuration of ***13 repositories*** per organization above is not arranged to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_.
 ```
 
-[![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/36)
+[![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)]()
+
+```tip
+Each repositories has their own wiki of 37 files which are organized by seven (7) gists. So by the ***11 organizations*** then they will come to a total set of [`11 x 7 = 77`](https://www.eq19.com/multiplication/#mec30-structure) repositories which are organized by the rest of eleven (11) gists.
+```
 
 Now let's plot the above polariation in to a _[complex number](https://en.wikipedia.org/wiki/Complex_number)_. Thus all together would complement _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)_ which is contained in the ***[Riemann hypothesis](https://www.eq19.com/#zeta-function)***.
 
@@ -178,7 +182,7 @@ According to the results of Princeton University USA in 1972, the distribution o
 Because the cluster is managed over the internet, so [new compute nodes](https://langui.sh/2009/03/07/generating-very-large-primes/) can be [added](https://github.com/FeedMapping/setup#example-workflow) with minimal effort in to each of repositories without Visualization tools.
 
 ```tip
-According to gist purposes, our project gist will finally provide a simple way to share code snippets which are taken out and set from each of the involved repositories to become ennably executed by _[GitHub Features](https://github.com/features/)_. So all the result of such arrangement ***can only be viewed on a website*** (not by the wiki nor the gist).
+In line to the gist purposes, our project gist will finally provide a simple way to share code snippets which are taken out and set from each of the involved repositories to become ennably executed by _[GitHub Features](https://github.com/features/)_. So all the result of such arrangement ***can only be viewed on a website*** (not by the wiki nor the gist).
 ```
 
 [![Pinning repositories](https://user-images.githubusercontent.com/36441664/264038737-f7785285-fb1f-4351-9a3b-07a692f43791.png)](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#about-your-organizations-profile-page)
