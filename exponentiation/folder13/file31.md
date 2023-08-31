@@ -33,9 +33,9 @@ This behaviour in a fundamental causal relation to the primes when the products 
 
 [![True Prime Pairs](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
-[![Partition Function](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)](https://www.eq19.com/identition/#partition-function)
-
 [![MEC30 Structure](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)](https://www.eq19.com/multiplication/#mec30-structure)
+
+[![Partition Function](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)](https://www.eq19.com/identition/#partition-function)
 
 By [True Prime Pars](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) we shall take **36 nodes** to conjugate partitions. So the most possible way is taking the 3rd layer which hold the sum 36 of prime pair 19 and 17. Here we start by taking the 2 of **first primes 2 and 3** to 4 as 2x2 and 8 as 2x2x2.
 
