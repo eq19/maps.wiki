@@ -178,7 +178,7 @@ According to the results of Princeton University USA in 1972, the distribution o
 Because the cluster is managed over the internet, so [new compute nodes](https://langui.sh/2009/03/07/generating-very-large-primes/) can be [added](https://github.com/FeedMapping/setup#example-workflow) with minimal effort in to each of repositories without Visualization tools.
 
 ```tip
-According to gist purposes, our project gist will finally provide a simple way to share code snippets which are taken out and set from each of the involved repositories to become ennably executed by _[GitHub Actions](https://github.com/features/)_. So all of the result of the arrangement ***can only be viewed on a website*** (not by the wiki nor the gist).
+According to gist purposes, our project gist will finally provide a simple way to share code snippets which are taken out and set from each of the involved repositories to become ennably executed by _[GitHub Features](https://github.com/features/)_. So all the result of such arrangement ***can only be viewed on a website*** (not by the wiki nor the gist).
 ```
 
 [![Pinning repositories](https://user-images.githubusercontent.com/36441664/264038737-f7785285-fb1f-4351-9a3b-07a692f43791.png)](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#about-your-organizations-profile-page)
