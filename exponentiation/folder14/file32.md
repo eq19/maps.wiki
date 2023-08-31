@@ -161,6 +161,10 @@ echo "]" >> _data/orgs.json
 
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. 
 
+```tip
+The configuration of repositories above is not set to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_. Each repositories has their own wiki of 37 files which are organized by 7 folder of gist. Therefore by the 11 organizations they come to a total of 77 repositories which are organized by the rest of 11 folder of the gist.
+```
+
 [![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/36)
 
 Now let's plot the above polariation in to a _[complex number](https://en.wikipedia.org/wiki/Complex_number)_. Thus all together would complement _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)_ which is contained in the ***[Riemann hypothesis](https://www.eq19.com/#zeta-function)***.
