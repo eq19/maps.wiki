@@ -139,6 +139,8 @@ done
 echo "]" >> _data/orgs.json
 ```
 
+See that all of repositories are arranged with `modulo 6` follow to the main page that consists of one (1) home page and four (4) zones contained in one (1) frame.
+
 ## 24-cell hexagon
 
 By putting the _Jekyll/liquid_ code above on this page then we tabulate two (2) user profiles and eleven (11) organizations.
