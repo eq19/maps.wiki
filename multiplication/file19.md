@@ -23,6 +23,7 @@ Einstein's general theory of relativity, published in November 1915, describes g
 
 The Solar System is the gravitationally bound system of the Sun and the objects that orbit the star. The largest of such objects are the eight planets. This was formed 4.6 billion years ago from the gravitational collapse of a giant interstellar molecular cloud.
 
+![](https://user-images.githubusercontent.com/36441664/265026111-19019653-3a25-4d43-998d-d32465e58876.jpg)
 ![default](https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif)
 
 Space and Time: Minkowski's Papers on Relativity, published by the Minkowski Institute. Hand-tinted transparency presented by Hermann Minkowski in his famous Raum und Zeit talk to the German Society of Scientists and Physicians in 1908
@@ -32,7 +33,6 @@ Space and Time: Minkowski's Papers on Relativity, published by the Minkowski Ins
 Besides many theories there is COMPOSITE and PRIMES as a self organized system (12/12/12). Even though it is proven that it is not from Tesla, whoever made it if you are reading this article, I sincerely want to thank you because I use a lot of the analysis.
 
 ![default](https://user-images.githubusercontent.com/36441664/73561001-b325dc80-448a-11ea-8042-f3be5fc7313e.gif)
-
 
 This scheme has a configuration of 30 nodes so the recombination is involving 2x30 or **60 nodes** out of the 72 nodes of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ will act as _the base platform_. The rest of 11 which is initially _[came out](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform)_ from **the prime 13** is the irrational.
 
