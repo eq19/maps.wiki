@@ -165,7 +165,7 @@ This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/d
 The configuration of ***13 repositories*** per organization above is not arranged to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_.
 ```
 
-[![spin](https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png)]()
+[![spin](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)]()
 
 By the [Structure of MEC30](https://www.eq19.com/multiplication/#mec30-structure), each repositories brings their own wiki of 37 files which are organized by a set of seven (7) gists. So by the ***11 organizations*** there will be a total set of `11 x 7 = 77` objects which are organized by the rest of `18 - 7 = 11` gists.
 
