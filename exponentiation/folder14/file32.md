@@ -162,7 +162,7 @@ You can share information about how to engage with your organization by creating
 Below is the result of the code above for the eleven (11) organizations. Combining with the two (2) user repositories then the total will be 168.
 
 ```tip
-Each of the user profiles will have ***seven (7) repositories*** consist of one (1) main repository of `github.io` and six (6) user pinned repositories. Meanwhile each of organizations will have ***thirteen (13) repositories*** consist of one (1) main of `github.io`, one (1) profile of `.github` repository and twelve (12) pinned repositories under `member and public view` of six (6) repositories each.
+Each of the user profiles will have ***seven (7) repositories*** consist of one (1) main of `github.io` and six (6) user pinned repositories. Meanwhile each of organizations will have ***thirteen (13) repositories*** consist of one (1) main of `github.io`, one (1) profile of `.github` repository and twelve (12) pinned repositories under `member and public view` of six (6) repositories each.
 ```
 
 ***7 + (11 x 1) + 7 + (11 x 13) = 24 x 7 = 168***
