@@ -171,7 +171,7 @@ By the [Structure of MEC30](https://www.eq19.com/multiplication/#mec30-structure
 
 ![](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)
 
-The configuration between these wikis and gists would bring the nodes of the objects in to ***prime pair of 11 and 13*** which are lead to the complex number. Such detail will be discussed on the following topics.
+The configuration between these wikis and gists would bring the nodes of the objects in to clustering between ***prime pair of 11 and 13*** which could only be solved by implementing a complex number. Such detail will be discussed on the following topics.
 
 ```tip
 In line to the gist purposes, our project gist will finally provide a simple way to share code snippets which are taken out and set from each of the involved repositories to become ennably executed by _[GitHub Features](https://github.com/features/)_. So all the result of such arrangement ***can only be viewed on a website*** (not by the wiki nor the gist).
