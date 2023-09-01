@@ -41,23 +41,9 @@ Besides many theories there is COMPOSITE and PRIMES as a self organized system (
 
 This scheme has a configuration of 30 nodes so the recombination is involving 2x30 or **60 nodes** out of the 72 nodes of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ will act as _the base platform_. The rest of 11 which is initially _[came out](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform)_ from **the prime 13** is the irrational.
 
-```liquid
-  #8 |----------- 5® --------|------------ 7® --------------|
-     |  1  |---------------- 77 = 4² + 5² + 6² -------------|
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
- repo| {1} | {2} | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
- user|  7  |  -  | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
------+-----|-----+---+---+---+---+---+---+---+----+----+----+ 7,78
- main|  -  |  9  | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
------+-----|-----+---+---+---+---+---+---+---+----+----+----+
-               Δ | Δ             |                       Δ  |   Δ
-              Φ17|Φ29            |                     96-99|  100 - 123 ({24})
-                 |--- A,T,G,C ---|                          |  └── 100 - 103 (4x) » 100
-                 Δ    2x2 = 4x   |-------  2x3 = 6x  -------|  └── 104 - 109 (6x) » 30
-                {98}                                        |  └── 110 - 123 (14x)» 70
+```note
+The approach taken is to think of the solutions of an equation as a geometric object. For example, an equation in two variables defines a curve in the plane. More generally, an equation, or system of equations, in two or more variables defines a curve, a surface or some other such object in n-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
 ```
->The approach taken is to think of the solutions of an equation as a geometric object. For example, an equation in two variables defines a curve in the plane. More generally, an equation, or system of equations, in two or more variables defines a curve, a surface or some other such object in n-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
 
 ![](https://user-images.githubusercontent.com/8466209/201362034-7a0c83f3-d310-4b92-b3e5-fc1f832693fc.png)
 
