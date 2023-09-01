@@ -141,6 +141,8 @@ echo "]" >> _data/orgs.json
 
 ## 24-cell hexagon
 
+By putting the _Jekyll/liquid_ code above on this page then we tabulate two (2) user profiles and eleven (11) organizations.
+
 ```liquid
 {% raw %}
 {% for item in site.data.orgs %}
@@ -150,6 +152,8 @@ echo "]" >> _data/orgs.json
 {% endfor %}
 {% endraw %}
 ```
+
+Using the organization profile hen the total repositories will be 168. Here we choose five (5) repositories to be assigned as the home base and four (4) zones.
 
 ***7 + (11 x 1) + 7 + (11 x 13) = 24 x 7 = 168***
 
