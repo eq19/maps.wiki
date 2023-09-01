@@ -157,10 +157,10 @@ You can share information about how to engage with your organization by creating
 {% endraw %}
 ```
 
-Using the organization profile then the total repositories will be 168. Here we choose five (5) repositories to be assigned as the home base and four (4) zones.
+Below is the result of the code above for the eleven (11) organizations. Combining with the two (2) user repositories then the total will be 168.
 
 ```tip
-Each of the user profiles will have seven (7) repositories consist of one (1) main repository of `github.io` and six (6) user pinned repositories. Meanwhile each of organizations will have thirteen (13) repositories consist of one (1) main of `github.io`, one (1) profile of `.github` repository and 12 pinned of two (2) times six (6) under `member and public view`.
+Each of the user profiles will have ***seven (7) repositories*** consist of one (1) main repository of `github.io` and six (6) user pinned repositories. Meanwhile each of organizations will have ***thirteen (13) repositories*** consist of one (1) main of `github.io`, one (1) profile of `.github` repository and twelve (12) pinned repositories under `member and public view` of six (6) repositories each.
 ```
 
 ***7 + (11 x 1) + 7 + (11 x 13) = 24 x 7 = 168***
@@ -171,7 +171,7 @@ Each of the user profiles will have seven (7) repositories consist of one (1) ma
      - {{ item.key2 | jsonify }}
 {% endfor %}
 
-This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. 
+This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
 
 ```warning
 The configuration of ***13 repositories*** per organization above is not arranged to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_.
