@@ -23,6 +23,10 @@ Einstein's general theory of relativity, published in November 1915, describes g
 
 The Solar System is the gravitationally bound system of the Sun and the objects that orbit the star. The largest of such objects are the eight planets. This was formed 4.6 billion years ago from the gravitational collapse of a giant interstellar molecular cloud.
 
+```note
+Zecharia Sitchin suggests that the star-shaped symbol and ***11 other dots*** on this Sumerian cylinder seal, known as VA243, represent the sun, moon and 10 planets including a mysterious "world" known as Nibiru. How could the ancient Sumerian civilization describe our solar system so accurately if it is only possible to see five planets with the naked eye? This seems impossible if we consider the science and technology needed to observe our galaxy today. If Stichin assumptions are correct, we'll see NIBIRU soon.
+```
+
 [![11 dots](https://user-images.githubusercontent.com/36441664/265026111-19019653-3a25-4d43-998d-d32465e58876.jpg)](https://www.instagram.com/reel/CwemaT7IS1Y/?igshid=MzRlODBiNWFlZA==)
 
 ![default](https://user-images.githubusercontent.com/36441664/85060684-db12a400-b1cf-11ea-8f37-6b9b3bcab2f2.gif)
