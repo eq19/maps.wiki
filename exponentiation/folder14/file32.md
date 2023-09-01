@@ -143,6 +143,10 @@ echo "]" >> _data/orgs.json
 
 By putting the _Jekyll/liquid_ code above on this page then we tabulate two (2) user profiles and eleven (11) organizations.
 
+```note
+You can share information about how to engage with your organization by creating an organization profile README for both public users and members of the organization. GitHub shows your organization profile README in the "Overview" tab of your organization. _([GitHub](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile))_
+```
+
 ```liquid
 {% raw %}
 {% for item in site.data.orgs %}
@@ -154,6 +158,10 @@ By putting the _Jekyll/liquid_ code above on this page then we tabulate two (2) 
 ```
 
 Using the organization profile then the total repositories will be 168. Here we choose five (5) repositories to be assigned as the home base and four (4) zones.
+
+```tip
+Each of the user profiles will have seven (7) repositories consist of one (1) main repository of `github.io` and six (6) user pinned repositories. Meanwhile each of organizations will have thirteen (13) repositories consist of one (1) main of `github.io`, one (1) profile of `.github` repository and 12 pinned of two (2) times six (6) under `member and public view`.
+```
 
 ***7 + (11 x 1) + 7 + (11 x 13) = 24 x 7 = 168***
 
