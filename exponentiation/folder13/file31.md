@@ -73,8 +73,11 @@ Sequence:
  So sequence from the first prime is 1,4,7,10,29,68,89,114,139,168,329,618.
 ```
 
-The code is interspersed with python, shell, perl, also demonstrates how multiple languages can be integrated seamlessly. These include generating variants of their abundance profile, assigning taxonomy and finally generating a rooted [phylogenetic tree](https://en.wikipedia.org/wiki/Phylogenetic_tree).
+By taking a distinc function between f(π) as P vs f(i) as NP where e<sup>iπ</sup> + 1 = 0 then theoretically they shall be correlated to get an expression of the prime platform similar to the _Mathematical Elementary Cell 30 ([MEC30](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs))_.
 
 [![16S rRNA amplicons study](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)](https://colab.research.google.com/drive/17Up0gSGF9euhqQ8Ext_2GtSptiPdt4HP)
 
-By taking a distinc function between f(π) as P vs f(i) as NP where e<sup>iπ</sup> + 1 = 0 then theoretically they shall be correlated to get an expression of the prime platform similar to the _Mathematical Elementary Cell 30 ([MEC30](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs))_.
+The code is interspersed with python, shell, perl, also demonstrates how multiple languages can be integrated seamlessly. These include generating variants of their abundance profile, assigning taxonomy and finally generating a rooted [phylogenetic tree](https://en.wikipedia.org/wiki/Phylogenetic_tree).
+
+![](https://user-images.githubusercontent.com/8466209/219261961-10e4d77f-ead3-43d4-9407-f01d83f1f204.png)
+
