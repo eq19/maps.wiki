@@ -95,7 +95,7 @@ The `_data` folder is where you can store additional data for Jekyll to use when
 
 ### Organization Profile
 
-For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***[jq](https://stedolan.github.io/jq/)***.
+By the organizations we are going to correlate their repositories with the user profiles. Therefore we will need to add additional data. For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***[jq](https://stedolan.github.io/jq/)***.
 
 ```bash
 $ echo '[ "data1" ]' | jq '. + [ "data2" ]'
