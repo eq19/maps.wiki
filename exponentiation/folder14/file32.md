@@ -143,7 +143,7 @@ By each of organizations we can create a profile inside a `.github` repository. 
 
 ## Root Profiles
 
-By executing the shell code above then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations using _Jekyll/liquid_.
+By executing the shell code above then using _Jekyll/liquid_ we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations.
 
 ```note
 You can share information about how to engage with your organization by creating an ***organization profile README*** for both public users and members of the organization. GitHub shows your organization profile README in the "Overview" tab of your organization. _([GitHub](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile))_
