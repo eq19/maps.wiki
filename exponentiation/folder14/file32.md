@@ -139,7 +139,7 @@ done
 echo "]" >> _data/orgs.json
 ```
 
-See that all of repositories are arranged follow to the main page of `modulo 6`. So each of them will consist of one (1) sub root frame, one (1) sub home page and four (4) sub zones.
+All of the repositories are arranged by hexagonal forms of `modulo 6`. So each of them will consist of one (1) sub root frame, one (1) sub home page and four (4) sub zones.
 
 ## 24-cell hexagon
 
