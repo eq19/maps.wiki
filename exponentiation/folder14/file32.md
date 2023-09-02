@@ -7,7 +7,7 @@
 
 {% include list.liquid all=true %}
 
-## Root functions
+## GitHub Profiles
 
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
 
@@ -141,7 +141,7 @@ echo "]" >> _data/orgs.json
 
 All of the repositories are arranged by hexagonal forms of `modulo 6`. So each of them will consist of one (1) sub root frame, one (1) sub home page and four (4) sub zones.
 
-## 24-cell hexagon
+## Root functions
 
 By putting the _Jekyll/liquid_ code above on this page then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations.
 
