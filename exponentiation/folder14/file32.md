@@ -181,7 +181,7 @@ Each of the user profiles will have ***seven (7) user repositories*** consist of
      - {{ item.key2 | jsonify }}
 {% endfor %}
 
-We are going to build this 11 organizations with scheme below. Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
+These 11 set of organizations will be organized per the scheme below. Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
 
 ![](https://user-images.githubusercontent.com/8466209/225830554-007fbd06-9d7d-44e8-867d-c7b0188bf488.png)
 
