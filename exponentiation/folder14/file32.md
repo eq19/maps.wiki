@@ -7,7 +7,7 @@
 
 {% include list.liquid all=true %}
 
-## Root function
+## Root functions
 
 ***5 + 2 x 5 x 168 = 5 + 1680 = 1685 = 5 x 337 root functions***
 
