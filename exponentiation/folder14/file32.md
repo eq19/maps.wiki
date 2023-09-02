@@ -143,7 +143,7 @@ All of the repositories are arranged by hexagonal forms of `modulo 6`. So each o
 
 ## 24-cell hexagon
 
-By putting the _Jekyll/liquid_ code above on this page then we tabulate two (2) user profiles and eleven (11) organizations.
+By putting the _Jekyll/liquid_ code above on this page then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations.
 
 ```note
 You can share information about how to engage with your organization by creating an organization profile README for both public users and members of the organization. GitHub shows your organization profile README in the "Overview" tab of your organization. _([GitHub](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile))_
