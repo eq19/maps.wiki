@@ -139,10 +139,11 @@ done
 echo "]" >> _data/orgs.json
 ```
 
+By putting the _Jekyll/liquid_ code above then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations.
 
 ## Root Profiles
 
-By putting the _Jekyll/liquid_ code above on this page then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations.
+By each of organizations we can create a profile inside a `.github` repository. We use this repository to propagate the root function so it stands as ***Root Profiles***
 
 ```note
 You can share information about how to engage with your organization by creating an ***organization profile README*** for both public users and members of the organization. GitHub shows your organization profile README in the "Overview" tab of your organization. _([GitHub](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile))_
@@ -158,7 +159,7 @@ You can share information about how to engage with your organization by creating
 {% endraw %}
 ```
 
-Below is the result of the code above for the eleven (11) organizations. Combining with their profiles and two (2) user repositories then the total will be 168.
+Below is the result of the code above for the eleven (11) organizations. Combining with their root profiles and two (2) user repositories then the total will be 168.
 
 ```tip
 Each of the user profiles will have ***seven (7) user repositories*** consist of one (1) main of [`github.io`](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll) and six (6) user pinned repositories. Meanwhile each of organizations will have one (1) profile of [`.github`](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#adding-a-public-organization-profile-readme) repository and ***thirteen (13) organization repositories*** consist of one (1) main of [`github.io`](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site), and twelve (12) pinned repositories under [`member and public view`](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#pinning-repositories-to-your-organizations-profile) of six (6) repositories each.
