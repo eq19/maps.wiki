@@ -9,8 +9,6 @@
 
 ## Root functions
 
-***5 + 2 x 5 x 168 = 5 + 1680 = 1685 = 5 x 337 root functions***
-
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
 
 ### User Profile
@@ -180,6 +178,8 @@ This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/d
 ```warning
 The configuration of ***13 repositories*** per organization above is not arranged to directly follow to the hexagonal formation but through _[the 18 gist](https://gist.github.com/eq19)_.
 ```
+
+***5 + 2 x 5 x 168 = 5 + 1680 = 1685 = 5 x 337 root functions***
 
 [![spin](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)]()
 
