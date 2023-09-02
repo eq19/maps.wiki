@@ -15,6 +15,8 @@
 
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
 
+Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
+
 ### User Profile
 
 The following sample information is exposed to Jekyll templates in the [site.github](https://github.com/jekyll/github-metadata/blob/main/docs/site.github.md#using-sitegithub) namespace:
@@ -181,7 +183,7 @@ Each of the user profiles will have ***seven (7) user repositories*** consist of
      - {{ item.key2 | jsonify }}
 {% endfor %}
 
-These 11 set of organizations will be organized per the scheme below. Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
+These 11 set of organizations will be organized per the scheme below. We are going to compile the result which shall confirm to 1000 nodes.
 
 ![](https://user-images.githubusercontent.com/8466209/225830554-007fbd06-9d7d-44e8-867d-c7b0188bf488.png)
 
