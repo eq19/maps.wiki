@@ -180,7 +180,7 @@ Each of the user profiles will have ***seven (7) user repositories*** consist of
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles. Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
 
 ```warning
-The root functions of ***13 repositories*** per organizations as above is not arranged to directly follow to the hexagonal forms but through _[the 18 gist](https://gist.github.com/eq19)_ via their _[.github profiles](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#adding-a-public-organization-profile-readme)_.
+The root function of ***13 repositories*** per each of organization above is not arranged to directly follow to the hexagonal forms but through _[the 18 gist](https://gist.github.com/eq19)_ via their _[.github profiles](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#adding-a-public-organization-profile-readme)_.
 ```
 
 ***5 + 2 x 5 x 168 = 5 + 1680 = 1685 = 5 x 337 root functions***
