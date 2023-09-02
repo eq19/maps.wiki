@@ -139,11 +139,11 @@ done
 echo "]" >> _data/orgs.json
 ```
 
-By putting the _Jekyll/liquid_ code above then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations.
+By each of organizations we can create a profile inside a `.github` repository. We use this repository to propagate the root function so it stands as ***Root Profiles***
 
 ## Root Profiles
 
-By each of organizations we can create a profile inside a `.github` repository. We use this repository to propagate the root function so it stands as ***Root Profiles***
+By executing the shell code above then we can tabulate repositories based on the two (2) user profiles and eleven (11) organizations using _Jekyll/liquid_.
 
 ```note
 You can share information about how to engage with your organization by creating an ***organization profile README*** for both public users and members of the organization. GitHub shows your organization profile README in the "Overview" tab of your organization. _([GitHub](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile))_
