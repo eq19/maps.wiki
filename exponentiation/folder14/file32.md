@@ -23,7 +23,7 @@ The following sample information is exposed to Jekyll templates in the [site.git
 {% endraw %}
 ```
 
-Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the _data directory. Note that CSV and TSV files must contain a header row.
+Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the `_data` directory. Note that CSV and TSV files must contain a header row.
 
 
 ```
@@ -91,7 +91,7 @@ Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, 
 }
 ```
 
-The _data folder is where you can store additional data for Jekyll to use when generating your site. These files must be YAML, JSON, TSV or CSV files (using either the .yml, .yaml, .json, .tsv, or .csv extension), and they will be accessible via site.data.
+The `_data` folder is where you can store additional data for Jekyll to use when generating your site and they will be accessible via `site.data`.
 
 ### Organization Profile
 
