@@ -9,6 +9,10 @@
 
 ## GitHub Profiles
 
+![image](https://github.com/eq19/eq19.github.io/assets/36441664/67e4cc85-97e2-4e67-8b69-793a382e7149)
+
+![image](https://github.com/eq19/eq19.github.io/assets/36441664/37c92ad8-99ee-4137-a7e3-3273d973cf1b)
+
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
 
 ### User Profile
