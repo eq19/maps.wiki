@@ -143,7 +143,7 @@ done
 echo "]" >> _data/orgs.json
 ```
 
-By each of organizations we can create a profile inside a `.github` repository. We use this repository to propagate the root function so it stands as ***Root Profiles***
+By each of organizations we can create a profile inside a [`.github`](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#adding-a-public-organization-profile-readme) repository. We also use this repository to propagate the root function so it stands as ***Root Profiles***
 
 ## Root Profiles
 
