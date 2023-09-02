@@ -89,9 +89,9 @@ Output:
 }
 ```
 
-### Organization Profile
-
 Jekyll supports [loading data](https://jekyllrb.com/docs/datafiles/) from YAML, JSON, CSV, and TSV files located in the _data directory. For [adding new entry](https://stackoverflow.com/a/57537190/4058484) we can use ***[jq](https://stedolan.github.io/jq/)***.
+
+### Organization Profile
 
 ```bash
 $ echo '[ "data1" ]' | jq '. + [ "data2" ]'
