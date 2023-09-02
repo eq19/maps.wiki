@@ -15,7 +15,7 @@
 
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
 
-Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones.
+Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
 
 ### User Profile
 
