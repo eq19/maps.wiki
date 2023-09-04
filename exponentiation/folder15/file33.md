@@ -69,64 +69,7 @@ You may see this scheme is build by 3 (three) layers where the next layer will c
 
 It will be forced back to Δ19 making a cycle that bring back **the 12 to → 13** of 9 collumns and replicate _[The Scheme 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ through **(i=9,k=13)=9x3=27** with entry form of (100/50=2,60,40) as below:
 
-```liquid
-The Prime Recycling ζ(s):
-(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...**infinity**
-----------------------+-----+-----+-----+                                    ---
-     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
-     |                +-----+-----+-----+-----+                        |      |
-     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨  encapsulation
-     |  |             +-----+-----+-----+-----+             |          |      |
-     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
-     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
-        |  |          +-----+-----+-----+-----+                 |      |      |
-         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨  abstraction
-289        |          +-----+-----+-----+-----+-----+                  |      |
- |          ---› 10*:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
-  --------------------+-----+-----+-----+-----+-----+ lexering         |     ---
-     67 -------› 11*:7|   5 |   9 |  14 (20) --------› ¤               |      |
-     |                +-----+-----+-----+                              |      |
-     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨  polymorphism
-     |  |             +-----+-----+-----+                       |      |      |
-     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «-- Δ19 (Rep Fork) | {2®} |      |
-     |  |  |          +-----+-----+-----+                       |      |     ---
-     |  |   --› 14:10*|   9 |  60 |  40 | 109 (28) -------------       |      |
-     |  |             +-----+-----+-----+ lexering                     |      |
-     |   --› 15,18:11*|   1 |  30 |  40 | 71 (29,30,31,32) ------------      13¨  inheritance
-329  |                +-----+-----+-----+                                     |
-  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
-   -------------------+-----+-----+                                          ---
-    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
-     |                +-----+-----+                                           |
-     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨  class
-     |  |             +-----+-----+-----+-----+-----+                  |      |
-     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
-     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
-      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
-        |  |          +-----+-----+                               |           |
-         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨  object
-168        |          +-----+                                                 |
-|         102 -› 29:18| 50  | 50(68) ---------> Δ18                           |
-----------------------+-----+                                                ---
-
-Faktors:
- 168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
- 618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
- 1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
- 
- Permutations:
- 168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
- 168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
- 
-- By 168 this will be 329+30+30-160 or 229 which is the 50th primes so it span 50
-- This 229 carry 1000 to 1229 = π(10000) means it is touching the end of 329 layer
-- So the 229 converted to 1000 - 50 or 950 which is 950/10+1 or 96 on the 168 layer
- ```
-
-In the second opposing member, the position 13 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 31 as the ***11th prime number*** is now forced to determine a new axis-symmetrical zero position.
-
-![default](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
+![default](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)
 
 By this project we are going to use a library called [Chevrotain](https://github.com/Chevrotain/chevrotain). It can be used to build Lexers, Parsers and Interpreters for various use cases ranging from simple config files to full fledged programming languages.
 
