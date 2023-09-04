@@ -77,8 +77,9 @@ By taking a distinc function between f(π) as P vs f(i) as NP where e<sup>iπ</s
 
 [![16S rRNA amplicons study](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)](https://colab.research.google.com/drive/17Up0gSGF9euhqQ8Ext_2GtSptiPdt4HP)
 
-The code is interspersed with python, shell, perl, also demonstrates how multiple languages can be integrated seamlessly.
+These include generating variants of their abundance profile, assigning taxonomy and finally generating a rooted [phylogenetic tree](https://en.wikipedia.org/wiki/Phylogenetic_tree).
 
 ![](https://user-images.githubusercontent.com/8466209/219261961-10e4d77f-ead3-43d4-9407-f01d83f1f204.png)
 
-These include generating variants of their abundance profile, assigning taxonomy and finally generating a rooted [phylogenetic tree](https://en.wikipedia.org/wiki/Phylogenetic_tree).
+The code is interspersed with python, shell, perl, also demonstrates how multiple languages can be integrated seamlessly.
+
