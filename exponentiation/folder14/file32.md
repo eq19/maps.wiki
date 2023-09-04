@@ -195,7 +195,7 @@ The root function of ***13 repositories*** per each of organization above is not
 
 ***5 + 2 x 5 x 168 = 5 + 1680 = 1685 = 5 x 337 root functions***
 
-[![spin](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)]()
+[![spin](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)]()
 
 By the [Structure of MEC30](https://www.eq19.com/multiplication/#mec30-structure), each repositories brings their own wiki of 37 files which are organized by a set of seven (7) gists. So by the ***11 organizations*** there will be a total set of `11 x 7 = 77` objects which are organized by the rest of `18 - 7 = 11` gists.
 
