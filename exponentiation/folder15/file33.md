@@ -65,7 +65,7 @@ layer | node | sub |  i   |  k   |  f
 
 You may see this scheme is build by 3 (three) layers where the next layer will continue the primes object by carrying the tensor of prime [31 and 71](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) of previous layer. So it will return to the beginning position within **[60+40=100 nodes](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618)** per layer.
 
-[![recycle](https://user-images.githubusercontent.com/8466209/241399304-54abb818-2af1-4d9f-80dc-0b1237b88be4.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/18)
+[![recycle](https://user-images.githubusercontent.com/8466209/225558112-939e068d-d179-4aa9-bd42-ee6714b53d58.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/18)
 
 It will be forced back to Δ19 making a cycle that bring back **the 12 to → 13** of 9 collumns and replicate _[The Scheme 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ through **(i=9,k=13)=9x3=27** with entry form of (100/50=2,60,40) as below:
 
