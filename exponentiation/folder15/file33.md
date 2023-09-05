@@ -19,49 +19,11 @@ In [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra), this vector i
 
 The nodes are taken their place by a consideration that the 1st layer will have the same configuration as when the 3 (three) layers are combined. By this 1000 primes then **168-150=Δ18** is raised on the next turn.
 
->String theories require extra dimensions of spacetime for their mathematical consistency. In bosonic string theory, spacetime is **26-dimensional**, while in superstring theory it is **10-dimensional**, and in M-theory it is **11-dimensional** _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
-
-```liquid
-$True Prime Pairs:
-layer | node | sub |  i   |  k   |  f
-------+------+-----+------+------+-----
-      |      |     |  1   | 1,2  |  2,3 ← 2x = (13-11)x ---
-      |      |  1  +------+------+                         |
-      |  1   |     |  2   |  3   |  7                      |
-      |      |-----+------+------+                         |
-      |      |     |  3   | 4,6  |  10,11,12 --            |
-  1   +------+  2  +------+------+             |           |
-      |      |     |  4   |  7   |  13         5x ---      |
-      |      +-----+------+------+             |     |     |
-      |  2   |     |  5   | 8,9  |  14,15 -----      |     |
-      |      |  3  +------+------+                   |     |
-      |      |     |  6   |  10* |  19               |     |
-------+------+-----+------+------+-------  lexering  |    7x + 6x = 13x
-      |      |     |  7   |  11* |  20               |     |
-      |      |  4  +------+------+                   |     |
-      |  3   |     |  8   |  12  |  26*  -----       |     |
-      |      +-----+------+------+           |       |     |
-      |      |     |  9   |  13  |  27       2x -----      |
-  2   +------|  5  +------+------+           |             |
-      |      |     |  10* |  14  |  28  -----              |
-      |      |-----+------+------+   lexering              |
-      |  4   |     |  11* |15,18 |  29,30,31,32 ←---4x-----
-      |      |  6  +------+------+
-      |      |     |  12  |  19  |  36
-------+------+-----+------+------+-------
-      |      |     |  13  |  20  | {38}
-      |      |  7  +------+------+
-      |  5   |     |  14  |21,22 | {40,41} = (19-17)x -----
-      |      |-----+------+------+                         |
-      |      |     |  15  |  23  | {42}                   6x + 13x = 19x
-  3   +------+  8  +------+------+                         |
-      |      |     |  16  |24,27 | {43,44,45,46} ←- 4x ----
-      |      |-----+------+------+
-      |  6   |     |  17  |  28  | {50} = 46 + 4
-      |      |  9  +------+------+
-      |      |     |  18  |  29  | {68} = 32 + 36
-------|------|-----+------+-------
+```note
+String theories require extra dimensions of spacetime for their mathematical consistency. In bosonic string theory, spacetime is **26-dimensional**, while in superstring theory it is **10-dimensional**, and in M-theory it is **11-dimensional** _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
 ```
+
+![](https://user-images.githubusercontent.com/8466209/241399304-54abb818-2af1-4d9f-80dc-0b1237b88be4.png)
 
 You may see this scheme is build by 3 (three) layers where the next layer will continue the primes object by carrying the tensor of prime [31 and 71](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) of previous layer. So it will return to the beginning position within **[60+40=100 nodes](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618)** per layer.
 
