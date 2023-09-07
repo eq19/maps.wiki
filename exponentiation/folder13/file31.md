@@ -40,7 +40,7 @@ This behaviour in a fundamental causal relation to the primes when the products 
 By [True Prime Pars](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) we shall take **36 nodes** to conjugate partitions. So the most possible way is taking the 3rd layer which hold the sum 36 of prime pair 19 and 17. Here we start by taking the 2 of **first primes 2 and 3** to 4 as 2x2 and 8 as 2x2x2.
 
 ```note
-The Babylonians divided their lunar months into seven-day weeks, with the final day of the week holding particular religious significance. The 28-day month, or a complete cycle of the Moon, is a bit too large a period of time to manage effectively, and so the Babylonians divided their months into four equal parts of seven. _([]())_
+The Babylonians divided their lunar months into seven-day weeks, with the final day of the week holding particular religious significance. The 28-day month, or a complete cycle of the Moon, is a bit too large a period of time to manage effectively, and so the Babylonians divided their months into four equal parts of seven. _([Discover](https://www.discovermagazine.com/planet-earth/why-are-there-seven-days-in-a-week))_
 ```
 
 ![](https://user-images.githubusercontent.com/8466209/225824209-ba2b9fe0-1a29-4208-940e-3351243ab0ba.png)
