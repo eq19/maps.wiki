@@ -37,6 +37,8 @@ This behaviour in a fundamental causal relation to the primes when the products 
 
 [![MEC30 Structure](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)](https://www.eq19.com/multiplication/#mec30-structure)
 
+## Seven-day weeks
+
 By [True Prime Pars](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) we shall take **36 nodes** to conjugate partitions. So the most possible way is taking the 3rd layer which hold the sum 36 of prime pair 19 and 17. Here we start by taking the 2 of **first primes 2 and 3** to 4 as 2x2 and 8 as 2x2x2.
 
 ```note
