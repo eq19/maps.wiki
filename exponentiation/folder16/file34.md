@@ -116,9 +116,9 @@ The Parser which takes the tokens from the lexer and returns a syntax tree based
 
 ![The-Lexer-Parser-Framework](https://user-images.githubusercontent.com/36441664/269312073-750e8fd8-4bab-4cb0-9f14-f229647003e0.png)
 
-The interpreter which takes in the syntax tree and evaluates the result.
+The interpreter which takes in the syntax tree and evaluates the result. By this scheme there will be 23 units of another kind of repositories are required.
 
 ![](https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png)
 
-By this scheme there will be 23 units of another kind of repositories are required. So combining with the 12 come to the total of 35 which is forking the Scheme-34 to become Scheme-35 as the replication fork of Scheme-53  Let's discuss it in more detail.
+So combining with the 12 come to the total of 35 which is forking the Scheme-34 to become Scheme-35 as the replication fork of Scheme-53  Let's discuss it in more detail.
 .
