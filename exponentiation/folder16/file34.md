@@ -112,9 +112,9 @@ This polarity is happened per ***six (6) cycles*** by the polar of ***six (6) to
 
 [![](https://user-images.githubusercontent.com/8466209/219239425-90f075fa-fe8a-4f80-b3ce-7b2053956c6b.png)](http://www.hexspin.com/0-1-and-negative-numbers/)
 
-![The-Lexer-Parser-Framework](https://user-images.githubusercontent.com/36441664/269312073-750e8fd8-4bab-4cb0-9f14-f229647003e0.png)
+The Parser which takes the tokens from the lexer and returns a syntax tree based on a grammar. The grammar is the language of languages and provides the rules and syntax. ![The-Lexer-Parser-Framework](https://user-images.githubusercontent.com/36441664/269312073-750e8fd8-4bab-4cb0-9f14-f229647003e0.png)
 
-The Parser which takes the tokens from the lexer and returns a syntax tree based on a grammar. The grammar is the language of languages and provides the rules and syntax. The interpreter which takes in the syntax tree and evaluates the result.
+The interpreter which takes in the syntax tree and evaluates the result.
 
 ![](https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png)
 
