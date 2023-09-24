@@ -131,3 +131,5 @@ By this project we are going to use a library called [Chevrotain](https://github
 [![Lexers, Parsers and Interpreters with Chevrotain](https://user-images.githubusercontent.com/8466209/241206698-b4128e07-81ea-4eab-a14a-5d881836b924.png)](https://dev.to/codingwithadam/introduction-to-lexers-parsers-and-interpreters-with-chevrotain-5c7b)
 
 Each result goes to the 9th object of **prime 67** which is 19th prime. So when the cycle has passed the 10th object then the 43 objects will be laid by 9 collumns and slightly forming a _[recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ which facilitate them to finaly generate **1000 primes**
+
+![Simple_Periodic_Table_Chart-blocks svg](https://github.com/eq19/eq19.github.io/assets/36441664/d4137c55-40b9-4b36-b7e1-a28a981e46d3)
