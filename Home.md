@@ -170,6 +170,6 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 
 [![114 Nodes](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)](https://www.eq19.com/identition/#euler-partition).
 
-See that there are multiple repetition from addition to multiplication which may lead up to the concept of [11th-dimension](https://www.techtarget.com/whatis/definition/11th-dimension). This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
+See that there are multiple repetition from addition to multiplication which may lead up to the concept of [11th-dimension](https://www.eq19.com/identition/#extra-dimensions). This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
