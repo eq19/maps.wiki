@@ -31,6 +31,14 @@ This behaviour in a fundamental causal relation to the primes when the products 
 
 ![](https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg)
 
+Geometrically flat space has three dimensions and is consistent with Euclidean space. However, spacetime has four dimensions; _[it is not flat](https://en.wikipedia.org/wiki/Expansion_of_the_universe)_ according to Einsten's theory.
+
+```note
+In quantum mechanics, and in particular in atomic and molecular physics, within the Hartree–Fock theory, the atomic and molecular orbitals can be defined by the eigenvectors of the Fock operator. The corresponding _[eigenvalues](https://www.eq19.com/multiplication/#streaching-structure)_ are interpreted as ionization potentials via Koopmans' theorem. In this case, the term eigenvector is used in a somewhat more general meaning, since the Fock operator is explicitly dependent on the orbitals and their eigenvalues. Thus, if one wants to underline this aspect, one speaks of nonlinear eigenvalue problems. Such equations are usually solved by an iteration procedure, called in this case ***self-consistent field method***.
+```
+
+[![expansion](https://user-images.githubusercontent.com/36441664/274075333-85ea5044-8173-4030-84b2-fc6ab9e129e3.png)](https://www.eq19.com/multiplication/#streaching-structure)
+
 [![True Prime Pairs](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)](https://www.eq19.com/addition/#structure-true-prime-pairs)
 
 [![Partition Function](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)](https://www.eq19.com/identition/#partition-function)
