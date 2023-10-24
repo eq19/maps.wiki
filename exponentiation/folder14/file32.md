@@ -9,16 +9,6 @@
 
 ## GitHub Profiles
 
-```note
-This is where the idea of 12 fermion fields and 12 boson fields come from. These fields are excitations of the underlying theories (the Standard Model) that describe the known Universe in its entirety, and include:
-- The six (up, down, strange, charm, bottom, top) quarks, and their antiquark counterparts,
-- The three charged (electron, muon, tau) and three neutral (electron neutrino, muon neutrino, tau neutrino) leptons, and their antimatter counterparts,
-- The eight gluons (because of the eight possible color combinations),
-- The two weak (W-and-Z) bosons,
-- The one electromagnetic (photon) boson,
-- And the Higgs boson.
-```
-
 ![image](https://github.com/eq19/eq19.github.io/assets/36441664/67e4cc85-97e2-4e67-8b69-793a382e7149)
 
 ![image](https://github.com/eq19/eq19.github.io/assets/36441664/37c92ad8-99ee-4137-a7e3-3273d973cf1b)
@@ -26,6 +16,16 @@ This is where the idea of 12 fermion fields and 12 boson fields come from. These
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
 
 Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
+
+```note
+This is where the idea of ***12 fermion fields and 12 boson fields*** come from. These fields are excitations of the underlying theories (the Standard Model) that describe the known Universe in its entirety, and include:
+- The six (up, down, strange, charm, bottom, top) quarks, and their antiquark counterparts,
+- The three charged (electron, muon, tau) and three neutral (electron neutrino, muon neutrino, tau neutrino) leptons, and their antimatter counterparts,
+- The eight gluons (because of the eight possible color combinations),
+- The two weak (W-and-Z) bosons,
+- The one electromagnetic (photon) boson,
+- And the Higgs boson.
+```
 
 [![SM-particles](https://github.com/eq19/eq19.github.io/assets/36441664/37b9ddf0-8069-4786-ac49-d918aff20aec)](https://www.forbes.com/sites/startswithabang/2018/11/17/ask-ethan-are-quantum-fields-real/?sh=32c398b3777a)
 
