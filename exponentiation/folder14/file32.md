@@ -11,7 +11,6 @@
 
 ```note
 This is where the idea of 12 fermion fields and 12 boson fields come from. These fields are excitations of the underlying theories (the Standard Model) that describe the known Universe in its entirety, and include:
-
 - The six (up, down, strange, charm, bottom, top) quarks, and their antiquark counterparts,
 - The three charged (electron, muon, tau) and three neutral (electron neutrino, muon neutrino, tau neutrino) leptons, and their antimatter counterparts,
 - The eight gluons (because of the eight possible color combinations),
