@@ -17,6 +17,10 @@
 
 Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
 
+[![SM-particles](https://github.com/eq19/eq19.github.io/assets/36441664/37b9ddf0-8069-4786-ac49-d918aff20aec)](https://www.forbes.com/sites/startswithabang/2018/11/17/ask-ethan-are-quantum-fields-real/?sh=32c398b3777a)
+
+![particles](https://github.com/eq19/eq19.github.io/assets/36441664/ce06e59d-8168-4352-b531-a5632a5c75ee)
+
 ### User Profile
 
 The following sample information is exposed to Jekyll templates in the [site.github](https://github.com/jekyll/github-metadata/blob/main/docs/site.github.md#using-sitegithub) namespace:
