@@ -3,7 +3,7 @@
 🔨: scenarios
 📂: intro
 ---
-# Scenario (2nd-spin)
+# Scenario (1st-dimension)
 
 {% include list.liquid all=true %}
 
