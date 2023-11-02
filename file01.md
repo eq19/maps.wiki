@@ -3,7 +3,7 @@
 🔨: scenarios
 📂: intro
 ---
-# Scenarios (1st-dimension)
+# {{ site.data.orgs[2].name }} (spin 2)
 
 {% include list.liquid all=true %}
 
