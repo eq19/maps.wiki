@@ -3,7 +3,7 @@
 🔨: scenarios
 📂: intro
 ---
-# Scenario (spin 2)
+# Scenarios (spin 2)
 
 [Prime hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician T. Gallion that is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime is encountered.
 
