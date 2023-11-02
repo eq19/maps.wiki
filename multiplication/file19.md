@@ -3,7 +3,8 @@
 🔨: spacetime
 📂: manifest
 ---
-# Spacetime (spin 1)
+
+# {{ site.data.orgs[1].name }} (spin 1)
 
 Speculative theories with more than one time dimension have been explored in physics. The additional dimensions may be similar to conventional time, compactified like the additional spatial dimensions in string theory, or components of a complex time 
 
