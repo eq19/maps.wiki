@@ -3,7 +3,7 @@
 🔨: output
 📂: intro
 ---
-# Enneagram (6th-dimension)
+# Basic Transformation (6th)
 
 {% include list.liquid all=true %}
 
