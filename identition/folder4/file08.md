@@ -3,7 +3,7 @@
 🔨: mapping
 📂: intro
 ---
-# Mapping (4th-dimension)
+# Concentric Rings (4th)
 
 {% include list.liquid all=true %}
 
