@@ -3,7 +3,7 @@
 🔨: feeding
 📂: intro
 ---
-# Feeding (2nd-dimension)
+# Series Expansion (2nd)
 
 {% include list.liquid all=true %}
 
