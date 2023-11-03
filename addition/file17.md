@@ -5,6 +5,8 @@
 ---
 # The Implementation 
 
+![](https://user-images.githubusercontent.com/8466209/280295887-f552987c-15ff-4cbb-a72c-36cd0a7f4d46.png)
+
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. Based on Assigning Sitemap [priority values](https://www.microsystools.com/products/sitemap-generator/help/xml-sitemaps-creator-importance/) You may see them are set 0.75 – 1.0 on the [sitemap's index](https://www.eq19.com/sitemap.xml):
 
 ```
@@ -102,12 +104,3 @@ By [The GitHub Runner](https://github.com/actions/runner) you can [connect](http
 The project is being developed under _[GitHub](https://jekyllrb.com/docs/continuous-integration/github-actions/)_ dan _[Google](https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png)_ Platfrorms. It is going to setup **[CI/CD](https://en.wikipedia.org/wiki/CI/CD)** for up to _[1000 public repositories](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e)_ out of millions that available on GitHub. Each will then be properly [assigned](https://stackoverflow.com/a/43728938/4058484) to [generate](https://jekyllrb.com/docs/plugins/generators/) the cycle of [DNA Recombination](https://gist.github.com/eq19/d2336e28e79702acf38edd182003d5e0#scheme-139).
 
 You may visit our _[mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ for more detail.
- 
-**[₠Quantum Project](https://github.com/eq19)**   
-Copyright © 2022 All rights reserved.
-
-Reference:
-* [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
-* [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
-* [The Prime Hexagon](https://www.hexspin.com/)
-* [The Primes Demystified](https://www.primesdemystified.com/First1000Primes.html)
