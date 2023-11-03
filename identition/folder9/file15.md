@@ -3,7 +3,7 @@
 🔨: exchange
 📂: intro
 ---
-# Exchange (9th-dimension)
+# Root Functions (9th)
 
 {% include list.liquid all=true %}
 
