@@ -3,7 +3,7 @@
 🔨: runner
 📂: intro
 ---
-# Runners (10th-dimension)
+# Dimensional Patterns (10th)
 
 {% include list.liquid all=true %}
 
