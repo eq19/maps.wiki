@@ -3,7 +3,7 @@
 🔨: manifest
 📂: spacetime
 ---
-# Manifest (11th-dimension)
+# Hexagonal Patterns (11th)
 
 {% include list.liquid all=true %}
 ```
