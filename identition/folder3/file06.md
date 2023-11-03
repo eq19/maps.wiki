@@ -3,7 +3,7 @@
 🔨: entrypoint
 📂: intro
 ---
-# Entrypoint (3rd-dimension)
+# Palindromic Sequence (3rd)
 
 {% include list.liquid all=true %}
 
