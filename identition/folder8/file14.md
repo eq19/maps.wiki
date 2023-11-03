@@ -3,7 +3,7 @@
 🔨: recycling
 📂: intro
 ---
-#  Recycling (8th-dimension)
+#  Fundamental Forces (8th)
 
 {% include list.liquid all=true %}
 
