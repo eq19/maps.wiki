@@ -78,5 +78,3 @@ _[Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_n
 The finiteness position of middle zero axis = 15 by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_. So that all number would belongs together with [their own identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity).
 
 ![default](https://user-images.githubusercontent.com/8466209/220529937-3b4264f4-a57c-4521-862a-baa0c162995b.png)
-
-![11785_2021_1094_Fig2_HTML (1)](https://github.com/eq19/eq19.github.io/assets/8466209/f552987c-15ff-4cbb-a72c-36cd0a7f4d46)
