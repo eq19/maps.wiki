@@ -96,7 +96,7 @@ The above scheme is also applied in to our project sections which is consists of
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)
 
-This scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm. This way will also be our approach to _[Euler's identity](https://www.eq19.com/#eulers-identity)_ showing **two distinc halves** of (Δ1) from middle 0 in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform).
+This way will also be our approach to _[Euler's identity](https://www.eq19.com/#eulers-identity)_ showing **two distinc halves** of (Δ1) from middle 0 in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform).
 
 ```tip
 When we multiply 114 minor hexagons again by six (6) minus the duplicaton within those layers we got 114x6-30-30-5 = 684-65 which is also 619. So what. Are these **30,30, 5** also related with **(Δ1)**?
@@ -104,4 +104,4 @@ When we multiply 114 minor hexagons again by six (6) minus the duplicaton within
 
 [![Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/addition/file02.html)
 
-Let's discuss about where this (Δ1) is actually coming from.
+This scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm.<br>Let's discuss about where this (Δ1) is actually coming from.
