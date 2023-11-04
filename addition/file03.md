@@ -20,7 +20,11 @@ Direction:
 - At the last it will be separated by the scheme of 168 to 102 goes back 100 and 2.
 ```
 
-This behaviour in a fundamental causal relation to the primes when the products are entered into the  _[partitions](https://en.wikipedia.org/wiki/Partition_(number_theory))_ system. The subclasses of partitions systemically develops characters similar to the distribution of prime numbers. 
+This behaviour in a fundamental causal relation to the primes when the products are entered into the  _[partitions](https://en.wikipedia.org/wiki/Partition_(number_theory))_ system. 
+
+## Residual objects
+
+The subclasses of partitions systemically develops characters similar to the distribution of prime numbers. 
 
 [![Rank of a partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
 
