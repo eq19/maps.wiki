@@ -12,7 +12,9 @@ This is the partial of _[the mapping scheme](https://gist.github.com/eq19/c9bdc2
 In short this project is mapping [the quantum way](https://www.eq19.com/) within a huge of **[prime objects (5 to 19)](https://github.com/eq19)** by [lexering](https://www.eq19.com/lexer) (11) the un[grammar](https://www.eq19.com/grammar)ed feed (7) and [parsering](https://www.eq19.com/parser) (13) across [syntax](https://www.eq19.com/syntax) (17). 
 
 ```note
-The 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins! Their sum is 36 which is [the smallest square](https://primes.utm.edu/curios/page.php?number_id=270) that is the sum of a twin prime pair {17, 19}. This 36 is the smallest number expressible as the sum of consecutive prime in **two (2) ways** (5+7+11+13 and 17+19). 
+The 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
+- Their sum is 36 which is [the smallest square](https://primes.utm.edu/curios/page.php?number_id=270) that is the sum of a twin prime pair {17, 19}.
+- This 36 is the smallest number expressible as the sum of consecutive prime in **two (2) ways** (5+7+11+13 and 17+19). 
 ```
 
 ```liquid
@@ -34,6 +36,10 @@ $True Prime Pairs:
       |  6  | 19
  -----+-----+---------
 ```
+
+There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. 
+
+![(786) 618-FEED](https://github.com/eq19/eq19.github.io/assets/8466209/112ca4f3-983f-4ec4-b4ec-c75e9b4addae)
 
 You may refer to _[the structure of minor hexagon](https://www.hexspin.com/minor-hexagons/)_ it shows that this reversal behaviour is linked to the nature of the prime numbers. 
 
@@ -66,7 +72,7 @@ This 1000 primes will become 1000 numbers by 1st layer of the next level
 Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
 ```
 
-There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. So here we are going to discuss about this number particularly with the said recombination which resulting the above **Δ1 with 619**.
+So here we are going to discuss about this number particularly with the said recombination which resulting the above **Δ1 with 619**.
 
 ## Reversal behaviour
 
