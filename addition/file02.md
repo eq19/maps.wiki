@@ -104,4 +104,4 @@ When we multiply 114 minor hexagons again by six (6) minus the duplicaton within
 
 [![Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/addition/file02.html)
 
-This scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm.<br>Let's discuss about where this (Δ1) is actually coming from.
+This (Δ1) scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm.<br>Let's discuss about where this (Δ1) is actually coming from.
