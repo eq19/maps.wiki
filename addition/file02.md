@@ -62,8 +62,6 @@ The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ i
 
 You may refer to _[the structure of minor hexagon](https://www.hexspin.com/minor-hexagons/)_ it shows that this reversal behaviour is linked to the nature of the prime numbers. More interesting is that, like the [Prime Hexagon](https://www.hexspin.com/) it self, they are newly discovered. 
 
-## Reversal behaviour
-
 ```note
 Aside from 2 and 3, primes come in two flavors, 1 modulo 6 and 5 modulo 6, or the dark and light blue triangles in figure 2(a).  The program determines where primes land in the hexagon by moving between the 6 possible positions where primes may land, figure 2(b) .  The 1-type primes land in python cells 1, 3, and 5.  The 5-type primes land in 0, 2, and 4 cells.   Finally, it can print output in the form of figure 2(c). _([HexSpin](https://www.hexspin.com/finding-a-number-in-the-hexagon/))_
 ```
@@ -79,6 +77,8 @@ There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?s
 ```note
 [_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
 ```
+
+## Reversal behaviour
 
 There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://www.eq19.com/exponentiation/#hexagonal-patterns)_, just as they do in nature. 
 
