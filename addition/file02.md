@@ -12,7 +12,7 @@ This is the partial of _[the mapping scheme](https://gist.github.com/eq19/c9bdc2
 In short this project is mapping [the quantum way](https://www.eq19.com/) within a huge of **[prime objects (5 to 19)](https://github.com/eq19)** by [lexering](https://www.eq19.com/lexer) (11) the un[grammar](https://www.eq19.com/grammar)ed feed (7) and [parsering](https://www.eq19.com/parser) (13) across [syntax](https://www.eq19.com/syntax) (17). 
 
 ```note
-The 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins! Their sum is 36 which is [the smallest square](https://primes.utm.edu/curios/page.php?number_id=270) that is the sum of a twin prime pair {17, 19}
+The 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins! Their sum is 36 which is [the smallest square](https://primes.utm.edu/curios/page.php?number_id=270) that is the sum of a twin prime pair {17, 19}. This 36 is the smallest number expressible as the sum of consecutive prime in **two (2) ways** (5+7+11+13 and 17+19). 
 ```
 
 ```liquid
@@ -35,7 +35,7 @@ $True Prime Pairs:
  -----+-----+---------
 ```
 
-This 36 is the smallest number expressible as the sum of consecutive prime in **two (2) ways** (5+7+11+13 and 17+19). Our mapping is _[simulating](https://www.amcrou.ch/configuring-environments-when-building-sites-with-jekyll)_ a recombination of the **three (3) layers** of this [prime pair](https://en.wikipedia.org/wiki/Twin_prime). See how these layers will _[behave](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_ there:
+Our mapping is _[simulating](https://www.amcrou.ch/configuring-environments-when-building-sites-with-jekyll)_ a recombination of the **three (3) layers** of this [prime pair](https://en.wikipedia.org/wiki/Twin_prime). See how these layers will _[behave](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_ there:
 
 ```note
 This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
