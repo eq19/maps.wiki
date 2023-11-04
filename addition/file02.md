@@ -64,6 +64,10 @@ The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ i
 
 [![entry and exit point](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/exponentiation/#parsering-structure)
 
+There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. So here we are going to discuss about this number particularly with the said recombination which resulting the above **Δ1 with 619**.
+
+## Reversal behaviour
+
 You may refer to _[the structure of minor hexagon](https://www.hexspin.com/minor-hexagons/)_ it shows that this reversal behaviour is linked to the nature of the prime numbers. More interesting is that, like the [Prime Hexagon](https://www.hexspin.com/) it self, they are newly discovered. 
 
 ```note
@@ -75,10 +79,6 @@ Aside from 2 and 3, primes come in two flavors, 1 modulo 6 and 5 modulo 6, or th
 ```tip
 When we multiply 114 minor hexagons again by six (6) minus the duplicaton within those layers we got 114x6-30-30-5 = 684-65 which is also 619. So what. Are these **30,30, 5** also related with **(Δ1)**?
 ```
-
-There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. So here we are going to discuss about this number particularly with the said recombination which resulting the above **Δ1 with 619**.
-
-## Reversal behaviour
 
 There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://www.eq19.com/exponentiation/#hexagonal-patterns)_, just as they do in nature. 
 
