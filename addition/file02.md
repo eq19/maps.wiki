@@ -102,7 +102,7 @@ They are used to determine critical points where an _[asset's momentum is likely
 
 ## Section layers
 
-The above scheme is also applied in to our project sections which is consists of four (4) zones, the first layer covers addition and miltiplication zones, the rest are covered by the second and third layers.
+The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)
 
