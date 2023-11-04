@@ -98,7 +98,7 @@ They are used to determine critical points where an _[asset's momentum is likely
 
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the first layer covers addition and miltiplication zones, the rest are covered by the second and third layers.
 
-[![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)_)
+[![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)
 
 This scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm. This way will also be our approach to _[Euler's identity](https://www.eq19.com/#eulers-identity)_ showing **two distinc halves** of (Δ1) from middle 0 in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform).
 
