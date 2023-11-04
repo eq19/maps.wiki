@@ -58,16 +58,6 @@ This 1000 primes will become 1000 numbers by 1st layer of the next level
 Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
 ```
 
-The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
-
-```note
-[_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
-```
-
-***786 - 618 = 168 = π(1000)***
-
-[![entry and exit point](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/exponentiation/#parsering-structure)
-
 There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. So here we are going to discuss about this number particularly with the said recombination which resulting the above **Δ1 with 619**.
 
 ## Reversal behaviour
@@ -79,6 +69,16 @@ Aside from 2 and 3, primes come in two flavors, 1 modulo 6 and 5 modulo 6, or th
 ```
 
 [![Finding a Number in the Hexagon](https://user-images.githubusercontent.com/8466209/259909858-68fe2d5f-13d8-4d26-9598-13bb540a4b12.png)](https://www.hexspin.com/finding-a-number-in-the-hexagon/)
+
+The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
+
+```note
+[_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
+```
+
+***786 - 618 = 168 = π(1000)***
+
+[![entry and exit point](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/exponentiation/#parsering-structure)
 
 There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://www.eq19.com/exponentiation/#hexagonal-patterns)_, just as they do in nature. 
 
