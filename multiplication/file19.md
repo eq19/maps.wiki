@@ -6,66 +6,12 @@
 
 # Spacetime (spin 1)
 
+By taking the correlation of these 11 partitions with the logical sequence of numbers there would be a ***[series expansion](https://www.eq19.com/multiplication/#elementary-structure)***.
+
+```note
+***All of these results strongly suggest adynkras are pointing in the direction of using series expansion*** in terms of YT’s as a tool to gain the most fundamental mathematical understanding of this class of problems. _([Higher-Dimensional Supergravity - Pdf](https://github.com/eq19/feed/files/12924002/ATMP-2021-0025-0006-a003.pdf))_
 ```
-  Sub    i    f   
--------+----+----
- 1:1:0 | 1  | 2  
--------+----+----
- 1:2:1 | 2  | 3  
--------+----+----
-*1:2:2 | 3  | 7   √
--------+----+----
-*1:3:3 | 4  |    
--------+----+----
- 1:3:4 | 5  |    
--------+----+----
-*1:3:5 | 6  |   
--------+----+----
-*1:4:6 | 7  |    
--------+----+----
- 1:4:7 | 8  |    
--------+----+----
-*1:4:8 | 9  |    
--------+----+----
-*1:4:9 | 10 | 19 
-=======+====+====
- 2:1:0 | 11 |    
--------+----+----
- 2:2:1 | 12 |    
--------+----+----
-*2:2:2 | 13 |    
--------+----+----
-*2:3:3 | 14 |    
--------+----+----
- 2:3:4 | 15 |    
--------+----+----
-*2:3:5 | 16 |    
--------+----+----
-*2:4:6 | 17 |    
--------+----+----
- 2:4:7 | 18 |   
--------+----+----
-*2:4:8 | 19 |    
-=======+====+====
-*2:4:9 | 20 | 
--------+----+----
- 3:1:0 | 21 |    
--------+----+----
- 3:2:1 | 22 |    
--------+----+----
-*3:2:2 | 23 |    
--------+----+----
-*3:3:3 | 24 |    
--------+----+----
- 3:3:4 | 25 |    
--------+----+----
-*3:3:5 | 26 |    
--------+----+----
-*3:4:6 | 27 |    
--------+----+----
- 3:4:7 | 28 |   
--------+----+----
-*3:4:8 | 29 |    
--------+----+----
-*3:4:9 | 30 | -  
-```
+
+[![root profiles](https://user-images.githubusercontent.com/36441664/277179073-e0411710-779e-4cea-8a37-ff7c635f46f7.png)](https://www.eq19.com/exponentiation/folder14/#root-profiles)
+
+
