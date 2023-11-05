@@ -12,6 +12,8 @@ Eigenvalue curves (right) showing a triple eigenvalue at zero for τ = 1 and dou
 
 [![](https://user-images.githubusercontent.com/8466209/280295887-f552987c-15ff-4cbb-a72c-36cd0a7f4d46.png)](https://github.com/eq19/eq19.github.io/files/13251083/2007.01188.pdf)
 
+Note also that the rate of convergence to infinity in this exampleshould be as the fourth root of t, which is confirmed by the graph (the fourth root of 125000 is about 19).
+
 ```note
 Four eigenvalues going to infinity. The plot shows the eigenvalues of A + tuu>J for 0 ≤ t ≤ 125000 in red, and the eigenvalues of A − tuu>J for the same range of t in cyan
 ```
