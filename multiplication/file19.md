@@ -6,7 +6,7 @@
 
 # Spacetime (spin 1)
 
-```scss
+```
   Sub    i    f   
 -------+----+----
  1:1:0 | 1  | 2  
