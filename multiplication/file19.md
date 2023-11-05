@@ -14,6 +14,12 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 [![root profiles](https://user-images.githubusercontent.com/36441664/277179073-e0411710-779e-4cea-8a37-ff7c635f46f7.png)](https://www.eq19.com/exponentiation/folder14/#root-profiles)
 
+```note
+In the matrix pictured below, we list the first 24 elements of our domain, take their squares, calculate the modulo 90 congruence and digital roots of each square, and display the digital root factorization dyad for each square (and map their ***collective bilateral 9 sum symmetry***). _([PrimesDemystified](https://primesdemystified.com/))_
+```
+
+[![collective bilateral 9 sum symmetry](https://user-images.githubusercontent.com/8466209/200229388-03811f48-2492-4845-b15f-85259cd93717.png)](https://www.eq19.com/multiplication/#elementary-structure)
+
 These features are the solution to arrange 30 files located in in four (4) of zone folders as the lexer to cope with the _[Prime Spin](https://www.eq19.com/addition/#prime-hexagon)_ and _[MEC30 Structure](https://www.eq19.com/#eulers-identity)_.
 
 ```note
@@ -42,7 +48,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |  4  +-----+                           |
       |  3   |     |  8  | (11)                      |
       |      +-----+-----+                           |
-      |      |     |  9  |                           |
+      |      |     |  9  | ‹----- ∆18 = (89-71)      |
   2   +------|  5  +-----+-----                      |
       |      |     |  10 |                           |
       |      |-----+-----+                           |
