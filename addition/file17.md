@@ -5,7 +5,14 @@
 ---
 # The Implementation
 
-![](https://user-images.githubusercontent.com/8466209/280523205-4824b461-e3bf-403f-9a36-96919d0ed6e6.png)
+```note
+Four eigenvalues going to infinity. The plot shows the eigenvalues of 
+ for 
+ in red, and the eigenvalues of 
+ for the same range of t in cyan, cf. 
+```
+
+![Four eigenvalues going to infinity](https://user-images.githubusercontent.com/8466209/280523205-4824b461-e3bf-403f-9a36-96919d0ed6e6.png)
 
 ```
 $True Prime Pairs:
