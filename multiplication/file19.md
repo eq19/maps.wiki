@@ -6,6 +6,8 @@
 
 # Spacetime (spin 1)
 
+## Series Expansion
+
 By taking the correlation of these 11 partitions with the logical sequence of numbers there would be a ***[series expansion](https://www.eq19.com/multiplication/#elementary-structure)***.
 
 ```note
