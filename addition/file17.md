@@ -5,6 +5,8 @@
 ---
 # The Implementation
 
+![](https://user-images.githubusercontent.com/8466209/280523205-4824b461-e3bf-403f-9a36-96919d0ed6e6.png)
+
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
