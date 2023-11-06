@@ -7,6 +7,8 @@
 
 ***7 + 11 + 13 = 31***
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/2d2fd354-da89-4f7d-8a09-e3425174a9eb)
+
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
