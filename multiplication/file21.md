@@ -5,9 +5,11 @@
 ---
 # Feeding (spin 3)
 
-***7 + 11 + 13 = 31***
+***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
 
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/2d2fd354-da89-4f7d-8a09-e3425174a9eb)
+
+***7 + 11 + 13 = 31***
 
 ```
 $True Prime Pairs:
