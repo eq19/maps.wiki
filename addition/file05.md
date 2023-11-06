@@ -5,6 +5,8 @@
 ---
 # Δ([19 vs 18](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)) Scenario
 
+![Mobius Strip](https://github.com/eq19/eq19.github.io/assets/8466209/7b026e81-9a20-4dd9-baa1-6edb0ded2e08)
+
 In order to propagate through space and interact we shall attemp it using [string theory](https://en.wikipedia.org/wiki/String_theory) One must therefore imagine scenarios in which these extra dimensions would not be observed in experiments so it would become irrational partitions.
 
 >In turns out that quantum string theory always destroys the symmetries of the classical string theory, **except in one special case: when the number of dimensions is 10**. That's why string theory works only in 10 dimensions _([Physicsforums](https://www.physicsforums.com/threads/why-is-it-necessary-to-have-11-dimensions-in-m-theory.821762/))_.
