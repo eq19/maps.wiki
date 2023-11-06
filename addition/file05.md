@@ -5,8 +5,6 @@
 ---
 # Δ([19 vs 18](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)) Scenario
 
-![Mobius Strip](https://github.com/eq19/eq19.github.io/assets/8466209/7b026e81-9a20-4dd9-baa1-6edb0ded2e08)
-
 ```
 Eigennvalue curves (right) showing a triple eigenvalue at zero for τ = 1 and double eigenvalues at 1 ± √2i for τ = √43. On the left the graph of 1/|Q(λ)| with the same eigenvalue curves plotted in the ground plane. Green stars indicate the eigenvalues of A, blue stars the roots of puv(λ) and triangles the zeroes of Q0
 (λ)
