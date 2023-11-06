@@ -83,3 +83,5 @@ According to the results of Princeton University USA in 1972, the distribution o
 [![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
 
 Because the cluster is managed over the internet, [new compute nodes](https://langui.sh/2009/03/07/generating-very-large-primes/) can be [added](https://github.com/FeedMapping/setup#example-workflow) with minimal effort Visualization tools enable researchers to [explore the prime hexagon](https://github.com/kaustubhcs/prime-hexagon) quickly and discover patterns that can be further analyzed
+
+![Mobius Strip](https://github.com/eq19/eq19.github.io/assets/8466209/ecb91698-c361-40e0-b204-b29baa8e682c)
