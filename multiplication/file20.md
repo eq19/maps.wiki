@@ -75,5 +75,4 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution.
 
-[![](https://user-images.githubusercontent.com/8466209/280295887-f552987c-15ff-4cbb-a72c-36cd0a7f4d46.png)](https://github.com/eq19/eq19.github.io/files/13251083/2007.01188.pdf)
 
