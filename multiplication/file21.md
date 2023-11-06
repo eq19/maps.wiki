@@ -55,6 +55,8 @@ layer | node | sub |  i  |  f.                                      MEC30 / 2
 
 ```
 
+***12th prime = 37 = 19 + 18***
+
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)
 
 The most question here is how ∆1 actually working between minus 1 and plus 1? Here we finally come to Euler's identity by MEC30. These positions: `1 7 11 13 17 19 23 29` refer as ***the basic system of MEC30***.
