@@ -5,7 +5,7 @@
 ---
 # Keyring (spin 6)
 
-```note
+```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
  
