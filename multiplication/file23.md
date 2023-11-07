@@ -51,3 +51,5 @@ layer | node | sub |  i  |  f.                                      MEC30 / 2
 ------|------|-----+-----+------      ‹---------------------------- 30 {+1/2}
                                                                     MEC30 / 2
 ```
+
+![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
