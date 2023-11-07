@@ -7,6 +7,8 @@
 
 ![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
 
+![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
+
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -51,5 +53,3 @@ layer | node | sub |  i  |  f.                                      MEC30 / 2
 ------|------|-----+-----+------      ‹---------------------------- 30 {+1/2}
                                                                     MEC30 / 2
 ```
-
-![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
