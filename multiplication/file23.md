@@ -9,10 +9,6 @@
 
 ![](https://user-images.githubusercontent.com/8466209/225830554-007fbd06-9d7d-44e8-867d-c7b0188bf488.png)
 
-***(17+13) + (11+19) = (7+11) + (19+23) = 60***
-
-![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
-
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -57,3 +53,8 @@ layer | node | sub |  i  |  f.                                      MEC30 / 2
 ------|------|-----+-----+------      ‹---------------------------- 30 {+1/2}
                                                                     MEC30 / 2
 ```
+
+***(17+13) + (11+19) = (7+11) + (19+23) = 60***
+
+![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
+
