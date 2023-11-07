@@ -52,6 +52,8 @@ layer | node | sub |  i  |  f.                                      MEC30 / 2
                                                                     MEC30 / 2
 ```
 
+![](https://user-images.githubusercontent.com/8466209/280958173-e25a8bb6-0f0d-44ae-bb2b-47be18929006.png)
+
 By _[The Δ(19 vs 18) Scenario](https://www.eq19.com/identition/#%CE%B419-vs-18-scenario)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66.
 
 ```note
