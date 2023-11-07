@@ -5,7 +5,7 @@
 ---
 # Mapping (spin 5)
 
-![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png
+![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
 
 ```
 $True Prime Pairs:
