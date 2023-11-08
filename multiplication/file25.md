@@ -5,6 +5,8 @@
 ---
 # Enneagram (spin 7)
 
+***7 x 24 = 168 = π(1000)***
+
 ```note
 Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.
 ```
