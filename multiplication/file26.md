@@ -8,7 +8,7 @@
  progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
 ```
 
-```liquid
+```
 1st layer:
 It has a total of 1000 numbers
 Total primes = π(1000) = 168 primes
