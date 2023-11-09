@@ -5,6 +5,8 @@
 ---
 # Twisting (spin 8)
 
+![image](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)
+
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
