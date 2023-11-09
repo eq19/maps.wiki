@@ -5,8 +5,6 @@
 ---
 # Twisting (spin 8)
 
-[![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
-
 By taking the correlation of these 11 partitions with the logical sequence of numbers there would be a ***[series expansion](https://www.eq19.com/multiplication/#elementary-structure)***.
 
 ```note
