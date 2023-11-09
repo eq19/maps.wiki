@@ -5,6 +5,8 @@
 ---
 # Manifest (spin 12)
 
+[![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
+
 ```
 Sub  | i  |  β  | f   
 =======+====+=====+=======  ===   ===   ===   ===   ===   ===
