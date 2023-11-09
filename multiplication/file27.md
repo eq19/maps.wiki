@@ -36,16 +36,47 @@ I wondered if that property might hold for the incremental powers of phi as well
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
 
-_[FeynCalc](https://feyncalc.github.io/)_ is a Mathematica package for symbolic evaluation of Feynman diagrams and algebraic calculations in quantum field theory and elementary particle physics. 
-
-[![default](https://user-images.githubusercontent.com/8466209/224119544-f6819ad1-150b-48e9-a396-b51fe65a7fbe.png)](https://arxiv.org/pdf/1602.04182.pdf)
-
-![](https://user-images.githubusercontent.com/8466209/206918483-5016aa03-2bc1-4dcf-a7dd-29f2c4453787.png)
-
-![](https://user-images.githubusercontent.com/8466209/206918218-95c875a7-0080-44e5-8ade-1ff776f9c30d.png)
-
-![](https://user-images.githubusercontent.com/8466209/206888301-0ba40a6a-2caa-4dfe-92ef-5a9db590f85d.png)
-
-![](https://user-images.githubusercontent.com/36441664/123187010-84ffcd00-d4c3-11eb-8aad-6c40553b752b.png)
-
-![default](https://user-images.githubusercontent.com/8466209/202152303-4b85138b-eb65-4d99-bf7a-3b52729e1f13.png)
+```
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+ 
+layer | node | sub |  i  |  f.                                      MEC30 / 2
+------+------+-----+-----+------      ‹----------------------------- 0 {-1/2}
+      |      |     |  1  | ------------ (71) --------
+      |      |  1  +-----+                           |    
+      |  1   |     |  2  | (5)                       |
+      |      |-----+-----+                           |
+      |      |     |  3  |                           |
+  1   +------+  2  +-----+----- <--- 23 x MEC30      |
+      |      |     |  4  |                           |
+      |      +-----+-----+                           |
+      |  2   |     |  5  | (7)                       |
+      |      |  3  +-----+                           |
+      |      |     |  6  |                          11 × 30 = 330 √
+------+------+-----+-----+------      } (36)         |
+      |      |     |  7  |                           |
+      |      |  4  +-----+                           |
+      |  3   |     |  8  | (11) <- ∆8 = 109²-89²     |
+      |      +-----+-----+                           |
+      |      |     |  9  | ‹----- ∆18 = (89-71)      |
+  2   +------|  5  +-----+----- <--- 13 x MEC30      |
+      |      |     |  10 | ‹- ∆10 = 330 - 40 = 290 √ |
+      |      |-----+-----+                           |
+      |  4   |     |  11 | (13) ------- (71) -------- ‹----- 11 x MEC30
+      |      |  6  +-----+            ‹------------------------------- 15 {0}
+      |      |     |  12 | ------------ (43) --------
+------+------+-----+-----+------------               |
+      |      |     |  13 |                           |
+      |      |  7  +-----+                           |
+      |  5   |     |  14 | (17) <--- 17 x MEC30      |
+      |      |-----+-----+                           |
+      |      |     |  15 |                           7 × 24 = 168 = π(1000)
+  3   +------+  8  +-----+-----       } (36)         |
+      |      |     |  16 |                           |
+      |      |-----+-----+                           |
+      |  6   |     |  17 | (19) <--- 19 x MEC30      |                     
+      |      |  9  +-----+                           |
+      |      |     |  18 | ------------ (43) -------- ‹----- 7 x MEC30
+------|------|-----+-----+------      ‹---------------------------- 30 {+1/2}
+                                                                    MEC30 / 2
+```
