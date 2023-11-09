@@ -5,7 +5,7 @@
 ---
 # Exchange (spin 10)
 
-![multilateral sum simmetry](https://user-images.githubusercontent.com/8466209/281736420-005a17ae-f8d5-49ab-9331-c0d7dbec6a04.png)
+[![multilateral sum simmetry](https://user-images.githubusercontent.com/8466209/281736420-005a17ae-f8d5-49ab-9331-c0d7dbec6a04.png)](https://www.primesdemystified.com/First1000Primes.html)
 
 ***(17+13) + (11+19) = (7+11) + (19+23) = 60***
 
