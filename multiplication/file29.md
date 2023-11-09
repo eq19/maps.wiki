@@ -109,6 +109,6 @@ We call this double strand a convolution, which results in an opposite arrangeme
 
 ***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
 
-[![partition level of 29 and 89](https://user-images.githubusercontent.com/8466209/244855108-b80b3c2e-1a13-4b55-828a-72ed15b448dd.png)](https://www.eq19.com/identition/#the-powers-of-10)
+[![partition level of 29 and 89](https://user-images.githubusercontent.com/8466209/244139208-378b2229-c3e8-4f1f-8829-dee6687348fb.png)](https://www.eq19.com/identition/#the-powers-of-10)
 
 This (Δ1) scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm.<br>Let's discuss about where this (Δ1) is actually coming from.
