@@ -97,10 +97,4 @@ When the subclasses of partitions are flatten out into a matrix, you want to tak
 
 [![Hessian matrix for Newton Method](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://en.wikipedia.org/wiki/Hessian_matrix)
 
-```note
-With theoretical foundations in [Information Engineering](https://en.wikipedia.org/wiki/Information_engineering) (Discrete Mathematics, Control Theory, System Theory, Information Theory, and Statistics), my research has delivered a suite of systems and products that has allowed me to carve out a niche within an extensive collaborative network (>200 academics).
-```
-
-![](https://user-images.githubusercontent.com/8466209/281937805-24623590-18cf-4250-ad45-95b063de5328.png)
-
 Since such interactions result in a change in momentum, they can give rise to classical _[Newtonian forces](https://en.wikipedia.org/wiki/Newtonian_mechanics)_ of rotation and revolution by means of [orbital structure](https://www.eq19.com/multiplication/#orbital-structure).
