@@ -66,5 +66,3 @@ Because the value 30 is the first (common) product of the first 3 primes. ***And
 
 [![MEC30](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation)
 
-![](https://user-images.githubusercontent.com/8466209/219261961-10e4d77f-ead3-43d4-9407-f01d83f1f204.png)
-
