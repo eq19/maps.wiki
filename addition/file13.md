@@ -21,13 +21,11 @@ Conclution:
 - Thus they will conseqently be carried out by the same scheme of this number of 2.
 ```
 
-This 23 units will form Scheme-23 as **two (2) long strands** which is known as [doble helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix) Here we call them as Scheme-23 (71) and Scheme-23 (68). These strands are originated by the **three (3) layers** of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_.
-
-[![Scheme-139](https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg)](https://github.com/chetabahana/chetabahana.github.io/wiki/139)
-
 The Ulam spiral or prime spiral is a graphical depiction of the set of prime numbers, devised by mathematician Stanisław Ulam in 1963 and popularized in Martin Gardner's Mathematical Games column in Scientific American a short time later.
 
->Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in the spiral correspond to quadratic polynomials, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
+```note
+Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in the spiral correspond to quadratic polynomials, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
+```
 
 [![prime Sacks_spiral](https://user-images.githubusercontent.com/8466209/239603086-7f96ebd2-fbe2-4eac-9e25-5c15fce73376.png)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sacks_spiral.svg/120px-Sacks_spiral.svg.png)
 
@@ -37,7 +35,9 @@ This pattern is raised up ***per six (6) cycles*** on the ***[19](https://gist.g
 
 This property would tend the ballancing scheme of MEC30 so it will let 30-18=12 pairing with another 12 of 24 spins prime hexagon. The 24 goes to the center of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ ny prime pair 13 and 11 and let the crancks of 2,3,5,7 inside the 10 ranks.
 
->Current versions of string theory [require 10](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) dimensions total, while an even more hypothetical über-string theory known as M-theory [requires 11](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618). But when we look around the universe, we only ever see the usual [three spatial dimensions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) plus the dimension of time _([Expert Voices](https://www.space.com/more-universe-dimensions-for-string-theory.html))_.
+```note
+Current versions of string theory [require 10](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) dimensions total, while an even more hypothetical über-string theory known as M-theory [requires 11](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618). But when we look around the universe, we only ever see the usual [three spatial dimensions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) plus the dimension of time _([Expert Voices](https://www.space.com/more-universe-dimensions-for-string-theory.html))_.
+```
 
 [![the last standing grammar](https://user-images.githubusercontent.com/8466209/229441188-42618575-1d95-4866-a36e-192807aefeff.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)
 
