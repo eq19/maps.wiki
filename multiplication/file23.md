@@ -56,4 +56,4 @@ layer | node | sub |  i  |  f.                                      MEC30 / 2
 
 ![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
 
-![](https://user-images.githubusercontent.com/8466209/225558112-939e068d-d179-4aa9-bd42-ee6714b53d58.png)
+![](https://user-images.githubusercontent.com/8466209/219261961-10e4d77f-ead3-43d4-9407-f01d83f1f204.png)
