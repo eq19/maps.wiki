@@ -103,7 +103,7 @@ By [The GitHub Runner](https://github.com/actions/runner) you can [connect](http
 The project is being developed under _[GitHub](https://jekyllrb.com/docs/continuous-integration/github-actions/)_ dan _[Google](https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png)_ Platfrorms. Each will then be properly [assigned](https://stackoverflow.com/a/43728938/4058484) to [generate](https://jekyllrb.com/docs/plugins/generators/) the cycle of [DNA Recombination](https://gist.github.com/eq19/d2336e28e79702acf38edd182003d5e0#scheme-139).
 
 ```note
-With theoretical foundations in [Information Engineering](https://en.wikipedia.org/wiki/Information_engineering) (Discrete Mathematics, Control Theory, System Theory, Information Theory, and Statistics), my research has delivered a suite of systems and products that has allowed me to carve out a niche within an extensive collaborative network (>200 academics).
+With theoretical foundations in [Information Engineering](https://en.wikipedia.org/wiki/Information_engineering) (Discrete Mathematics, Control Theory, System Theory, Information Theory, and Statistics), my research has delivered a suite of systems and products that has allowed me to carve out a niche within an extensive collaborative network (>200 academics). _([Umer.Ijaz](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro))_
 ```
 
 [![information engineering](https://user-images.githubusercontent.com/8466209/281937805-24623590-18cf-4250-ad45-95b063de5328.png)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
