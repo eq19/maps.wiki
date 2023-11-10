@@ -5,8 +5,12 @@
 ---
 # Recycling (spin 9)
 
->This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
- 
+![](https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg)
+
+```note
+This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
+```
+
 ```liquid
 1st layer:
 It has a total of 1000 numbers
@@ -32,6 +36,8 @@ Plottng ***40th prime scheme*** of the three (3) layers with all the features of
 
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in.
 
->That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
+```
+That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
+```
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
