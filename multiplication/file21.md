@@ -5,6 +5,8 @@
 ---
 # Feeding (spin 3)
 
+![Mobius Strip](https://github.com/eq19/eq19.github.io/assets/8466209/7b026e81-9a20-4dd9-baa1-6edb0ded2e08)
+
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/2d2fd354-da89-4f7d-8a09-e3425174a9eb)
 
 ***7 + 11 + 13 = 31***
