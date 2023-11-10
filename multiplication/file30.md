@@ -99,3 +99,4 @@ When the subclasses of partitions are flatten out into a matrix, you want to tak
 
 Since such interactions result in a change in momentum, they can give rise to classical _[Newtonian forces](https://en.wikipedia.org/wiki/Newtonian_mechanics)_ of rotation and revolution by means of [orbital structure](https://www.eq19.com/multiplication/#orbital-structure).
 
+![](https://user-images.githubusercontent.com/8466209/281937805-24623590-18cf-4250-ad45-95b063de5328.png)
