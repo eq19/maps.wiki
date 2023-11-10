@@ -71,7 +71,9 @@ Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#t
 
 When recombination is occur then the prime **13 is forced to → 12** where the impact (Δ1) goes to 18+13+12=43 on the last 7th row. This sequence is [simulated](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-implementation) by a flowchart having 12 arrows flowing on 10 (ten) shapes of prime 31 up to 71 (**40 nodes**).
 
->Mapping the quantum way within a huge of primes objects (5 to 19) by lexering (11) the ungrammared feed (7) and parsering (13) across syntax (17) _([₠Quantum](https://github.com/eq19))_.
+```note
+Mapping the quantum way within a huge of primes objects (5 to 19) by lexering (11) the ungrammared feed (7) and parsering (13) across syntax (17) _([₠Quantum](https://github.com/eq19))_.
+```
 
 [![flowchart](https://user-images.githubusercontent.com/36441664/128732737-81762604-0ae0-4a90-b5a8-30921cf46efb.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#assigning-repositories)
 
