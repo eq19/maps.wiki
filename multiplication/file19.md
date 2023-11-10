@@ -8,6 +8,8 @@
 
 ## Series Expansion
 
+![](https://user-images.githubusercontent.com/8466209/202855623-cd58afdf-e05b-4517-b3dd-b01e70011814.gif)
+
 ```note
 In the matrix pictured below, we list the first 24 elements of our domain, take their squares, calculate the modulo 90 congruence and digital roots of each square, and display the digital root factorization dyad for each square (and map their ***collective bilateral 9 sum symmetry***). _([PrimesDemystified](https://primesdemystified.com/))_
 ```
