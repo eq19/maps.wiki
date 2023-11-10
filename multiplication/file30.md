@@ -7,7 +7,7 @@
 
 [![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
 
-In mathematics, the rank of a partition is the number obtained by subtracting the number of parts in the part```
+```
 Sub  | i  |  β  | f   
 =======+====+=====+=======  ===   ===   ===   ===   ===   ===
  1:1:0 | 1  |   1 | 2 {71}   1     1     |     |     |     |
