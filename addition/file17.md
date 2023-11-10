@@ -106,6 +106,6 @@ The project is being developed under _[GitHub](https://jekyllrb.com/docs/continu
 With theoretical foundations in [Information Engineering](https://en.wikipedia.org/wiki/Information_engineering) (Discrete Mathematics, Control Theory, System Theory, Information Theory, and Statistics), my research has delivered a suite of systems and products that has allowed me to carve out a niche within an extensive collaborative network (>200 academics).
 ```
 
-![](https://user-images.githubusercontent.com/8466209/281937805-24623590-18cf-4250-ad45-95b063de5328.png)
+[![information engineering](https://user-images.githubusercontent.com/8466209/281937805-24623590-18cf-4250-ad45-95b063de5328.png)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
 
 It is going to setup **[CI/CD](https://en.wikipedia.org/wiki/CI/CD)** for up to _[1000 public repositories](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e)_ out of millions that available on GitHub. You may visit our _[mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ for more detail.
