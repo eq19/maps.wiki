@@ -5,13 +5,6 @@
 ---
 # Exchange (spin 10)
 
-[![multilateral sum simmetry](https://user-images.githubusercontent.com/8466209/281736420-005a17ae-f8d5-49ab-9331-c0d7dbec6a04.png)](https://www.primesdemystified.com/First1000Primes.html)
-
-***(17+13) + (11+19) = (7+11) + (19+23) = 60***
-
-![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
-
-
 In mathematics, the rank of a partition is the number obtained by subtracting the number of parts in the partition from the largest part in the partition.
  
 ```note
