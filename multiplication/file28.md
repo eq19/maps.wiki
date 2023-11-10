@@ -11,7 +11,8 @@
 
 ![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
 
-ition from the largest part in the partition.
+
+In mathematics, the rank of a partition is the number obtained by subtracting the number of parts in the partition from the largest part in the partition.
  
 ```note
 The concept was introduced by [Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson)in a paper published in the journal [Eureka](https://en.wikipedia.org/wiki/Eureka_(University_of_Cambridge_magazine)). It was [presented](https://en.wikipedia.org/wiki/Rank_of_a_partition#cite_note-Dyson-1) in the context of a study of certain [congruence](https://en.wikipedia.org/wiki/Congruence_relation) properties of the [partition function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)) discovered by the Indian mathematical genius [Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan). _([Wikipedia](https://en.wikipedia.org/wiki/Rank_of_a_partition))_
