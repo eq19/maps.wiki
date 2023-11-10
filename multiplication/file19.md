@@ -68,6 +68,10 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 
 ## Truncated Fractions
 
+The mapping of this sequence will use _[OOP](https://en.wikipedia.org/wiki/Object-oriented_programming)_ between **[168=π(1000)](https://primes.utm.edu/curios/page.php/168.html)** as lexer and **[618=1000/Φ](https://en.wikipedia.org/wiki/Golden_ratio)** as parser while the 109 objects will be assigned as [the runner](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-runner-md) to automate the workflow. 
+
+[![oop](https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/Skema)
+
 Another is that phi and its members have a pisano period if the resulting fractional numbers are truncated. 
 
 ```note
@@ -75,9 +79,3 @@ I wondered if that property might hold for the incremental powers of phi as well
 ```
 
 [![truncated fractional numbers](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.eq19.com/identition/#the-powers-of-pi)
-
-The mapping of this sequence will use _[OOP](https://en.wikipedia.org/wiki/Object-oriented_programming)_ between **[168=π(1000)](https://primes.utm.edu/curios/page.php/168.html)** as lexer and **[618=1000/Φ](https://en.wikipedia.org/wiki/Golden_ratio)** as parser while the 109 objects will be assigned as [the runner](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-runner-md) to automate the workflow. 
-
-[![oop](https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/Skema)
-
-
