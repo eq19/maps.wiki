@@ -5,8 +5,6 @@
 ---
 # Enneagram (spin 7)
 
-[![multilateral sum simmetry](https://user-images.githubusercontent.com/8466209/281736420-005a17ae-f8d5-49ab-9331-c0d7dbec6a04.png)](https://www.primesdemystified.com/First1000Primes.html)
-
 ***(17+13) + (11+19) = (7+11) + (19+23) = 60***
 
 ![](https://user-images.githubusercontent.com/8466209/282209643-d04e69a1-0d6e-4b05-b63a-62f43e706266.png)
