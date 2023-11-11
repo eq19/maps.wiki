@@ -13,6 +13,8 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 [![root profiles](https://user-images.githubusercontent.com/36441664/277179073-e0411710-779e-4cea-8a37-ff7c635f46f7.png)](https://www.eq19.com/exponentiation/folder14/#root-profiles)
 
+***(11-0)x3 + (18-11)X5 = 33 + 35 = 68***
+
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
