@@ -22,6 +22,7 @@ These features are the solution to arrange 30 files located in in four (4) of zo
 The eigenvalue is the factor by which an eigenvector is stretched. If the eigenvalue is negative, the direction is reversed. Eigenvalues are often introduced in the context of linear algebra or matrix theory. Historically, however, they arose in the study of ***quadratic forms and differential equations***. In the 18th century, Leonhard Euler studied the rotational motion of a rigid body, and discovered the importance of the principal axes.[a] Joseph-Louis Lagrange realized that ***the principal axes are the eigenvectors of the inertia matrix*** _([Wikipedia](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors))_
 ```
 
+***(7s x 5) - (11s x 3) = 35s - 33s = 2s = 2x∆9 = ∆18 (repeats)***
 ```
 $True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -45,7 +46,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |  3   |     |  8  | (11)                      |
       |      +-----+-----+                           |
       |      |     |  9  |‹-- 2x∆9 = ∆18 = (89-71) √ |
-  2   +------|  5  +-----+-----                      |
+  2   +------|  5* +-----+-----                      |
       |      |     |  10 |                           |
       |      |-----+-----+                           |
       |  4   |     |  11 | (13) ---------------------
@@ -57,7 +58,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |  5   |     |  14 | (17)                      |
       |      |-----+-----+                           |
       |      |     |  15 |                           7s ‹-- ∆24 = (43-19) √
-  3   +------+  8  +-----+-----       } (36)         |
+  3*  +------+  8  +-----+-----       } (36)         |
       |      |     |  16 |                           |
       |      |-----+-----+                           |
       |  6   |     |  17 | (19)                      |
