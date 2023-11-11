@@ -9,7 +9,7 @@
 
 ***(17+13) + (11+19) = (7+11) + (19+23) = 60***
 
-![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
+![](https://user-images.githubusercontent.com/8466209/282209643-d04e69a1-0d6e-4b05-b63a-62f43e706266.png)
 
 ***7 x 24 = 168 = π(1000)***
 
