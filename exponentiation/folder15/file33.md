@@ -7,6 +7,9 @@
 
 {% include list.liquid all=true %}
 
+![](https://camo.githubusercontent.com/edf846a419b2999b535be1e1c3cf2a92eed95997bee3558897c1cbc24ab40602/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f302f30352f45756c65725f706172746974696f6e5f66756e6374696f6e2e737667
+)
+
 You may learn that sets of algebraic objects has a multilinear relationship related to a vector space called _[tensor](https://en.wikipedia.org/wiki/Tensor)_. Tensors may map between different objects such as vectors, scalars, even other tensors contained in a group of _[partitions](https://en.wikipedia.org/wiki/Partition_(number_theory))_.
 
 [![300px-Components_stress_tensor svg](https://user-images.githubusercontent.com/8466209/211590875-9cae3c47-bbdc-43d8-acc5-d8c64c802967.png)](https://en.wikipedia.org/wiki/Tensor)
