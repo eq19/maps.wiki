@@ -7,6 +7,8 @@
 
 {% include list.liquid all=true %}
 
+![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
+
 ## GitHub Profiles
 
 ![image](https://github.com/eq19/eq19.github.io/assets/36441664/67e4cc85-97e2-4e67-8b69-793a382e7149)
