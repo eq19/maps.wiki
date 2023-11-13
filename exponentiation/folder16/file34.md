@@ -114,10 +114,6 @@ Scheme:
  
 ```
 
-This polarity is happened per ***six (6) cycles*** by the polar of ***six (6) to one (1)*** and ***six (6) to seven (7)*** by which we finally found if this behaviour is cascaded bilaterally within the correlation between ***61*** as [the 18th prime](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef) and ***67*** as [the 19th prime](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831).
-
-[![](https://user-images.githubusercontent.com/8466209/219239425-90f075fa-fe8a-4f80-b3ce-7b2053956c6b.png)](http://www.hexspin.com/0-1-and-negative-numbers/)
-
 The Parser which takes the tokens from the lexer and returns a syntax tree based on a grammar. The grammar is the language of languages and provides the rules and syntax.
 
 ![The-Lexer-Parser-Framework](https://user-images.githubusercontent.com/36441664/269312073-750e8fd8-4bab-4cb0-9f14-f229647003e0.png)
