@@ -67,6 +67,10 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 ------|------|-----+-----+-----  ∆18 = 2x∆9 = 2s(repeat) √ ‹-------- 30 {+1/2}
 ```
 
+This polarity is happened per ***six (6) cycles*** by the polar of ***six (6) to one (1)*** and ***six (6) to seven (7)*** by which we finally found if this behaviour is cascaded bilaterally within the correlation between ***61*** as [the 18th prime](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef) and ***67*** as [the 19th prime](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831).
+
+[![](https://user-images.githubusercontent.com/8466209/219239425-90f075fa-fe8a-4f80-b3ce-7b2053956c6b.png)](http://www.hexspin.com/0-1-and-negative-numbers/)
+
 ```note
 The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the Functional equations of Riemann
 ```
