@@ -29,6 +29,6 @@ The nodes are taken their place by a consideration that the 1st layer will have 
 String theories require extra dimensions of spacetime for their mathematical consistency. In bosonic string theory, spacetime is **26-dimensional**, while in superstring theory it is **10-dimensional**, and in M-theory it is **11-dimensional** _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
 ```
 
-![](https://user-images.githubusercontent.com/36441664/103798614-886ddc00-507c-11eb-8bde-536290198d20.jpg)
+![](https://user-images.githubusercontent.com/8466209/244139208-378b2229-c3e8-4f1f-8829-dee6687348fb.png)
 
 Each result goes to the 9th object of **prime 67** which is 19th prime. So when the cycle has passed the 10th object then the 43 objects will be laid by 9 collumns and slightly forming a _[recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ which facilitate them to finaly generate **1000 primes**
