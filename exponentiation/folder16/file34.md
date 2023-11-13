@@ -9,6 +9,8 @@
 
 ![](https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg)
 
+[![recycle](https://user-images.githubusercontent.com/8466209/225558112-939e068d-d179-4aa9-bd42-ee6714b53d58.png)](https://github.com/chetabahana/chetabahana.github.io/wiki/18)
+
 This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
 
 ```liquid
