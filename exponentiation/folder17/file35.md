@@ -7,8 +7,6 @@
 
 {% include list.liquid all=true %}
 
-![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
-
 As shown in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md) this cycle goes to **the prime 13** then reinjected through _[index 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-parser-md)_ . So it forms [The Scheme-139](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-grammar-md) through the infinitely primes cycling. This scheme will be [implemented](https://chetabahana.github.io/#chetabahana-skema?pad=2) by taking the following as the syntax algorithm:
 
 [![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
@@ -18,7 +16,11 @@ Direction:
 - The initial of 168 & 329 brings the 102 as 100+2 to π(π(10000))-1=200 or 100 x 2.
 - Then the 289 lets this 100x2 to 100² so it brings 100 to 10000 by the power of 2.
 - At the last it will be separated by the scheme of 168 to 102 goes back 100 and 2.
- 
+```
+
+![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
+
+```
 Conclution:
 - All of the other primes than 2 is 1 less than the number n times the number of 2. 
 - Those Mersenne primes is generated as 1 less than the power n of the number of 2. 
