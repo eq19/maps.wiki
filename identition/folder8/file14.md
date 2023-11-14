@@ -7,8 +7,12 @@
 
 {% include list.liquid all=true %}
 
->This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
- 
+![](https://user-images.githubusercontent.com/8466209/216657865-5b02d399-6e0a-49fe-a7ff-718ec7a7cb97.jpg)
+
+```note
+This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
+```
+
 ```liquid
 1st layer:
 It has a total of 1000 numbers
