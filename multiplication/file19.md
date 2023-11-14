@@ -73,6 +73,6 @@ Another is that phi and its members have a pisano period if the resulting fracti
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. Phi and its members have a pisano period if the resulting fractional numbers are truncated _([HexSpin](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/))_.
 ```
 
-***(36+36) / 18 = 4 times truncated***
+***(36+36) / 18 = 72/18 = 4 times truncated***
 
 [![truncated fractional numbers](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.eq19.com/identition/#the-powers-of-pi)
