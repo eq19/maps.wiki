@@ -17,7 +17,11 @@ git config -f .gitmodules --remove-section submodule.$SUBMODULE
 git add . && git commit -m "delete $SUBMODULE" && git push
 ```
 
-This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
+This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. 
+
+[![DNA_transposition](https://user-images.githubusercontent.com/36441664/264684513-f394b5b3-749a-4f5d-afde-ee58452b4a45.gif)](https://en.m.wikipedia.org/wiki/Conservative_transposition)
+
+Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
 
 ![](https://user-images.githubusercontent.com/8466209/218370587-ec438d91-be88-408a-a746-ff1e6324a514.png)
 
