@@ -7,8 +7,6 @@
 
 {% include list.liquid all=true %}
 
-![](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
-
 [Prime hexagon](https://www.hexspin.com/) is a mathematical structure developed by mathematician T. Gallion that is formed when integers are sequentially added to a field of tessellating equilateral triangles, where the path of the integers is changed whenever a prime is encountered.
 
 ```nte
