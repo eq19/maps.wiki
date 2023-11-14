@@ -201,7 +201,15 @@ And the following study illustrates a period-24 palindromic cascade culminating 
 
 [![spin](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)]()
 
-By the [Structure of MEC30](https://www.eq19.com/multiplication/#mec30-structure), each repositories brings their own wiki of 37 files which are organized by a set of seven (7) gists. So by the ***11 organizations*** there will be a total set of `11 x 7 = 77` objects which are organized by the rest of `18 - 7 = 11` gists.
+Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
+
+![particles](https://github.com/eq19/eq19.github.io/assets/36441664/ce06e59d-8168-4352-b531-a5632a5c75ee)
+
+By the [Structure of MEC30](https://www.eq19.com/multiplication/#mec30-structure), each repositories brings their own wiki of 37 files which are organized by a set of seven (7) gists. 
+
+![](https://user-images.githubusercontent.com/8466209/280958173-e25a8bb6-0f0d-44ae-bb2b-47be18929006.png)
+
+So by the ***11 organizations*** there will be a total set of `11 x 7 = 77` objects which are organized by the rest of `18 - 7 = 11` gists.
 
 ![](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)
 
@@ -212,9 +220,5 @@ In line to the gist purposes, our project gist will finally provide a simple way
 ```
 
 [![Pinning repositories](https://user-images.githubusercontent.com/36441664/264038737-f7785285-fb1f-4351-9a3b-07a692f43791.png)](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#about-your-organizations-profile-page)
-
-Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
-
-![particles](https://github.com/eq19/eq19.github.io/assets/36441664/ce06e59d-8168-4352-b531-a5632a5c75ee)
 
 Thus the arrangement of all repositories will be the key point to enable us to [explore the prime hexagon](https://github.com/kaustubhcs/prime-hexagon) quickly and discover patterns that can be further analyzed
