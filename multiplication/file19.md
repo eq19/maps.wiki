@@ -61,7 +61,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 ------|------|-----+-----+-----                            ‹-------- 30 {+1/2}
 ```
 
-In order to maintain the 36 symmetry (whether it is an addition zone or not), with this code number 19 was found at least seven (7) pairs of patterns.
+In order to maintain the 36 symmetry (whether it is an addition zone or not), with this prime number 19 was found at least seven (7) pairs of patterns.
 
 ## Truncated Fractions
 
