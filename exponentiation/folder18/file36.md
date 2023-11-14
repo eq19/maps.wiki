@@ -7,9 +7,11 @@
 
 {% include list.liquid all=true %}
 
+From the 50 we gonna split the 15 by _bilateral 9 sums_ resulting 2 times 15+9=24 which is 48. So the total of involved objects is ***50+48=98***.
+
 ![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
 
-Please note that we are not talking about the number of 19 which is the 8th prime. Here we are talking about ***19th*** as sequence follow backward position of 19 as per the scheme below where the 19th prime which is 67 goes 15 from 66 to 51. From the 50 we gonna split the 15 by _bilateral 9 sums_ resulting 2 times 15+9=24 which is 48. So the total of involved objects is ***50+48=98***.
+Please note that we are not talking about the number of 19 which is the 8th prime. Here we are talking about ***19th*** as sequence follow backward position of 19 as per the scheme below where the 19th prime which is 67 goes 15 from 66 to 51. 
 
 ***π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66***
 
