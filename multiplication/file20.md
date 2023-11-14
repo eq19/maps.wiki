@@ -38,13 +38,13 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      +-----+-----+                           |
       |  2   |     |  5  | (7)                       |
       |      |  3  +-----+                           |
-      |      |     |  6  |                          11s ‹-- ∆28 = (71-43)
+      |      |     |  6  |                          11s ‹-- ∆28 = (71-43) √
 ------+------+-----+-----+------      } (36)         |
       |      |     |  7  |                           |
       |      |  4  +-----+                           |
       |  3   |     |  8  | (11)                      |
       |      +-----+-----+                           |
-      |      |     |  9  |‹-- 2x∆9 = ∆18 = (89-71)   |
+      |      |     |  9  |‹-- 2x∆9 = ∆18 = (89-71) √ |
   2   +------|  5* +-----+-----                      |
       |      |     |  10 |                           |
       |      |-----+-----+                           |
@@ -56,15 +56,21 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |  7  +-----+                           |
       |  5   |     |  14 | (17)                      |
       |      |-----+-----+                           |
-      |      |     |  15 |                           7s ‹-- ∆24 = (43-19) 
+      |      |     |  15 |                           7s ‹-- ∆24 = (43-19)
   3*  +------+  8  +-----+-----       } (36)         |
       |      |     |  16 |                           |
       |      |-----+-----+                           |
       |  6   |     |  17 | (19)                      |
       |      |  9  +-----+                           |
       |      |     |  18 | -------------------------- 33 + 5x7s = 33+35 = 68
-------|------|-----+-----+-----  ∆18 = 2x∆9 = 2s(repeat)   ‹-------- 30 {+1/2}
+------|------|-----+-----+-----  ∆18 = 2x∆9 = 2s(repeat) √ ‹-------- 30 {+1/2}
 ```
+
+```note
+In the matrix pictured below, we list the first 24 elements of our domain, take their squares, calculate the modulo 90 congruence and digital roots of each square, and display the digital root factorization dyad for each square (and map their ***collective bilateral 9 sum symmetry***). _([PrimesDemystified](https://primesdemystified.com/))_
+```
+
+[![collective bilateral 9 sum symmetry](https://user-images.githubusercontent.com/8466209/200229388-03811f48-2492-4845-b15f-85259cd93717.png)](https://www.eq19.com/multiplication/#elementary-structure)
 
 This polarity is happened per ***six (6) cycles*** by the polar of ***six (6) to one (1)*** and ***six (6) to seven (7)*** by which we finally found if this behaviour is cascaded bilaterally within the correlation between ***61*** as [the 18th prime](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef) and ***67*** as [the 19th prime](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831).
 
@@ -77,4 +83,3 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 ![](https://camo.githubusercontent.com/492732f872ab84bf8c013f106230ea47d355661f5faf6a6e3b0661b30cb9bc28/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f662f66632f5269656d616e6e5a6574615f5a65726f732e737667)
 
 According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution.
-
