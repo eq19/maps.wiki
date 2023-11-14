@@ -7,8 +7,6 @@
 
 {% include list.liquid all=true %}
 
-![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
-
 ## GitHub Profiles
 
 ![image](https://github.com/eq19/eq19.github.io/assets/36441664/67e4cc85-97e2-4e67-8b69-793a382e7149)
@@ -16,10 +14,6 @@
 ![image](https://github.com/eq19/eq19.github.io/assets/36441664/37c92ad8-99ee-4137-a7e3-3273d973cf1b)
 
 [![Untitled](https://user-images.githubusercontent.com/8466209/263545034-bdba5ff9-04da-49f2-9fc3-bd9b3f5ae8b3.png)](https://stackoverflow.com/q/7785793/4058484)
-
-Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
-
-![particles](https://github.com/eq19/eq19.github.io/assets/36441664/ce06e59d-8168-4352-b531-a5632a5c75ee)
 
 ### User Profile
 
@@ -195,6 +189,8 @@ The root function of ***13 repositories*** per each of organization above is not
 
 [![Mystery of the First 1000 Prime Numbers](https://user-images.githubusercontent.com/8466209/225830554-007fbd06-9d7d-44e8-867d-c7b0188bf488.png)](https://www.primesdemystified.com/First1000Primes.html)
 
+![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
+
 This tabulation is confined within a [24-cell hexagon](https://www.hexspin.com/defining-the-prime-hexagon/) which is formed when integers are sequentially added to a field of [tessellating](https://hexnet.org/content/hexagonal-geometry#tessellation) equilateral triangles.
 
 ```note
@@ -216,5 +212,9 @@ In line to the gist purposes, our project gist will finally provide a simple way
 ```
 
 [![Pinning repositories](https://user-images.githubusercontent.com/36441664/264038737-f7785285-fb1f-4351-9a3b-07a692f43791.png)](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile#about-your-organizations-profile-page)
+
+Here we can start by taking five (5) repositories to be assigned as the home base and four (4) zones. Let's discuss how to arrange them.
+
+![particles](https://github.com/eq19/eq19.github.io/assets/36441664/ce06e59d-8168-4352-b531-a5632a5c75ee)
 
 Thus the arrangement of all repositories will be the key point to enable us to [explore the prime hexagon](https://github.com/kaustubhcs/prime-hexagon) quickly and discover patterns that can be further analyzed
