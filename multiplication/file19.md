@@ -61,6 +61,8 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 ------|------|-----+-----+-----                            ‹-------- 30 {+1/2}
 ```
 
+In order to maintain the 36 symmetry (whether it is an addition zone or not), with this code number 19 was found at least seven (7) pairs of patterns.
+
 ## Truncated Fractions
 
 The mapping of this sequence will use _[OOP](https://en.wikipedia.org/wiki/Object-oriented_programming)_ between **[168=π(1000)](https://primes.utm.edu/curios/page.php/168.html)** as lexer and **[618=1000/Φ](https://en.wikipedia.org/wiki/Golden_ratio)** as parser while the 109 objects will be assigned as [the runner](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-runner-md) to automate the workflow. 
