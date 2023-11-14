@@ -33,6 +33,8 @@ In quantum mechanics, and in particular in atomic and molecular physics, within 
 
 [![expansion](https://user-images.githubusercontent.com/36441664/274075333-85ea5044-8173-4030-84b2-fc6ab9e129e3.png)](https://www.eq19.com/multiplication/#streaching-structure)
 
+## Hidden Variables
+
 ```
 Another possibility opened by entanglement is testing for ***[hidden variables](https://en.wikipedia.org/wiki/Hidden_variable_theory)***, hypothetical properties more fundamental than the quantities addressed in quantum theory itself, knowledge of which would allow more exact predictions than quantum theory can provide. A collection of results, most significantly [Bell's theorem](https://en.wikipedia.org/wiki/Bell%27s_theorem), have demonstrated that broad classes of such hidden-variable theories are in fact incompatible with quantum physics. According to Bell's theorem, if nature actually operates in accord with any theory of local hidden variables, then the results of a [Bell test](https://en.wikipedia.org/wiki/Bell_test_experiments) will be constrained in a particular, quantifiable way. Many Bell tests have been performed, using entangled particles, and they have shown results incompatible with the constraints imposed by local hidden variables. _([Wikipedia](https://en.wikipedia.org/wiki/Quantum_mechanics))_
 ```
