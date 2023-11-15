@@ -5,6 +5,8 @@
 ---
 # Scenarios (spin 2)
 
+## Mobius Strip
+
 ```note
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics), the Klein bottle ([/ˈklaɪn/](https://en.wikipedia.org/wiki/Help:IPA/English)) is an example of a [non-orientable](https://en.wikipedia.org/wiki/Orientability) [surface](https://en.wikipedia.org/wiki/Surface_(topology)); that is, informally, a one-sided surface which, if traveled upon, could be followed back to the point of origin while flipping the traveler upside down.
 - More formally, the Klein bottle is a [two-dimensional](https://en.wikipedia.org/wiki/Two-dimensional) [manifold](https://en.wikipedia.org/wiki/Manifold) on which one cannot define a [normal vector](https://en.wikipedia.org/wiki/Normal_vector) at each point that varies [continuously](https://en.wikipedia.org/wiki/Continuous_function) over the whole manifold.
