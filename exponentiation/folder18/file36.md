@@ -37,6 +37,12 @@ With theoretical foundations in [Information Engineering](https://en.wikipedia.o
 
 [![information engineering](https://user-images.githubusercontent.com/8466209/282976246-e3065c97-be23-428f-8407-db5691e016ff.png)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
 
+It is going to setup **[CI/CD](https://en.wikipedia.org/wiki/CI/CD)** for up to _[1000 public repositories](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e)_ out of millions that available on GitHub. You may visit our _[mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ for more detail.
+
+
+
+## Mapping Scheme
+
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. Based on Assigning Sitemap [priority values](https://www.microsystools.com/products/sitemap-generator/help/xml-sitemaps-creator-importance/) You may see them are set 0.75 – 1.0 on the [sitemap's index](https://www.eq19.com/sitemap.xml):
 
 ```
@@ -121,6 +127,8 @@ layout: tasks/compress                             π(89²) = 1000 → sitemap.x
 {% endraw %}
 ```
 
+## Ungrammared Feed
+
 Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) this scheme would generate the [prime platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) which is performing ***the rank of 10 shapes*** starting with the primes 2,3,5,7. Via the [11 partitions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) as the lexer and [13 frames](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) as the parser we do a [recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139) to build the [grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-prime-recycling-%CE%B6s) in 6 periods.
 
 [![6 minor hexagons](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)](https://www.hexspin.com/minor-hexagons/)
@@ -157,8 +165,6 @@ By [The GitHub Runner](https://github.com/actions/runner) you can [connect](http
 ![](https://user-images.githubusercontent.com/8466209/222966425-9da703ef-9189-44e6-8fc1-8b766cf9f7bb.png)
 
 The project is being developed under _[GitHub](https://jekyllrb.com/docs/continuous-integration/github-actions/)_ dan _[Google](https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png)_ Platfrorms. Each will then be properly [assigned](https://stackoverflow.com/a/43728938/4058484) to [generate](https://jekyllrb.com/docs/plugins/generators/) the cycle of [DNA Recombination](https://gist.github.com/eq19/d2336e28e79702acf38edd182003d5e0#scheme-139).
-
-It is going to setup **[CI/CD](https://en.wikipedia.org/wiki/CI/CD)** for up to _[1000 public repositories](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e)_ out of millions that available on GitHub. You may visit our _[mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ for more detail.
 
 **[₠Quantum Project](https://github.com/eq19)**   
 Copyright © 2022 All rights reserved.
