@@ -29,6 +29,10 @@ Direction:
 - At the last it will be separated by the scheme of 168 to 102 goes back 100 and 2.
 ```
 
+The Prime Spiral Sieve possesses remarkable structural and numeric symmetries. For starters, the intervals between the prime roots (and every subsequent row or rotation of the sieve) are perfectly balanced, with a period ***eight (8) difference sequence*** of: {6, 4, 2, 4, 2, 4, 6, 2} _([Primesdemystified](https://primesdemystified.com/#deepsymmetries))_.
+
+[![image](https://user-images.githubusercontent.com/8466209/219260933-4331d79b-5815-4566-82e3-1a485bb2c61f.png)](https://primesdemystified.com/#deepsymmetries)
+
 So it forms [The Scheme-139](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-grammar-md) through the infinitely primes cycling. This scheme will be [implemented](https://chetabahana.github.io/#chetabahana-skema?pad=2) by taking the following as the syntax algorithm:
 
 ![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
@@ -39,6 +43,10 @@ Conclution:
 - Those Mersenne primes is generated as 1 less than the power n of the number of 2. 
 - Thus they will conseqently be carried out by the same scheme of this number of 2.
 ```
+
+Speaking of the Fibonacci number sequence, there is symmetry mirroring the above in the relationship between the terminating digits of Fibonacci numbers and their index numbers equating to members of the array populating the Prime Spiral Sieve.
+
+[![11's additive sums](https://user-images.githubusercontent.com/8466209/221473004-867a1b50-f91f-470d-9922-e5e4f543a590.png)](https://primesdemystified.com/#deepsymmetries)
 
 This 23 units will form Scheme-23 as **two (2) long strands** which is known as [doble helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix) Here we call them as Scheme-23 (71) and Scheme-23 (68). These strands are originated by the **three (3) layers** of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_.
 
