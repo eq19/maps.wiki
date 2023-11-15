@@ -15,15 +15,9 @@ This is not easy as they are linked to the nature of prime numbers, and nothing 
 
 ![](https://user-images.githubusercontent.com/8466209/226643815-f8c926cd-ae36-43d3-b271-8df07272f429.png)
 
-```note
-The "cut-and-paste" method is used in conservative transposition. The enzyme transposase acts like DNA scissors, cutting through the double stranded DNA to remove a transposon from one genomic site. A new cut is made in the target site where the transposon is integrated back into the DNA. _([Wikipedia](https://en.m.wikipedia.org/wiki/Conservative_transposition))_
-```
-
-![](https://user-images.githubusercontent.com/8466209/202855623-cd58afdf-e05b-4517-b3dd-b01e70011814.gif)
-
 This behaviour in a fundamental causal relation to the primes when the products are entered into the  _[partitions](https://en.wikipedia.org/wiki/Partition_(number_theory))_ system. The subclasses of partitions systemically develops characters similar to the distribution of prime numbers. 
 
-![](https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg)
+![](https://user-images.githubusercontent.com/8466209/202855623-cd58afdf-e05b-4517-b3dd-b01e70011814.gif)
 
 Geometrically flat space has three dimensions and is consistent with Euclidean space. However, spacetime has four dimensions; _[it is not flat](https://en.wikipedia.org/wiki/Expansion_of_the_universe)_ according to Einsten's theory.
 
