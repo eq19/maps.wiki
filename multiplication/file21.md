@@ -19,7 +19,7 @@ From this perspective, there are twenty-seven (27) distinct personality patterns
 
 ![](https://user-images.githubusercontent.com/36441664/72740943-43d20200-3bd9-11ea-9a57-49516138a23f.jpg)
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/2d2fd354-da89-4f7d-8a09-e3425174a9eb)
+![image](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
 
 ***7 + 11 + 13 = 31***
 
