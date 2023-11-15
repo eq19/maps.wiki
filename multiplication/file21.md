@@ -17,6 +17,8 @@ From this perspective, there are twenty-seven (27) distinct personality patterns
 
 ![](https://user-images.githubusercontent.com/36441664/72740943-43d20200-3bd9-11ea-9a57-49516138a23f.jpg)
 
+![](https://user-images.githubusercontent.com/8466209/283157995-0c0ac1a5-ca06-49ca-a226-17e7065c909f.png)
+
 ![Mobius Strip](https://user-images.githubusercontent.com/8466209/283152686-01a7a295-d34c-4b95-923c-10f91c2983f9.png)
 
 ![image](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
