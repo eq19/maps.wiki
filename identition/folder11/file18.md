@@ -3,7 +3,7 @@
 🔨: manifest
 📂: spacetime
 ---
-# Hexagonal Patterns (11th)
+# Truncated Perturbation (11th)
 
 {% include list.liquid all=true %}
 ```
