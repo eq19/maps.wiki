@@ -9,6 +9,8 @@
 
 [![](https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png)](https://consciousvortex.com/)
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/f1af37ea-5956-4997-9263-547aa1d473a2)
+
 For some Enneagram theorists the lines connecting the points add further meaning to the information provided by the descriptions of the types. Sometimes called the "security" and "stress" points, or points of "integration" and "disintegration".
 
 ```note
@@ -18,6 +20,8 @@ From this perspective, there are twenty-seven (27) distinct personality patterns
 ![](https://user-images.githubusercontent.com/36441664/72740943-43d20200-3bd9-11ea-9a57-49516138a23f.jpg)
 
 ![](https://user-images.githubusercontent.com/8466209/283157995-0c0ac1a5-ca06-49ca-a226-17e7065c909f.png)
+
+## Mobius Strips
 
 ![Mobius Strip](https://user-images.githubusercontent.com/8466209/283152686-01a7a295-d34c-4b95-923c-10f91c2983f9.png)
 
