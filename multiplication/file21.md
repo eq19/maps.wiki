@@ -9,7 +9,7 @@
 
 [![](https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png)](https://consciousvortex.com/)
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/f1af37ea-5956-4997-9263-547aa1d473a2)
+![image](https://user-images.githubusercontent.com/8466209/283162298-3497c908-f74f-49df-af80-e61a927b19aa.png)
 
 For some Enneagram theorists the lines connecting the points add further meaning to the information provided by the descriptions of the types. Sometimes called the "security" and "stress" points, or points of "integration" and "disintegration".
 
