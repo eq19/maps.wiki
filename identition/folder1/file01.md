@@ -3,7 +3,7 @@
 🔨: scenarios
 📂: intro
 ---
-# The Concept (1st)
+# Wormhole Concept (1st)
 
 {% include list.liquid all=true %}
 
