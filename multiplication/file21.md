@@ -5,7 +5,7 @@
 ---
 # Feeding (spin 3)
 
-![Mobius Strip](https://github.com/eq19/eq19.github.io/assets/8466209/7b026e81-9a20-4dd9-baa1-6edb0ded2e08)
+![Mobius Strip](https://user-images.githubusercontent.com/8466209/283128906-74f9a9bc-3e0f-49f8-bdef-b40625167f6b.png)
 
 For some Enneagram theorists the lines connecting the points add further meaning to the information provided by the descriptions of the types. Sometimes called the "security" and "stress" points, or points of "integration" and "disintegration".
 
