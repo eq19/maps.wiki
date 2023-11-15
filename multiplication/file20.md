@@ -15,6 +15,8 @@ While a Möbius strip is a surface with a [boundary](https://en.wikipedia.org/wi
 
 [![image](https://user-images.githubusercontent.com/8466209/280599328-a9fa1ac3-aed2-4568-a9ed-8ed8f720e2a5.png)](https://en.wikipedia.org/wiki/Klein_bottle)
 
+## Bilateral 9 Sum
+
 ```
 Eigennvalue curves (right) showing a triple eigenvalue at zero for τ = 1 and double eigenvalues at 1 ± √2i for τ = √43. On the left the graph of 1/|Q(λ)| with the same eigenvalue curves plotted in the ground plane. Green stars indicate the eigenvalues of A, blue stars the roots of puv(λ) and triangles the zeroes of Q0
 (λ)
