@@ -19,6 +19,10 @@ git add . && git commit -m "delete $SUBMODULE" && git push
 
 This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. 
 
+```note
+The "cut-and-paste" method is used in conservative transposition. The enzyme transposase acts like DNA scissors, cutting through the double stranded DNA to remove a transposon from one genomic site. A new cut is made in the target site where the transposon is integrated back into the DNA. _([Wikipedia](https://en.m.wikipedia.org/wiki/Conservative_transposition))_
+```
+
 [![DNA_transposition](https://user-images.githubusercontent.com/36441664/264684513-f394b5b3-749a-4f5d-afde-ee58452b4a45.gif)](https://en.m.wikipedia.org/wiki/Conservative_transposition)
 
 Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
