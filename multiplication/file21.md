@@ -7,6 +7,14 @@
 
 ![Mobius Strip](https://github.com/eq19/eq19.github.io/assets/8466209/7b026e81-9a20-4dd9-baa1-6edb0ded2e08)
 
+For some Enneagram theorists the lines connecting the points add further meaning to the information provided by the descriptions of the types. Sometimes called the "security" and "stress" points, or points of "integration" and "disintegration".
+
+```note
+From this perspective, there are twenty-seven (27) distinct personality patterns, because people of each of the nine (9) types also express themselves as one of the three (3) subtypes _([Wikipedia](https://en.wikipedia.org/wiki/Enneagram_of_Personality#Instinctual_subtypes))_.
+```
+
+![](https://user-images.githubusercontent.com/36441664/72740943-43d20200-3bd9-11ea-9a57-49516138a23f.jpg)
+
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/2d2fd354-da89-4f7d-8a09-e3425174a9eb)
 
 ***7 + 11 + 13 = 31***
