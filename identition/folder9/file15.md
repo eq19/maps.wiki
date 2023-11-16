@@ -3,7 +3,7 @@
 🔨: exchange
 📂: intro
 ---
-# Root Functions (9th)
+# Quadratic Polynomials (9th)
 
 {% include list.liquid all=true %}
 
