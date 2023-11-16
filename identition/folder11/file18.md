@@ -3,7 +3,7 @@
 🔨: manifest
 📂: spacetime
 ---
-# Truncated Perturbation (11th)
+# Extra Dimensions (11th)
 
 {% include list.liquid all=true %}
 ```
