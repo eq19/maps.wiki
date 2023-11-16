@@ -3,7 +3,7 @@
 🔨: entrypoint
 📂: intro
 ---
-# Palindromic Sequence (3rd)
+# Vibrating Strings (3rd)
 
 {% include list.liquid all=true %}
 
