@@ -7,16 +7,6 @@
 
 ## Reversal behaviour
 
-The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
-
-```note
-[_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
-```
-
-***786 - 618 = 168 = π(1000)***
-
-[![entry and exit point](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/exponentiation/#parsering-structure)
-
 There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. 
 
 ![(786) 618-FEED](https://github.com/eq19/eq19.github.io/assets/8466209/112ca4f3-983f-4ec4-b4ec-c75e9b4addae)
@@ -81,3 +71,14 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |     |  18 | -------------------------- 168
 ------|------|-----+-----+-----  ∆37 = ∆28+∆9 = 786  ‹------------- 30 {+1/2}
 ```
+
+The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
+
+```note
+[_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
+```
+
+***786 - 618 = 168 = π(1000)***
+
+[![entry and exit point](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/exponentiation/#parsering-structure)
+
