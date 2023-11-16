@@ -3,7 +3,7 @@
 🔨: mapping
 📂: intro
 ---
-# Concentric Rings (4th)
+# Multiple Universes (4th)
 
 {% include list.liquid all=true %}
 
