@@ -3,7 +3,7 @@
 🔨: runner
 📂: intro
 ---
-# Dimensional Patterns (10th)
+# Truncated Perturbation (10th)
 
 {% include list.liquid all=true %}
 
