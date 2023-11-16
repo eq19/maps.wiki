@@ -3,7 +3,7 @@
 🔨: twisting
 📂: intro
 ---
-# Elementary Particle (7th)
+# Elementary Particles (7th)
 
 {% include list.liquid all=true %}
 
