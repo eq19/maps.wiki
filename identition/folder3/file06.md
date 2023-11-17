@@ -3,7 +3,7 @@
 🔨: entrypoint
 📂: intro
 ---
-# Vibrating Strings (3rd)
+# Fundamental Forces (3rd)
 
 {% include list.liquid all=true %}
 
