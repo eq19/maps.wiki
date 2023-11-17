@@ -3,7 +3,7 @@
 🔨: exchange
 📂: intro
 ---
-# Quadratic Polynomials (9th)
+# Space Expansion (9th)
 
 {% include list.liquid all=true %}
 
