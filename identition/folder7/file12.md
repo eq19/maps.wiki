@@ -3,7 +3,7 @@
 🔨: twisting
 📂: intro
 ---
-# Elementary Particles (7th)
+# Hidden Dimensions (7th)
 
 {% include list.liquid all=true %}
 
