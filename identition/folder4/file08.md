@@ -3,7 +3,7 @@
 🔨: mapping
 📂: intro
 ---
-# Multiple Universes (4th)
+# Vibrating Strings (4th)
 
 {% include list.liquid all=true %}
 
