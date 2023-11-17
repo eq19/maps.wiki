@@ -69,7 +69,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |  6   |     |  17 | (19)                      |
       |      |  9  +-----+                           |
       |      |     |  18 | -------------------------- 168
-------|------|-----+-----+-----  ∆37 = ∆28+∆9 = 786  ‹------------- 30 {+1/2}
+------|------|-----+-----+-----  ∆37 = ∆18+∆19 = ∆28+∆9 = 786  ‹---- 30 {+1/2}
 ```
 
 The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
