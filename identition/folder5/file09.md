@@ -3,7 +3,7 @@
 🔨: keyring
 📂: intro
 ---
-# Hidden Dimensions (5th)
+# Multiple Universes (5th)
 
 {% include list.liquid all=true %}
 
