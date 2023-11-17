@@ -3,7 +3,7 @@
 🔨: runner
 📂: intro
 ---
-# Truncated Perturbation (10th)
+# Quadratic Polynomials (10th)
 
 {% include list.liquid all=true %}
 
