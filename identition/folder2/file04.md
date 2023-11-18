@@ -23,7 +23,7 @@ This recombination is taking a scheme called [DNA Recombination](https://en.wiki
 The "cut-and-paste" method is used in conservative transposition. The enzyme transposase acts like DNA scissors, cutting through the double stranded DNA to remove a transposon from one genomic site. A new cut is made in the target site where the transposon is integrated back into the DNA. _([Wikipedia](https://en.m.wikipedia.org/wiki/Conservative_transposition))_
 ```
 
-![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/ee80715e-4eed-48fe-ab42-a7bb7d2294ca)
+![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/7e2da6cd-31fa-4a12-a6ac-a1a558cd0dc2)
 
 The spacetime diagram on the left, the magenta hyperbolae connect events of equal spacelike separation from the origin, while the green hyperbolae connect events of equal timelike separation from the origin.
  
