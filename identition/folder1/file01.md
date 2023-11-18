@@ -19,19 +19,13 @@ These are two more bizarre shapes with strange properties. Mobius strip only has
 
 The Klein bottle is in someways a 3D version of the Mobius strip and even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension.
 
-[![Klein bottle](https://user-images.githubusercontent.com/8466209/228749672-e1db5df4-8843-4c73-b3a1-b16d21188c52.png)](https://ibmathsresources.com/2014/08/05/non-euclidean-geometry-v-theshapeoftheuniverse/)
-
-![images (2)](https://github.com/eq19/eq19.github.io/assets/8466209/0665d443-c239-465e-aa4d-cbf612f2695a)
-
 ![Fiddler_crab_mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/4e817847-439e-431c-830c-86baa87da064)
 
 ![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/ee80715e-4eed-48fe-ab42-a7bb7d2294ca)
 
-![hqdefault (1)](https://github.com/eq19/eq19.github.io/assets/8466209/4d2f3ad2-bfa5-48b2-9d39-92eff140c07e)
+[![Klein bottle](https://user-images.githubusercontent.com/8466209/228749672-e1db5df4-8843-4c73-b3a1-b16d21188c52.png)](https://ibmathsresources.com/2014/08/05/non-euclidean-geometry-v-theshapeoftheuniverse/)
 
-![640px-mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)
-
-![3-Figure1-1](https://github.com/eq19/eq19.github.io/assets/8466209/213c69eb-5cd6-4d2d-9acf-b28242b90486)
+## ## ![hqdefault (1)](https://github.com/eq19/eq19.github.io/assets/8466209/4d2f3ad2-bfa5-48b2-9d39-92eff140c07e)
 
 By our project, this partition stands as [the prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity). The tabulation below shows the [2nd prime identity](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot) where the 20 out of the [largest part = 21](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#compositions) goes to [rank = 10](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_10_imaginary-md) via [crank = 20-11 = 9](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_09_residual-md). These 10 and 9 are associated with the ***[19th prime identitity](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-19_root-md)***.
 
@@ -64,6 +58,8 @@ Note:
 10* stands as the central rank
 11** stands as the central parts
 ```
+
+![640px-mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)
 
 In order to describe real physical phenomena using string theory, one must therefore imagine scenarios in which these extra dimensions would not be observed in experiments so it would become the [irrational partitions](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#irrational-partitions). 
 
@@ -156,6 +152,8 @@ Tabulate Prime by Power of 10                                                  |
 ```
 
 Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) this scheme would generate the [prime platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) which is performing ***the rank of 10 shapes*** starting with the primes 2,3,5,7. Via the [11 partitions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) as the lexer and [13 frames](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) as the parser we do a [recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139) to build the [grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-prime-recycling-%CE%B6s) in 6 periods.
+
+![3-Figure1-1](https://github.com/eq19/eq19.github.io/assets/8466209/213c69eb-5cd6-4d2d-9acf-b28242b90486)
 
 [![6 minor hexagons](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)](https://www.hexspin.com/minor-hexagons/)
 
