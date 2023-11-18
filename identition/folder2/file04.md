@@ -20,7 +20,7 @@ git add . && git commit -m "delete $SUBMODULE" && git push
 This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. 
 
 ```note
-The "cut-and-paste" method is used in conservative transposition. The enzyme transposase acts like DNA scissors, cutting through the double stranded DNA to remove a transposon from one genomic site. A new cut is made in the target site where the transposon is integrated back into the DNA. _([Wikipedia](https://en.m.wikipedia.org/wiki/Conservative_transposition))_
+Thus, at least for the time being, it appears hard to decode which of these two interpretations should be chosen. Only more accurate analysis on the involved spectra and on the relative brightness of the two rings, and mainly the discovery of other double rings systems, could be used to finally choose which among these two interpretations is more likely to hold. As to using Klein bottle holes to check the physical existence of other universes, it appears just a matter of time to find a double truncated spiral blurred enough to clearly show a connection with other universes.
 ```
 
 ![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/7e2da6cd-31fa-4a12-a6ac-a1a558cd0dc2)
