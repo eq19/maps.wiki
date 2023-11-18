@@ -13,6 +13,8 @@
 
 ```
 $True Prime Pairs:
+(5,$True Prime Pairs:
+(5,7$True Prime Pairs:
 (5,7), (11,13), (17,19)
  
 layer | node | sub |  i  |  f.                                       MEC 30 / 2
@@ -27,13 +29,13 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      +-----+-----+                           |
       |  2   |     |  5  | (7)                       |
       |      |  3  +-----+                           |
-      |      |     |  6  |                          11s ‹-- ∆28 = (71-43) √
+      |      |     |  6  |                          11s ‹-- ∆28 = (71-43)
 ------+------+-----+-----+------      } (36)         |
       |      |     |  7  |                           |
       |      |  4  +-----+                           |
       |  3   |     |  8  | (11)                      |
       |      +-----+-----+                           |
-      |      |     |  9  |‹-- 2x∆9 = ∆18 = (89-71) √ |
+      |      |     |  9  |‹-- ∆9 = ∆18/2 = (89-71)/2 |
   2   +------|  5* +-----+-----                      |
       |      |     |  10 |                           |
       |      |-----+-----+                           |
@@ -45,14 +47,15 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |  7  +-----+                           |
       |  5   |     |  14 | (17)                      |
       |      |-----+-----+                           |
-      |      |     |  15 |                           7s ‹-- ∆24 = (43-19)
+      |      |     |  15 |‹-- 2x∆9 = ∆18 = (61-43) √ | 7s ‹-- ∆24 = (43-19)
   3*  +------+  8  +-----+-----       } (36)         |
       |      |     |  16 |                           |
       |      |-----+-----+                           |
       |  6   |     |  17 | (19)                      |
       |      |  9  +-----+                           |
       |      |     |  18 | -------------------------- 168
-------|------|-----+-----+-----  ∆18 = 2x∆9 = 618 √ ‹--------------- 30 {+1/2}```
+------|------|-----+-----+-----  ∆37 = ∆18+∆19 = ∆28+∆9 = 786  ‹---- 30 {+1/2}
+```
 
 ```note
 Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.
