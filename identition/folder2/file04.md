@@ -7,17 +7,7 @@
 
 {% include list.liquid all=true %}
 
-```
-SUBMODULE=path/to/submodule
-
-rm -rf $SUBMODULE
-git rm --cached $SUBMODULE
-rm -rf .git/modules/$SUBMODULE
-git config -f .gitmodules --remove-section submodule.$SUBMODULE
-git add . && git commit -m "delete $SUBMODULE" && git push
-```
-
-This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/c846e7c9-8b2e-4bfb-b4d8-cc658a4035ea)
 
 ```note
 Only more accurate analysis on the involved spectra and on the relative brightness of the two rings, and mainly the discovery of other ***double rings systems***, could be used to finally choose which among these two interpretations is more likely to hold. As to using ***Klein bottle holes*** to check the physical existence of other universes, it appears just a matter of time ***to find a double truncated spiral*** blurred enough to clearly show a connection with other universes. _([Observing another Universe through ringholes and Klein-bottle holes - pdf](https://arxiv.org/pdf/1102.3784.pdf))_
