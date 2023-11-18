@@ -7,51 +7,64 @@
 
 {% include list.liquid all=true %}
 
-As shown in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md) this cycle goes to **the prime 13** then reinjected through _[index 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-parser-md)_ . So it forms [The Scheme-139](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-grammar-md) through the infinitely primes cycling. This scheme will be [implemented](https://chetabahana.github.io/#chetabahana-skema?pad=2) by taking the following as the syntax algorithm:
-
-[![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
-
-The Prime Spiral Sieve possesses remarkable structural and numeric symmetries. For starters, the intervals between the prime roots (and every subsequent row or rotation of the sieve) are perfectly balanced, with a period ***eight (8) difference sequence*** of: {6, 4, 2, 4, 2, 4, 6, 2} _([Primesdemystified](https://primesdemystified.com/#deepsymmetries))_.
-
-[![image](https://user-images.githubusercontent.com/8466209/219260933-4331d79b-5815-4566-82e3-1a485bb2c61f.png)](https://primesdemystified.com/#deepsymmetries)
-
-Speaking of the Fibonacci number sequence, there is symmetry mirroring the above in the relationship between the terminating digits of Fibonacci numbers and their index numbers equating to members of the array populating the Prime Spiral Sieve.
-
-[![11's additive sums](https://user-images.githubusercontent.com/8466209/221473004-867a1b50-f91f-470d-9922-e5e4f543a590.png)](https://primesdemystified.com/#deepsymmetries)
-
-These objects will then behave as a complex numbers that leads to trivial and complex roots of the _[18th prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_. 
-***286 - (231x5)/(11x7) = 286 - 1155/77 = 286 - 15 = 200 + 71 = 271***
-
 ```
-  -----------------------+----+----+----+----+----+----+----+----+----+-----
-   True Prime Pairs Δ    |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | Sum 
-  =======================+====+====+====+====+====+====+====+====+====+=====
-   19 → π(10)            |  2 |  3 |  5 |  7 |  - |  - |  - |  - |  - | 4th  4 x Root
-  -----------------------+----+----+----+----+----+----+----+----+----+-----
-   17 → π(20)            | 11 | 13 | 17 | 19 |  - |  - |  - |  - |  - | 8th  4 x Twin
-  -----------------------+----+----+----+----+----+----+----+----+----+-----
-   13 → π(30) → 12 (Δ1)  | 23 | 29 |  - |  - |  - |  - |  - |  - |  - |10th ←------------ 10
-  =======================+====+====+====+====+====+====+====+====+====+===== 1st Twin
-   11 → π(42)            | 31 | 37 | 41 |  - |  - |  - |  - |  - |  - |13th
-  -----------------------+----+----+----+----+----+----+----+----+----+----- 2nd Twin
-    7 → π(60) → 19 (Δ12) | 43 | 47 | 53 | 59 |  - |  - |  - |  - |  - |17th
-  -----------------------+----+----+----+----+----+----+----+----+----+----- 3rd Twin
-    5 → π(72) → 18 (Δ13) | 61 | 67 | 71 |  - |  - |  - |  - |  - |  - |20th ←------------ 20 --------
-  =======================+====+====+====+====+====+====+====+====+====+===== 4th Twin                |
-    3,2 → 18+13+12 → 43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th ------------→ 30 --------
-  =======================+====+====+====+====+====+====+====+====+====+===== bilateral 9 sums (2)+60+40=102
-    3,2 → 18+13+12 → 43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th ------------→ 30 --------
-  =======================+====+====+====+====+====+====+====+====+====+===== 4th Twin                |
-    5 → π(72) → 18 (Δ13) | 61 | 67 | 71 |  - |  - |  - |  - |  - |  - |20th ←------------ 20 --------
-  -----------------------+----+----+----+----+----+----+----+----+----+----- 3rd Twin
-    7 → π(60) → 19 (Δ12) | 43 | 47 | 53 | 59 |  - |  - |  - |  - |  - |17th
+SUBMODULE=path/to/submodule
+
+rm -rf $SUBMODULE
+git rm --cached $SUBMODULE
+rm -rf .git/modules/$SUBMODULE
+git config -f .gitmodules --remove-section submodule.$SUBMODULE
+git add . && git commit -m "delete $SUBMODULE" && git push
 ```
 
-The opposite direction will be made through switching beetween Linux and Windows which is proceed the old strand in the 3′ to 5′ direction, while the new strand is synthesized in the 5' to 3' direction. Here we set a remote self-host runner via WSL.
+This recombination is taking a scheme called [DNA Recombination](https://en.wikipedia.org/wiki/DNA#Genetic_recombination): **[M+F](https://github.com/eq19/quantum/blob/workflows/_layouts/feed.rb) to [C1+C2](https://github.com/eq19/quantum/blob/workflows/_includes/data/roots.rb)** which could only be happen when **two (2) chromosomes involve**. 
 
-![default](https://user-images.githubusercontent.com/8466209/244855108-b80b3c2e-1a13-4b55-828a-72ed15b448dd.png)
+```note
+The "cut-and-paste" method is used in conservative transposition. The enzyme transposase acts like DNA scissors, cutting through the double stranded DNA to remove a transposon from one genomic site. A new cut is made in the target site where the transposon is integrated back into the DNA. _([Wikipedia](https://en.m.wikipedia.org/wiki/Conservative_transposition))_
+```
 
-The rest of primes goes to the [33's of 15th axis](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-19_root-md) that holding 102 primes of (2,60,40). By the bilateral way the form will be [splitted](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-parser-md) to (1,30,20). Since the base frame shall be 40 so it will be forced to form ***(1,30,40) of prime 71***.
+[![DNA_transposition](https://user-images.githubusercontent.com/36441664/264684513-f394b5b3-749a-4f5d-afde-ee58452b4a45.gif)](https://en.m.wikipedia.org/wiki/Conservative_transposition)
 
-[![default](https://user-images.githubusercontent.com/8466209/202856928-45e4e5e0-4c77-45c9-af4c-5ffcacee916f.png)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility#making-a-repository-private)
+Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
 
+![](https://user-images.githubusercontent.com/8466209/218370587-ec438d91-be88-408a-a746-ff1e6324a514.png)
+
+The 10 ranks will coordinate with the 18 to raise up the symmetrical behaviour of 12+24=36 which is prime pair 17+19=36 and let the 2 and 3 out of 2,3,5,7 to begin a new cycle while the 5,7 will pair the 11,13 and 17,19 as _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_.
+
+![](https://user-images.githubusercontent.com/8466209/212930357-8cf2591b-a2be-4a2c-b6ae-dc43892efe73.png)
+
+>I like that 0 can occupy a center point.  Incidentally, this circular shape minus all my numbers and colors s has been called Seed of Life / Flower of Life by certain New Age groups who claim it has a sacred geometry.  Please don’t see this as an endorsement of any spiritual group or religion. _([Prime Hexagon - Circulat Form](https://www.hexspin.com/circular/))_
+
+[![image](https://user-images.githubusercontent.com/8466209/249753773-abe68727-cc33-4efa-a1be-23dd66141297.png)](https://www.hexspin.com/circular/)
+
+You can use either mklink /j or junction in Windows 10 to create [junctions](https://superuser.com/a/1020825/505363). Junction not only allows you to create NTFS junctions, it allows you to see if files or directories are actually reparse points. Reparse points are the mechanism on which NTFS junctions are based, and they are used by Windows' Remote Storage Service (RSS), as well as volume mount points.
+
+```
+mklink /j .github C:\Users\Admin\.github
+```
+
+[![mklink](https://user-images.githubusercontent.com/8466209/248441972-80899fea-8faf-4c03-9191-20378e704438.png)](https://superuser.com/a/1020825/505363)
+
+The color spin addresses for numbers are generally straightforward – a composite number takes the spin of the prior prime.  4 spins blue because 3 spins blue.  8 is red because 7 is red.  However, twin primes, and the 0 type numbers between them, are open to some interpretation.
+
+[![base](https://user-images.githubusercontent.com/8466209/249753163-6cfbcecf-3713-409b-8d8b-5fa5cf8489ac.png)](https://www.hexspin.com/finding-a-number-in-the-hexagon/)
+
+By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef)_ those three are exactly landed in the ***0's cell*** out of Δ18. See that the sum of 30 and 36 is 66 while the difference between 36 and 102 is also 66. 
+
+[![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
+
+In the second opposing member, the position 13 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 31 as the ***11th prime number*** is now forced to determine a new axis-symmetrical zero position.
+
+![default](https://user-images.githubusercontent.com/8466209/241491860-72da956a-1740-4ed7-83ef-3844ae1ff8d2.png)
+
+Many relevant topics, such as trustworthiness, explainability, and ethics are characterized by implicit anthropocentric and anthropomorphistic conceptions and, for instance, the pursuit of human-like intelligence.
+
+>AI is one of the most debated subjects of today and there seems little common understanding concerning the differences and similarities of human intelligence and artificial intelligence _([Human vs AI](https://www.frontiersin.org/articles/10.3389/frai.2021.622364/full))_.
+
+![](https://user-images.githubusercontent.com/8466209/200475393-f3e42f0b-d291-4f17-93c4-9bec6e6943de.png)
+
+The next step we will explore to find out if this configuration is relevant in the programming process. The following will explain how the formations are arranged so that we can simulate an instance based on their respective characters.
+
+[![33's](https://user-images.githubusercontent.com/8466209/211838795-459a4d41-1ebf-4688-9e0f-a3fd71635ddd.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#file-core-md)
+
+This process would take place all the way to three (3) layers in a more complex way involving ***114 objects*** generated by the sum of the above mentioned prime 71 and 43. This is what we will discuss further on how apply it in to a _[custom domain](https://stackoverflow.com/a/67143696/4058484)_.
