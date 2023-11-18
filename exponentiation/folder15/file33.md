@@ -17,21 +17,6 @@ the following results: Due to the convolution and starting from the desired valu
 
 [![](https://user-images.githubusercontent.com/8466209/280295887-f552987c-15ff-4cbb-a72c-36cd0a7f4d46.png)](https://github.com/eq19/eq19.github.io/files/13251083/2007.01188.pdf)
 
-The spacetime diagram on the left, the magenta hyperbolae connect events of equal spacelike separation from the origin, while the green hyperbolae connect events of equal timelike separation from the origin.
- 
-![default](https://user-images.githubusercontent.com/8466209/243109676-fbd0fe51-f80e-4512-a460-05a8f5227037.png)
-
-Note also that the rate of convergence to infinity in this exampleshould be as the fourth root of t, which is confirmed by the graph (***the fourth root of 125000 is about 19***).
-
-```note
-Four eigenvalues going to infinity. The plot shows the eigenvalues of A + tuu>J for 0 ≤ t ≤ 125000 in red, and the eigenvalues of A − tuu>J for the same range of t in cyan
-```
-
-[![Four eigenvalues going to infinity](https://user-images.githubusercontent.com/8466209/280523205-4824b461-e3bf-403f-9a36-96919d0ed6e6.png)](https://github.com/eq19/eq19.github.io/files/13251083/2007.01188.pdf)
-It will be forced back to Δ19 making a cycle that bring back **the 12 to → 13** of 9 collumns and replicate _[The Scheme 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ through **(i=9,k=13)=9x3=27** with entry form of (100/50=2,60,40) as below:
-
-![default](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)
-
 You may see this scheme is build by 3 (three) layers where the next layer will continue the primes object by carrying the tensor of prime [31 and 71](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) of previous layer. So it will return to the beginning position within **[60+40=100 nodes](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618)** per layer.
 
 ![](https://user-images.githubusercontent.com/8466209/241491860-72da956a-1740-4ed7-83ef-3844ae1ff8d2.png)
