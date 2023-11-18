@@ -17,7 +17,9 @@ These are two more bizarre shapes with strange properties. Mobius strip only has
 
 ![Mobius](https://user-images.githubusercontent.com/8466209/228749895-07d0a768-8c0c-49b1-933f-beec4ce57e25.png)
 
-The Klein bottle is in someways a 3D version of the Mobius strip and even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension.
+## The Klein bottle 
+
+The Klein bottleis in someways a 3D version of the Mobius strip and even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension.
 
 ![Fiddler_crab_mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/4e817847-439e-431c-830c-86baa87da064)
 
@@ -25,7 +27,9 @@ The Klein bottle is in someways a 3D version of the Mobius strip and even though
 
 [![Klein bottle](https://user-images.githubusercontent.com/8466209/228749672-e1db5df4-8843-4c73-b3a1-b16d21188c52.png)](https://ibmathsresources.com/2014/08/05/non-euclidean-geometry-v-theshapeoftheuniverse/)
 
-## ## ![hqdefault (1)](https://github.com/eq19/eq19.github.io/assets/8466209/4d2f3ad2-bfa5-48b2-9d39-92eff140c07e)
+## Twisted Universes
+
+![hqdefault (1)](https://github.com/eq19/eq19.github.io/assets/8466209/4d2f3ad2-bfa5-48b2-9d39-92eff140c07e)
 
 By our project, this partition stands as [the prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity). The tabulation below shows the [2nd prime identity](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot) where the 20 out of the [largest part = 21](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#compositions) goes to [rank = 10](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_10_imaginary-md) via [crank = 20-11 = 9](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_09_residual-md). These 10 and 9 are associated with the ***[19th prime identitity](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-19_root-md)***.
 
