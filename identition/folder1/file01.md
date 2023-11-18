@@ -7,15 +7,7 @@
 
 {% include list.liquid all=true %}
 
-![images (2)](https://github.com/eq19/eq19.github.io/assets/8466209/0665d443-c239-465e-aa4d-cbf612f2695a)
-
-![Fiddler_crab_mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/4e817847-439e-431c-830c-86baa87da064)
-
-![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/ee80715e-4eed-48fe-ab42-a7bb7d2294ca)
-
-![hqdefault (1)](https://github.com/eq19/eq19.github.io/assets/8466209/4d2f3ad2-bfa5-48b2-9d39-92eff140c07e)
-
-![640px-mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-6There are some mathematical shape of this residual objects. [Torus](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-crank-of-a-partition) is basically a donut shape, which has the property of of having variable Gaussian curvature. Some parts of the surface has positive curvature, others zero, others negative.
+There are some mathematical shape of this residual objects. [Torus](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-crank-of-a-partition) is basically a donut shape, which has the property of of having variable Gaussian curvature. Some parts of the surface has positive curvature, others zero, others negative.
 
 >The blue parts of the torus above have positive curvature, the red parts negative and the top grey band has zero curvature.  If our 3 dimensional space was like the surface areas of a 4 dimensional torus, the parts would have different angle sums.
 
@@ -28,6 +20,18 @@ These are two more bizarre shapes with strange properties. Mobius strip only has
 The Klein bottle is in someways a 3D version of the Mobius strip and even though it exists in 3 dimensions, to make a true one you need to “fold through” the 4th dimension.
 
 [![Klein bottle](https://user-images.githubusercontent.com/8466209/228749672-e1db5df4-8843-4c73-b3a1-b16d21188c52.png)](https://ibmathsresources.com/2014/08/05/non-euclidean-geometry-v-theshapeoftheuniverse/)
+
+![images (2)](https://github.com/eq19/eq19.github.io/assets/8466209/0665d443-c239-465e-aa4d-cbf612f2695a)
+
+![Fiddler_crab_mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/4e817847-439e-431c-830c-86baa87da064)
+
+![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/ee80715e-4eed-48fe-ab42-a7bb7d2294ca)
+
+![hqdefault (1)](https://github.com/eq19/eq19.github.io/assets/8466209/4d2f3ad2-bfa5-48b2-9d39-92eff140c07e)
+
+![640px-mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)
+
+![3-Figure1-1](https://github.com/eq19/eq19.github.io/assets/8466209/213c69eb-5cd6-4d2d-9acf-b28242b90486)
 
 By our project, this partition stands as [the prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity). The tabulation below shows the [2nd prime identity](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot) where the 20 out of the [largest part = 21](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#compositions) goes to [rank = 10](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_10_imaginary-md) via [crank = 20-11 = 9](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_09_residual-md). These 10 and 9 are associated with the ***[19th prime identitity](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-19_root-md)***.
 
@@ -186,7 +190,4 @@ We propose a new higher dimensional version of the McKay correspondence which en
 [![Hodge conjecture](https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rotation-vs-revolution)
 
 Our [results](https://www.sciencedirect.com/science/article/pii/0040938395000518) lead to the conjecture that string theory indicates the existence of some new cohomology theory for algebraic varieties with Gorenstein singularities.
-9091eb7ad2f)
-
-![3-Figure1-1](https://github.com/eq19/eq19.github.io/assets/8466209/213c69eb-5cd6-4d2d-9acf-b28242b90486)
 
