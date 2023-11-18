@@ -13,6 +13,8 @@ To be clear, these horizons are speculations based upon numerical simulations of
 
 [![Answer to How do infalling/outflying singularities form inside a black hole](https://github.com/eq19/eq19.github.io/assets/8466209/9fa928dd-5701-487a-bd1d-c7a70ab5785d)](https://www.quora.com/How-do-infalling-outflying-singularities-form-inside-a-black-hole/answer/Kyle-Lochlann-Harry?ch=15&oid=13751846&share=75bd3a29&srid=hI1GZ&target_type=answer)
 
+![](https://user-images.githubusercontent.com/36441664/72740943-43d20200-3bd9-11ea-9a57-49516138a23f.jpg)
+
 ```note
 Only more accurate analysis on the involved spectra and on the relative brightness of the two rings, and mainly the discovery of other ***double rings systems***, could be used to finally choose which among these two interpretations is more likely to hold. As to using ***Klein bottle holes*** to check the physical existence of other universes, it appears just a matter of time ***to find a double truncated spiral*** blurred enough to clearly show a connection with other universes. _([Observing another Universe through ringholes and Klein-bottle holes - pdf](https://arxiv.org/pdf/1102.3784.pdf))_
 ```
