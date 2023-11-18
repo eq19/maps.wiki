@@ -23,7 +23,7 @@ This recombination is taking a scheme called [DNA Recombination](https://en.wiki
 The "cut-and-paste" method is used in conservative transposition. The enzyme transposase acts like DNA scissors, cutting through the double stranded DNA to remove a transposon from one genomic site. A new cut is made in the target site where the transposon is integrated back into the DNA. _([Wikipedia](https://en.m.wikipedia.org/wiki/Conservative_transposition))_
 ```
 
-[![DNA_transposition](https://user-images.githubusercontent.com/36441664/264684513-f394b5b3-749a-4f5d-afde-ee58452b4a45.gif)](https://en.m.wikipedia.org/wiki/Conservative_transposition)
+![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/ee80715e-4eed-48fe-ab42-a7bb7d2294ca)
 
 Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
 
