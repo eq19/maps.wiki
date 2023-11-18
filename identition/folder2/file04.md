@@ -19,6 +19,8 @@ Only more accurate analysis on the involved spectra and on the relative brightne
 
 ![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/7e2da6cd-31fa-4a12-a6ac-a1a558cd0dc2)
 
+![Elementary_particle_interactions svg](https://github.com/eq19/eq19.github.io/assets/8466209/ff9166e2-85db-44f7-a71c-a351153977da)
+
 The spacetime diagram on the left, the magenta hyperbolae connect events of equal spacelike separation from the origin, while the green hyperbolae connect events of equal timelike separation from the origin.
  
 ![default](https://user-images.githubusercontent.com/8466209/243109676-fbd0fe51-f80e-4512-a460-05a8f5227037.png)
@@ -36,8 +38,6 @@ It will be forced back to Δ19 making a cycle that bring back **the 12 to → 13
 ![default](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)
 
 The 10 ranks will coordinate with the 18 to raise up the symmetrical behaviour of 12+24=36 which is prime pair 17+19=36 and let the 2 and 3 out of 2,3,5,7 to begin a new cycle while the 5,7 will pair the 11,13 and 17,19 as _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_.
-
-![](https://user-images.githubusercontent.com/8466209/212930357-8cf2591b-a2be-4a2c-b6ae-dc43892efe73.png)
 
 >I like that 0 can occupy a center point.  Incidentally, this circular shape minus all my numbers and colors s has been called Seed of Life / Flower of Life by certain New Age groups who claim it has a sacred geometry.  Please don’t see this as an endorsement of any spiritual group or religion. _([Prime Hexagon - Circulat Form](https://www.hexspin.com/circular/))_
 
