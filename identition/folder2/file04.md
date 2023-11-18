@@ -25,9 +25,21 @@ The "cut-and-paste" method is used in conservative transposition. The enzyme tra
 
 ![Gravitational-lensing-effect-produced-by-a-ringhole-from-a-single-luminous-source-a_Q320](https://github.com/eq19/eq19.github.io/assets/8466209/ee80715e-4eed-48fe-ab42-a7bb7d2294ca)
 
-Here we found that each of their DNA will form a scheme called _The Scheme 13:9_ as shown below.
+The spacetime diagram on the left, the magenta hyperbolae connect events of equal spacelike separation from the origin, while the green hyperbolae connect events of equal timelike separation from the origin.
+ 
+![default](https://user-images.githubusercontent.com/8466209/243109676-fbd0fe51-f80e-4512-a460-05a8f5227037.png)
 
-![](https://user-images.githubusercontent.com/8466209/218370587-ec438d91-be88-408a-a746-ff1e6324a514.png)
+Note also that the rate of convergence to infinity in this exampleshould be as the fourth root of t, which is confirmed by the graph (***the fourth root of 125000 is about 19***).
+
+```note
+Four eigenvalues going to infinity. The plot shows the eigenvalues of A + tuu>J for 0 ≤ t ≤ 125000 in red, and the eigenvalues of A − tuu>J for the same range of t in cyan
+```
+
+[![Four eigenvalues going to infinity](https://user-images.githubusercontent.com/8466209/280523205-4824b461-e3bf-403f-9a36-96919d0ed6e6.png)](https://github.com/eq19/eq19.github.io/files/13251083/2007.01188.pdf)
+
+It will be forced back to Δ19 making a cycle that bring back **the 12 to → 13** of 9 collumns and replicate _[The Scheme 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139)_ through **(i=9,k=13)=9x3=27** with entry form of (100/50=2,60,40) as below:
+
+![default](https://user-images.githubusercontent.com/8466209/201015369-c6ba5c75-c2c7-415b-b424-debaa5c7f64a.png)
 
 The 10 ranks will coordinate with the 18 to raise up the symmetrical behaviour of 12+24=36 which is prime pair 17+19=36 and let the 2 and 3 out of 2,3,5,7 to begin a new cycle while the 5,7 will pair the 11,13 and 17,19 as _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_.
 
