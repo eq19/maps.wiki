@@ -5,3 +5,52 @@
 ---
 # Fundamental Forces (3rd)
 
+{% include list.liquid all=true %}
+
+As shown in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md) this cycle goes to **the prime 13** then reinjected through _[index 13:9](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-parser-md)_ . So it forms [The Scheme-139](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-grammar-md) through the infinitely primes cycling. This scheme will be [implemented](https://chetabahana.github.io/#chetabahana-skema?pad=2) by taking the following as the syntax algorithm:
+
+[![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
+
+The Prime Spiral Sieve possesses remarkable structural and numeric symmetries. For starters, the intervals between the prime roots (and every subsequent row or rotation of the sieve) are perfectly balanced, with a period ***eight (8) difference sequence*** of: {6, 4, 2, 4, 2, 4, 6, 2} _([Primesdemystified](https://primesdemystified.com/#deepsymmetries))_.
+
+[![image](https://user-images.githubusercontent.com/8466209/219260933-4331d79b-5815-4566-82e3-1a485bb2c61f.png)](https://primesdemystified.com/#deepsymmetries)
+
+Speaking of the Fibonacci number sequence, there is symmetry mirroring the above in the relationship between the terminating digits of Fibonacci numbers and their index numbers equating to members of the array populating the Prime Spiral Sieve.
+
+[![11's additive sums](https://user-images.githubusercontent.com/8466209/221473004-867a1b50-f91f-470d-9922-e5e4f543a590.png)](https://primesdemystified.com/#deepsymmetries)
+
+These objects will then behave as a complex numbers that leads to trivial and complex roots of the _[18th prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_. 
+***286 - (231x5)/(11x7) = 286 - 1155/77 = 286 - 15 = 200 + 71 = 271***
+
+```
+  -----------------------+----+----+----+----+----+----+----+----+----+-----
+   True Prime Pairs Δ    |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | Sum 
+  =======================+====+====+====+====+====+====+====+====+====+=====
+   19 → π(10)            |  2 |  3 |  5 |  7 |  - |  - |  - |  - |  - | 4th  4 x Root
+  -----------------------+----+----+----+----+----+----+----+----+----+-----
+   17 → π(20)            | 11 | 13 | 17 | 19 |  - |  - |  - |  - |  - | 8th  4 x Twin
+  -----------------------+----+----+----+----+----+----+----+----+----+-----
+   13 → π(30) → 12 (Δ1)  | 23 | 29 |  - |  - |  - |  - |  - |  - |  - |10th ←------------ 10
+  =======================+====+====+====+====+====+====+====+====+====+===== 1st Twin
+   11 → π(42)            | 31 | 37 | 41 |  - |  - |  - |  - |  - |  - |13th
+  -----------------------+----+----+----+----+----+----+----+----+----+----- 2nd Twin
+    7 → π(60) → 19 (Δ12) | 43 | 47 | 53 | 59 |  - |  - |  - |  - |  - |17th
+  -----------------------+----+----+----+----+----+----+----+----+----+----- 3rd Twin
+    5 → π(72) → 18 (Δ13) | 61 | 67 | 71 |  - |  - |  - |  - |  - |  - |20th ←------------ 20 --------
+  =======================+====+====+====+====+====+====+====+====+====+===== 4th Twin                |
+    3,2 → 18+13+12 → 43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th ------------→ 30 --------
+  =======================+====+====+====+====+====+====+====+====+====+===== bilateral 9 sums (2)+60+40=102
+    3,2 → 18+13+12 → 43  | 73 | 79 | 83 | 89 | 97 | 101| 103| 107| 109|29th ------------→ 30 --------
+  =======================+====+====+====+====+====+====+====+====+====+===== 4th Twin                |
+    5 → π(72) → 18 (Δ13) | 61 | 67 | 71 |  - |  - |  - |  - |  - |  - |20th ←------------ 20 --------
+  -----------------------+----+----+----+----+----+----+----+----+----+----- 3rd Twin
+    7 → π(60) → 19 (Δ12) | 43 | 47 | 53 | 59 |  - |  - |  - |  - |  - |17th
+```
+
+The opposite direction will be made through switching beetween Linux and Windows which is proceed the old strand in the 3′ to 5′ direction, while the new strand is synthesized in the 5' to 3' direction. Here we set a remote self-host runner via WSL.
+
+![default](https://user-images.githubusercontent.com/8466209/244855108-b80b3c2e-1a13-4b55-828a-72ed15b448dd.png)
+
+The rest of primes goes to the [33's of 15th axis](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-19_root-md) that holding 102 primes of (2,60,40). By the bilateral way the form will be [splitted](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-parser-md) to (1,30,20). Since the base frame shall be 40 so it will be forced to form ***(1,30,40) of prime 71***.
+
+[![default](https://user-images.githubusercontent.com/8466209/202856928-45e4e5e0-4c77-45c9-af4c-5ffcacee916f.png)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility#making-a-repository-private)
