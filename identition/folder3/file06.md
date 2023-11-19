@@ -71,6 +71,14 @@ These objects will then behave as a complex numbers that leads to trivial and co
     7 → π(60) → 19 (Δ12) | 43 | 47 | 53 | 59 |  - |  - |  - |  - |  - |17th
 ```
 
+```note
+The old method of resolution of singularities shows
+how we can “untie” the singularity of a cone and obtain a cylinder.
+This illustrates the idea that it is not necessary to assume that,
+at the Big Bang singularity, the entire space was a point, but only
+that the space metric was 0.
+```
+
 [![Big_Bang_singularity_in_the_Friedmann-Lemaitre-Rob.pdf](https://github.com/eq19/eq19.github.io/assets/8466209/2b3054ae-5b23-4e59-abe5-4819061a81ec)](https://github.com/eq19/eq19.github.io/files/13401911/Big_Bang_singularity_in_the_Friedmann-Lemaitre-Rob.pdf)
 
 The opposite direction will be made through switching beetween Linux and Windows which is proceed the old strand in the 3′ to 5′ direction, while the new strand is synthesized in the 5' to 3' direction. Here we set a remote self-host runner via WSL.
