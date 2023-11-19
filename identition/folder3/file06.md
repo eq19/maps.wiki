@@ -72,11 +72,12 @@ These objects will then behave as a complex numbers that leads to trivial and co
 ```
 
 ```note
-The old method of resolution of singularities shows
-how we can “untie” the singularity of a cone and obtain a cylinder.
-This illustrates the idea that it is not necessary to assume that,
-at the Big Bang singularity, the entire space was a point, but only
-that the space metric was 0.
+We show that the Big Bang singularity of the Friedmann-Lemaˆıtre-Robertson-Walker model does not raise major problems to General Relativity.
+- We prove a theorem showing that the Einstein equation can be written in a non-singular form, which allows the extension of the spacetime before the Big Bang.
+- The old method of resolution of singularities shows how we can “untie” the singularity of a cone and obtain a cylinder.
+- This illustrates the idea that it is not necessary to assume that, at the Big Bang singularity, the entire space was a point, but only that the space metric was 0.
+
+These results follow from our research on singular semi-Riemannian geometry and singular General Relativity [26, 27, 29] (which we applied in previous articles to the black hole singularities [30, 31, 32, 28]).
 ```
 
 [![Big_Bang_singularity_in_the_Friedmann-Lemaitre-Rob.pdf](https://github.com/eq19/eq19.github.io/assets/8466209/2b3054ae-5b23-4e59-abe5-4819061a81ec)](https://github.com/eq19/eq19.github.io/files/13401911/Big_Bang_singularity_in_the_Friedmann-Lemaitre-Rob.pdf)
