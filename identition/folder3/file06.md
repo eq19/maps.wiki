@@ -19,7 +19,21 @@ Speaking of the Fibonacci number sequence, there is symmetry mirroring the above
 
 [![11's additive sums](https://user-images.githubusercontent.com/8466209/221473004-867a1b50-f91f-470d-9922-e5e4f543a590.png)](https://primesdemystified.com/#deepsymmetries)
 
-[![image](https://user-images.githubusercontent.com/8466209/284029908-b8bd82d8-9451-4f7e-9b40-bcb4673301d4.png)](https://qr.ae/pK4Nd7)
+```note
+The Standard Model of Particle Physics, describes for us all know fundamental interaction in nature till date, with the exception of Gravity (work on this front is going on). Here is a summary of the fundamental content of the standard model
+
+- There are three families of particle, the Quarks, the Leptons and the Gauge Bosons. The Quarks in groups of three forms the composite particles such as the Protons, along with the electron this forms ordinary matter.
+
+- The Gauge Bosons are the ones those are responsible for interactions. The Quarks interact among themselves by the exchange of a Gluon these are responsible for the strong nuclear force.
+
+- The newly discovered Higgs Boson interacts with all the Quarks and the first group of Leptons (electron, muon and tau) providing them with their mass. The neutrinos which are the other Leptons originally were thought to have zero mass, but recent discoveries argue that this is not the case.
+
+- The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
+
+The standard model is missing the Gravitational interaction and it is postulated that there exists a particle called the Graviton which would be the carrier of Gravitational interaction. _([Quora](https://qr.ae/pK4Nd7))_
+```
+
+[![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284029908-b8bd82d8-9451-4f7e-9b40-bcb4673301d4.png)](https://qr.ae/pK4Nd7)
 
 These objects will then behave as a complex numbers that leads to trivial and complex roots of the _[18th prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_. 
 ***286 - (231x5)/(11x7) = 286 - 1155/77 = 286 - 15 = 200 + 71 = 271***
