@@ -20,8 +20,9 @@ Quantum field theory is any theory that describes a quantized field.
 - QED, or Quantum Electrodynamics, is the quantum theory of the electromagnetic field, a so-called Abelian field (referencing an internal mathematical symmetry of the theory.)
 - Electroweak theory is a generalization of QED, unifying it with the weak nuclear force in the form of a Yang-Mills field theory (aka. a non-Abelian field theory).
 - QCD, or Quantum Chromodynamics, is another example of a non-Abelian field theory, but one with very different asymptotic behavior than electroweak theory.
+- The Standard Model of particle physics is the combination of electroweak theory and QCD in the form of a unified theory obeying a complex set of symmetries.
 
-The Standard Model of particle physics is the combination of electroweak theory and QCD in the form of a unified theory obeying a complex set of symmetries. This theory describes all the known fields and all the known interactions other than gravity. _([Quora](https://www.quora.com/What-exactly-is-the-difference-between-QED-QCD-Electroweak-theory-Standard-model-Quantum-field-theory-and-how-are-they-related-together))_
+This theory describes all the known fields and all the known interactions other than gravity. _([Quora](https://www.quora.com/What-exactly-is-the-difference-between-QED-QCD-Electroweak-theory-Standard-model-Quantum-field-theory-and-how-are-they-related-together))_
 ```
 
 [![DifferencebetweenQEDandQCD.pdf](https://user-images.githubusercontent.com/8466209/284030300-f9055f01-341a-4ffa-9a14-2cb36cf1a189.png)](https://github.com/eq19/eq19.github.io/files/13401849/DifferencebetweenQEDandQCD.pdf)
