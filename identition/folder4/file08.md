@@ -15,6 +15,18 @@ Since version 3.2 , a new Jekyll project bootstrapped with jekyll new uses gem-b
 
 [![default](https://user-images.githubusercontent.com/8466209/243235885-5823667b-426a-47e8-8ee3-a1afdce79d77.png)](https://jekyllrb.com/docs/structure/)
 
+```note
+In general relativity, gravity is a force that bends and warps space-time around supermassive bodies.
+- Even though gravity is one of the four fundamental forces in nature, it is very weak compared to the other three forces (electromagnetism, weak force and strong force). So it can’t be observed or identified on the scale of subatomic particles.
+- However, [gravity](https://byjus.com/physics/gravity/) is ***very dominant in long-distance scenarios***. It controls the structure of the macro universe (galaxies, planets, stars, moons).
+- As far as quantum mechanics is concerned, gravity doesn’t have much effect. The probable nature of the quantum realm also poses a significant challenge for the induction of gravity in the quantum realm.
+- Generally, ***gravity does not act as a particle as its own***. Even if a hypothetical model is introduced to explain the particle nature of a gravity particle, it violates fundamental energy laws.
+
+In the 1970s, theorists tried to discard the self-destructive idea of point-like gravity particles. Instead of point particles, strings were introduced. Even if strings collide, there will be no infinite energy problem. Strings can smoothly smash and rebound without implying any physically nonsense infinities.
+```
+
+[![](https://user-images.githubusercontent.com/8466209/284033450-8984a822-b65c-4522-84cf-67f1a0d335c5.png)](https://byjus.com/physics/stringtheory/)
+
 You can attach a persistent disk or create an instance with [Local SSDs](https://cloud.google.com/compute/docs/disks/add-persistent-disk#formatting) when using Container-Optimized OS. The disks _[can be mounted by creating a subdirectory](https://cloud.google.com/container-optimized-os/docs/concepts/disks-and-filesystem#mounting_and_formatting_disks)_ under `/mnt/disks` directory (writable, executable, stateless, tmpfs) using [startup-scripts](hhttps://cloud.google.com/compute/docs/instances/startup-scripts).
 
 [![image](https://user-images.githubusercontent.com/8466209/222601650-8fef811d-6bd5-44de-b81f-6d39f47625ad.png)](https://blogs.msdn.microsoft.com/premier_developer/2018/04/20/running-docker-windows-and-linux-containers-simultaneously/)
