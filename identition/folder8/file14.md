@@ -7,8 +7,6 @@
 
 {% include list.liquid all=true %}
 
-![](https://user-images.githubusercontent.com/8466209/216657865-5b02d399-6e0a-49fe-a7ff-718ec7a7cb97.jpg)
-
 ```note
 This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
 ```
@@ -41,6 +39,8 @@ I wondered if that property might hold for the incremental powers of phi as well
 >That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
+
+![](https://user-images.githubusercontent.com/8466209/284033450-8984a822-b65c-4522-84cf-67f1a0d335c5.png)
 
 _[FeynCalc](https://feyncalc.github.io/)_ is a Mathematica package for symbolic evaluation of Feynman diagrams and algebraic calculations in quantum field theory and elementary particle physics. 
 
