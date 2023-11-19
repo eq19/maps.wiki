@@ -15,6 +15,8 @@ The Prime Spiral Sieve possesses remarkable structural and numeric symmetries. F
 
 [![image](https://user-images.githubusercontent.com/8466209/219260933-4331d79b-5815-4566-82e3-1a485bb2c61f.png)](https://primesdemystified.com/#deepsymmetries)
 
+![](https://user-images.githubusercontent.com/8466209/284030300-f9055f01-341a-4ffa-9a14-2cb36cf1a189.png)
+
 Speaking of the Fibonacci number sequence, there is symmetry mirroring the above in the relationship between the terminating digits of Fibonacci numbers and their index numbers equating to members of the array populating the Prime Spiral Sieve.
 
 [![11's additive sums](https://user-images.githubusercontent.com/8466209/221473004-867a1b50-f91f-470d-9922-e5e4f543a590.png)](https://primesdemystified.com/#deepsymmetries)
