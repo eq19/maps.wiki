@@ -40,7 +40,7 @@ I wondered if that property might hold for the incremental powers of phi as well
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
 
-![](https://user-images.githubusercontent.com/8466209/284033450-8984a822-b65c-4522-84cf-67f1a0d335c5.png)
+[![](https://user-images.githubusercontent.com/8466209/284033450-8984a822-b65c-4522-84cf-67f1a0d335c5.png)](https://byjus.com/physics/stringtheory/)
 
 _[FeynCalc](https://feyncalc.github.io/)_ is a Mathematica package for symbolic evaluation of Feynman diagrams and algebraic calculations in quantum field theory and elementary particle physics. 
 
