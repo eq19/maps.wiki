@@ -8,6 +8,18 @@
 {% include list.liquid all=true %}
 
 ```note
+In general relativity, gravity is a force that bends and warps space-time around supermassive bodies.
+- Even though gravity is one of the four fundamental forces in nature, it is very weak compared to the other three forces (electromagnetism, weak force and strong force). So it can’t be observed or identified on the scale of subatomic particles.
+- However, [gravity](https://byjus.com/physics/gravity/) is ***very dominant in long-distance scenarios***. It controls the structure of the macro universe (galaxies, planets, stars, moons).
+- As far as quantum mechanics is concerned, gravity doesn’t have much effect. The probable nature of the quantum realm also poses a significant challenge for the induction of gravity in the quantum realm.
+- Generally, ***gravity does not act as a particle as its own***. Even if a hypothetical model is introduced to explain the particle nature of a gravity particle, it violates fundamental energy laws.
+
+In the 1970s, theorists tried to discard the self-destructive idea of point-like gravity particles. Instead of point particles, strings were introduced. Even if strings collide, there will be no infinite energy problem. Strings can smoothly smash and rebound without implying any physically nonsense infinities.
+```
+
+[![](https://user-images.githubusercontent.com/8466209/284033450-8984a822-b65c-4522-84cf-67f1a0d335c5.png)](https://byjus.com/physics/stringtheory/)
+
+```note
 This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
 ```
 
@@ -39,18 +51,6 @@ I wondered if that property might hold for the incremental powers of phi as well
 >That is what I found.  Phi and its members have a pisano period if the resulting fractional numbers are truncated.
 
 [![Truncate to Determine Integer Values](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
-
-```note
-In general relativity, gravity is a force that bends and warps space-time around supermassive bodies.
-- Even though gravity is one of the four fundamental forces in nature, it is very weak compared to the other three forces (electromagnetism, weak force and strong force). So it can’t be observed or identified on the scale of subatomic particles.
-- However, [gravity](https://byjus.com/physics/gravity/) is ***very dominant in long-distance scenarios***. It controls the structure of the macro universe (galaxies, planets, stars, moons).
-- As far as quantum mechanics is concerned, gravity doesn’t have much effect. The probable nature of the quantum realm also poses a significant challenge for the induction of gravity in the quantum realm.
-- Generally, ***gravity does not act as a particle as its own***. Even if a hypothetical model is introduced to explain the particle nature of a gravity particle, it violates fundamental energy laws.
-
-In the 1970s, theorists tried to discard the self-destructive idea of point-like gravity particles. Instead of point particles, strings were introduced. Even if strings collide, there will be no infinite energy problem. Strings can smoothly smash and rebound without implying any physically nonsense infinities.
-```
-
-[![](https://user-images.githubusercontent.com/8466209/284033450-8984a822-b65c-4522-84cf-67f1a0d335c5.png)](https://byjus.com/physics/stringtheory/)
 
 _[FeynCalc](https://feyncalc.github.io/)_ is a Mathematica package for symbolic evaluation of Feynman diagrams and algebraic calculations in quantum field theory and elementary particle physics. 
 
