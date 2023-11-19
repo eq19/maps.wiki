@@ -19,7 +19,7 @@ Speaking of the Fibonacci number sequence, there is symmetry mirroring the above
 
 [![11's additive sums](https://user-images.githubusercontent.com/8466209/221473004-867a1b50-f91f-470d-9922-e5e4f543a590.png)](https://primesdemystified.com/#deepsymmetries)
 
-![image](https://user-images.githubusercontent.com/8466209/284029908-b8bd82d8-9451-4f7e-9b40-bcb4673301d4.png)
+[![image](https://user-images.githubusercontent.com/8466209/284029908-b8bd82d8-9451-4f7e-9b40-bcb4673301d4.png)](https://qr.ae/pK4Nd7)
 
 These objects will then behave as a complex numbers that leads to trivial and complex roots of the _[18th prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_. 
 ***286 - (231x5)/(11x7) = 286 - 1155/77 = 286 - 15 = 200 + 71 = 271***
