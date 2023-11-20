@@ -92,4 +92,4 @@ The mathematically significant Fibonacci sequence defines a set of ratios known 
 
 They are used to determine critical points where an _[asset's momentum is likely to reverse](https://www.eq19.com/identition/#the-powers-of-10)_. This study cascade culminating in the Fibonacci digital root sequence (also period-24). 
 
-{% include virtu/multiplet.md all=true %}
+{% include virtual/multiplet.md all=true %}
