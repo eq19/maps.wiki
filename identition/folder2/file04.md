@@ -61,8 +61,6 @@ By _[The Δ(19 vs 18) Scenario](https://gist.github.com/eq19/e9832026b5b78f694e4
 
 [![19vs18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_feed-md)
 
-In the second opposing member, the position 13 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 31 as the ***11th prime number*** is now forced to determine a new axis-symmetrical zero position.
-
 ![default](https://user-images.githubusercontent.com/8466209/241491860-72da956a-1740-4ed7-83ef-3844ae1ff8d2.png)
 
 Many relevant topics, such as trustworthiness, explainability, and ethics are characterized by implicit anthropocentric and anthropomorphistic conceptions and, for instance, the pursuit of human-like intelligence.
