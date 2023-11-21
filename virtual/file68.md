@@ -1,91 +1,51 @@
----
-💎: 2
-🔨: prime
-📂: intro
----
-# True Prime Pairs
+## Supersymmetric Multiplet
 
-This's the partial of _[the mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ of our [₠Quantum Project](https://github.com/eq19). In short this project is mapping [the quantum way](https://www.eq19.com/) within a huge of **[prime objects (5 to 19)](https://github.com/eq19)** by [lexering](https://www.eq19.com/lexer) (11) the un[grammar](https://www.eq19.com/grammar)ed feed (7) and [parsering](https://www.eq19.com/parser) (13) across [syntax](https://www.eq19.com/syntax) (17). 
-
-![default](https://user-images.githubusercontent.com/8466209/199364847-6a8d2d64-ee12-4379-bfa6-9f5d9fa7da59.png)
-
-The 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins! Their sum is 36 which is [the smallest square](https://primes.utm.edu/curios/page.php?number_id=270) that is the sum of a twin prime pair {17, 19}
-
-```liquid
+```
 $True Prime Pairs:
- (5,7), (11,13), (17,19)
+(5,7), (11,13), (17,19)
  
- layer|  i  |   f
- -----+-----+---------
-      |  1  | 5
-   1  +-----+
-      |  2  | 7
- -----+-----+---  } 36 » 6®
-      |  3  | 11
-   2  +-----+
-      |  4  | 13
- -----+-----+---------
-      |  5  | 17
-   3  +-----+     } 36 » 6®
-      |  6  | 19
- -----+-----+---------
+layer | node | sub |  i  |  f
+------+------+-----+----------
+      |      |     |  1  | --------------------------
+      |      |  1  +-----+                           |    
+      |  1   |     |  2  | (5)                       |
+      |      |-----+-----+                           |
+      |      |     |  3  |                           |
+  1   +------+  2  +-----+----                       |
+      |      |     |  4  |                           |
+      |      +-----+-----+                           |
+      |  2   |     |  5  | (7)                       |
+      |      |  3  +-----+                           |
+      |      |     |  6  |                          11s
+------+------+-----+-----+------      } (36)         |
+      |      |     |  7  |                           |
+      |      |  4  +-----+                           |
+      |  3   |     |  8  | (11)                      |
+      |      +-----+-----+                           |
+      |      |     |  9  |                           |
+  2   +------|  5  +-----+-----                      |
+      |      |     |  10 |                           |
+      |      |-----+-----+                           |
+      |  4   |     |  11 | (13) ---------------------
+      |      |  6  +-----+
+      |      |     |  12 |---------------------------
+------+------+-----+-----+------------               |
+      |      |     |  13 |                           |
+      |      |  7  +-----+                           |
+      |  5   |     |  14 | (17)                      |
+      |      |-----+-----+                           |
+      |      |     |  15 |                           7s = f(1000) √
+  3   +------+  8  +-----+-----       } (36)         |
+      |      |     |  16 |                           |
+      |      |-----+-----+                           |
+      |  6   |     |  17 | (19)                      |
+      |      |  9  +-----+                           |
+      |      |     |  18 | --------------------------
+------|------|-----+-----+------
 ```
 
-This 36 is the smallest number expressible as the sum of consecutive prime in **two (2) ways** (5+7+11+13 and 17+19). Our mapping is _[simulating](https://www.amcrou.ch/configuring-environments-when-building-sites-with-jekyll)_ a recombination of the **three (3) layers** of this [prime pair](https://en.wikipedia.org/wiki/Twin_prime). See how these layers will _[behave](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#residual-objects)_ there:
+![](https://camo.githubusercontent.com/edf846a419b2999b535be1e1c3cf2a92eed95997bee3558897c1cbc24ab40602/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f302f30352f45756c65725f706172746974696f6e5f66756e6374696f6e2e737667)
 
-```note
-This progression 41,43,47,53,61,71,83,97,113,131 whose general term is ***41+x+xx***, is as much remarkable since the ***40 first terms*** are all prime numbers _([Euler's letter to Bernoulli](https://math.stackexchange.com/a/1722188/908994))_.
-```
+![](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
 
-```liquid
-1st layer:
-It has a total of 1000 numbers
-Total primes = π(1000) = 168 primes
-
-2nd layer:
-It will start by π(168)+1 as the 40th prime
-It has 100x100 numbers or π(π(10000)) = 201 primes
-Total cum primes = 168 + (201-40) = 168+161 = 329 primes
-
-3rd layer:
-Behave reversal to 2nd layer which has a total of 329 primes
-The primes will start by π(π(π(1000th prime)))+1 as the 40th prime
-This 1000 primes will become 1000 numbers by 1st layer of the next level
-Total of all primes = 329 + (329-40) = 329+289 = 618 = 619-1 = 619 primes - Δ1 
-```
-
-You may refer to _[the structure of minor hexagon](https://www.hexspin.com/minor-hexagons/)_ it shows that this reversal behaviour is linked to the nature of the prime numbers. More interesting is that, like the [Prime Hexagon](https://www.hexspin.com/) it self, they are newly discovered. 
-
-## Reversal behaviour
-
-```note
-Aside from 2 and 3, primes come in two flavors, 1 modulo 6 and 5 modulo 6, or the dark and light blue triangles in figure 2(a).  The program determines where primes land in the hexagon by moving between the 6 possible positions where primes may land, figure 2(b) .  The 1-type primes land in python cells 1, 3, and 5.  The 5-type primes land in 0, 2, and 4 cells.   Finally, it can print output in the form of figure 2(c). _([HexSpin](https://www.hexspin.com/finding-a-number-in-the-hexagon/))_
-```
-
-[![Finding a Number in the Hexagon](https://user-images.githubusercontent.com/8466209/259909858-68fe2d5f-13d8-4d26-9598-13bb540a4b12.png)](https://www.hexspin.com/finding-a-number-in-the-hexagon/)
-
-The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
-
-```tip
-When we multiply 114 minor hexagons again by six (6) minus the duplicaton within those layers we got 114x6-30-30-5 = 684-65 which is also 619. So what. Are these **30,30, 5** also related with **(Δ1)**?
-```
-
-![Untitled](https://user-images.githubusercontent.com/8466209/259911213-decada11-2f9c-4602-b41c-1da3252f13ad.png)
-
-There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. So here we are going to discuss about this number particularly with the said recombination which resulting the above **Δ1 with 619**.
-
-```note
-[_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
-```
-
-## Section layers
-
-The avove scheme is also applied in to our project sections which is consists of four (4) zones, the first layer covers addition and miltiplication zones, the rest are covered by the second and third layers.
-
-[![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)_)
-
-This scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm. This way will also be our approach to _[Euler's identity](https://www.eq19.com/#eulers-identity)_ showing **two distinc halves** of (Δ1) from middle 0 in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform).
-
-[![Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/addition/file02.html)
-
-Let's discuss about where this (Δ1) is actually coming from.
+![](https://user-images.githubusercontent.com/8466209/244139208-378b2229-c3e8-4f1f-8829-dee6687348fb.png)
