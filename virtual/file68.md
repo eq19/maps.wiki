@@ -49,7 +49,7 @@ layer | node | sub |  i  |  f
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)
 
 ```note
-In the second opposing term, the position 13 gives a redundant value of the template 7 of `7 × 7 = 49`. The opposite prime position 31 as the ***11th prime number*** is now forced to determine a new axis-symmetrical zero position.
+In the second opposing term, the position 13 gives a redundant value of the template 7 of `7 × 7 = 49`. The opposite prime position 31 as the ***11th prime number*** is now forced to determine ***a new axis-symmetrical zero position***.
 ```
 
 ***s(18) = 1 + 49 = 68 - 18 = 50***
