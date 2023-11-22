@@ -45,11 +45,13 @@ layer | node | sub |  i  |  f
 ```
 
 ```note
-The funny looking Möbius strip, which was also independently discovered in 1858 by the unlucky Listing whose name left the history of mathematics untouched, is a surface with only one side and only one boundary, often used to puzzle young math students.
+The funny looking ***Möbius strip***, which was also independently discovered in 1858 by the unlucky Listing whose name left the history of mathematics untouched, is a surface with only one side and only one boundary, often used to puzzle young math students.
 
 - You can easily create it by taking a strip of paper, twisting it and then joining the ends of the strip.
-- Being the first example of a surface without orientation it did not shake the grounds of mathematics as much as the other discoveries of this list did, yet it provided a lot of practical applications, such as a resistant belt, and inspired mathematicians to come up with unorientable surfaces, like the Klein bottle.
+- Being the first example of a surface without orientation it did not shake the grounds of mathematics as much as the other discoveries of this list did, yet it provided a lot of practical applications, such as a resistant belt, and inspired mathematicians to come up with unorientable surfaces, like the ***Klein bottle***.
 - The name of this surface possibly comes from a double coincidence: Klein, its conceptor, originally named it Fläche, which means surface in German and sounds similar to Flasche, which means bottle. The fact that it also looked like a bottle seems to have sealed the renaming.
+
+Mathematical fields were created, we got the ***Turing Machine***, fancy looking surfaces and, most importantly, the ability to re-examine our perceptions and adapt our tools accordingly.
 ```
 
 [![mobius strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)](https://www.freecodecamp.org/news/10-awkward-moments-in-math-history-d364706d902d/)
