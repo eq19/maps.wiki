@@ -44,6 +44,8 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
+![640px-mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)
+
 ***f(18) = f(7) + f(11) = (1+7+29) + 11th prime = 37 + 31 = 36 + 32 = 68***
 
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)
