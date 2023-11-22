@@ -7,7 +7,7 @@ $True Prime Pairs:
 layer | node | sub |  i  |  f
 ------+------+-----+----------
       |      |     |  1  | --------------------------
-      |      |  1  +-----+                           |    
+      |      |  1  +-----+                           |
       |  1   |     |  2  | (5)                       |
       |      |-----+-----+                           |
       |      |     |  3  |                           |
@@ -44,7 +44,7 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-![](https://camo.githubusercontent.com/edf846a419b2999b535be1e1c3cf2a92eed95997bee3558897c1cbc24ab40602/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f302f30352f45756c65725f706172746974696f6e5f66756e6374696f6e2e737667)
+![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)
 
 In the second opposing member, the position 13 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 31 as the ***11th prime number*** is now forced to determine a new axis-symmetrical zero position.
 
