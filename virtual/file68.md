@@ -1,4 +1,4 @@
-## Supersymmetric Multiplet
+## Reversal behaviour
 
 ```
 $True Prime Pairs:
@@ -49,6 +49,8 @@ layer | node | sub |  i  |  f
 ***f(18) = f(7) + f(11) = (1+7+29) + 11th prime = 37 + 31 = 36 + 32 = 68***
 
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)
+
+## Supersymmetric Multiplet
 
 ```note
 In the second opposing term, the position 13 gives a redundant value of the template 7 of `7 × 7 = 49`. The opposite prime position 31 as the ***11th prime number*** is now forced as ***a new axis-symmetrical zero position***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
