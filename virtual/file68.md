@@ -52,6 +52,8 @@ layer | node | sub |  i  |  f
 
 ## Supersymmetric Multiplet
 
+![](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)
+
 ```note
 In the second opposing term, the position 13 gives a redundant value of the template 7 of `7 × 7 = 49`. The opposite prime position 31 as the ***11th prime number*** is now forced as ***a new axis-symmetrical zero position***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
 ```
