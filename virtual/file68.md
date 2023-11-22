@@ -52,7 +52,7 @@ The funny looking Möbius strip, which was also independently discovered in 1858
 - The name of this surface possibly comes from a double coincidence: Klein, its conceptor, originally named it Fläche, which means surface in German and sounds similar to Flasche, which means bottle. The fact that it also looked like a bottle seems to have sealed the renaming.
 ```
 
-![640px-mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)
+[![mobius strip](https://github.com/eq19/eq19.github.io/assets/8466209/489de50f-9eca-415b-ab31-69091eb7ad2f)](https://www.freecodecamp.org/news/10-awkward-moments-in-math-history-d364706d902d/)
 
 ***f(18) = f(7) + f(11) = (1+7+29) + 11th prime = 37 + 31 = 36 + 32 = 68***
 
