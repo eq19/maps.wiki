@@ -25,7 +25,7 @@ Only more accurate analysis on the involved spectra and on the relative brightne
 
 Simulating physics on a quantum computer can be reduced to solving mathematical problem using quantum mechanics.
 
-![knots1](https://github.com/eq19/eq19.github.io/assets/8466209/b9735686-ba57-4b7e-a8d7-dea538f2764b)
+[![knots1](https://github.com/eq19/eq19.github.io/assets/8466209/b9735686-ba57-4b7e-a8d7-dea538f2764b)](https://www.google.com/url?sa=i&url=http%3A%2F%2Fhomepage.divms.uiowa.edu%2F~idarcy%2FCOURSES%2F305%2FSPRING10%2Fcompaper1.pdf&psig=AOvVaw1NItOyiF-JbubebPnB-vWc&ust=1700756604231000&source=images&cd=vfe&opi=89978449&ved=0CBMQ3YkBahcKEwjQkaChgtiCAxUAAAAAHQAAAAAQAw)
 
 The spacetime diagram on the left, the magenta hyperbolae connect events of equal spacelike separation from the origin, while the green hyperbolae connect events of equal timelike separation from the origin.
  
