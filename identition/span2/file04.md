@@ -23,6 +23,8 @@ Only more accurate analysis on the involved spectra and on the relative brightne
 
 ![Elementary_particle_interactions svg](https://github.com/eq19/eq19.github.io/assets/8466209/ff9166e2-85db-44f7-a71c-a351153977da)
 
+Simulating physics on a quantum computer can be reduced to solving mathematical problem using quantum mechanics.
+
 ![knots1](https://github.com/eq19/eq19.github.io/assets/8466209/b9735686-ba57-4b7e-a8d7-dea538f2764b)
 
 The spacetime diagram on the left, the magenta hyperbolae connect events of equal spacelike separation from the origin, while the green hyperbolae connect events of equal timelike separation from the origin.
