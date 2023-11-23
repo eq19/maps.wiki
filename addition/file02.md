@@ -37,4 +37,4 @@ $True Prime Pairs:
  -----+-----+---------
 ```
 
-{% include virtual/span0/multiplet.md all=true %}
+{% include virtual/span0/multiplet.liquid all=true %}
