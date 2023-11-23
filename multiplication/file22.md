@@ -13,7 +13,7 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 [![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/a14c6a73-2997-4cc3-b72f-03c6c9131def)
+![image](https://user-images.githubusercontent.com/8466209/285321021-a71703a1-1007-4ddd-862b-16c8f9f3e8a5.png)
 
 ```
 $True Prime Pairs:
