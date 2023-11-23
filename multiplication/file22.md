@@ -13,8 +13,6 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 [![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
 
-![](https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif)
-
 ![image](https://github.com/eq19/eq19.github.io/assets/8466209/a14c6a73-2997-4cc3-b72f-03c6c9131def)
 
 ```
