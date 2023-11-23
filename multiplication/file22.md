@@ -7,8 +7,7 @@
 
 By taking the correlation of these 11 partitions with the logical sequence of numbers there would be a ***[series expansion](https://www.eq19.com/multiplication/#elementary-structure)***.
 
-[![root profiles](https://user-images.githubusercontent.com/36441664/277179073-e0411710-779e-4cea-8a37-ff7c635f46f7.png)](https://www.eq19.com/exponentiation/folder14/#root-profiles)
-
+[![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
 
 ```
 $True Prime Pairs:
@@ -54,8 +53,9 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 ------|------|-----+-----+-----  ∆18 = 2x∆9 = 2s(repeat)  ‹-------- 30 {+1/2}
 ```
 
+[![root profiles](https://user-images.githubusercontent.com/36441664/277179073-e0411710-779e-4cea-8a37-ff7c635f46f7.png)](https://www.eq19.com/exponentiation/folder14/#root-profiles)
+
 ![](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)
 
 ![](https://user-images.githubusercontent.com/8466209/244855108-b80b3c2e-1a13-4b55-828a-72ed15b448dd.png)
 
-![](https://user-images.githubusercontent.com/8466209/225558112-939e068d-d179-4aa9-bd42-ee6714b53d58.png)
