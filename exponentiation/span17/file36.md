@@ -32,25 +32,12 @@ In number theory, the [partition functionp(n)](https://gist.github.com/eq19/e983
 [![integer partition](https://user-images.githubusercontent.com/8466209/241397004-bae45a5c-8143-4382-b6b6-32ccf3b1b397.png)](https://commons.wikimedia.org/wiki/Category:Young_diagrams)
 
 ```note
-The following are a list of observations about the Prime Number Folio Coordinate System. There’s an algorithm too. More than one. These observations are in no way mathematically rigorous.
-- The number 35 is an important number. It’s the first number on the right-hand side that’s a product of two prime factors of 5 X 7. The sum of 5+7 = 12. Since the right-handed numbers are distributed evenly by 6, we can add 42(7X6) to 35 and land on the number 77. So now we know that starting with the number 35 if we add 42 continuously we will ***NEVER land on a prime number***. We can also add 30(5x6) to 35 and land on 65. We also know that 5 + 13 =18 and 7+11= 18.
-- The next number that introduces a product of two primes is 65 (5X13) 5+13 = 18. So we can take 78(6X13) and add this to 65 and land on 143. Which is the product of (11X13) Starting with 65 we can add 78 continuously and ***NEVER land on a prime number***.
-- In the meantime 77 (The product of 7 and 11 now introduces the prime number 11 into the mix. So 77 + 66 (6X11) = 143. Starting with 77 we can add 66 continuously and NEVER land on a prime number. **Note-You can’t add multiples of 6 until that multiple is introduced into the sequence. This may seem obvious to you, but it wasn’t to me.
-
-The Prime Number Folio Coordinate System and it’s natural numbers are all you need to find a prime number or a composite number and it’s factors. ***No need for complex numbers or the Reimann Hypothesis***. _([Medium](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7))_
-```
-
-[![The Prime Number Folio Coordinate System ](https://github.com/eq19/eq19.github.io/assets/8466209/9301711c-aee4-4ee7-bfbf-a87a42dfcd36)](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7)
-
-```note
 With theoretical foundations in [Information Engineering](https://en.wikipedia.org/wiki/Information_engineering) (Discrete Mathematics, Control Theory, System Theory, Information Theory, and Statistics), my research has delivered a suite of systems and products that has allowed me to carve out a niche within an extensive collaborative network (>200 academics). _([Umer.Ijaz](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro))_
 ```
 
 [![information engineering](https://user-images.githubusercontent.com/8466209/282976246-e3065c97-be23-428f-8407-db5691e016ff.png)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
 
 It is going to setup **[CI/CD](https://en.wikipedia.org/wiki/CI/CD)** for up to _[1000 public repositories](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e)_ out of millions that available on GitHub. You may visit our _[mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ for more detail.
-
-
 
 ## Mapping Scheme
 
@@ -87,6 +74,17 @@ By this object orientation then the _[reinjected primes](https://github.com/acti
           Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
          {98}                                       |  └── 110 - 123 (14x)» 70
 ```
+
+```note
+The following are a list of observations about the Prime Number Folio Coordinate System. There’s an algorithm too. More than one. These observations are in no way mathematically rigorous.
+- The number 35 is an important number. It’s the first number on the right-hand side that’s a product of two prime factors of 5 X 7. The sum of 5+7 = 12. Since the right-handed numbers are distributed evenly by 6, we can add 42(7X6) to 35 and land on the number 77. So now we know that starting with the number 35 if we add 42 continuously we will ***NEVER land on a prime number***. We can also add 30(5x6) to 35 and land on 65. We also know that 5 + 13 =18 and 7+11= 18.
+- The next number that introduces a product of two primes is 65 (5X13) 5+13 = 18. So we can take 78(6X13) and add this to 65 and land on 143. Which is the product of (11X13) Starting with 65 we can add 78 continuously and ***NEVER land on a prime number***.
+- In the meantime 77 (The product of 7 and 11 now introduces the prime number 11 into the mix. So 77 + 66 (6X11) = 143. Starting with 77 we can add 66 continuously and NEVER land on a prime number. **Note-You can’t add multiples of 6 until that multiple is introduced into the sequence. This may seem obvious to you, but it wasn’t to me.
+
+The Prime Number Folio Coordinate System and it’s natural numbers are all you need to find a prime number or a composite number and it’s factors. ***No need for complex numbers or the Reimann Hypothesis***. _([Medium](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7))_
+```
+
+[![The Prime Number Folio Coordinate System ](https://user-images.githubusercontent.com/8466209/285091346-8eb3dfda-4b06-4186-bf5d-a3050db5fe1b.png)](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7)
 
 Both scheme are carrying a correlation between two (2) number of 89 and 109 which provide the bilateral of 12 to the 24 cells of prime hexagon.
 
