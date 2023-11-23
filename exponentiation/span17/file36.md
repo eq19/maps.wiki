@@ -60,6 +60,12 @@ Priority	Page Name
 
 By this object orientation then the _[reinjected primes](https://github.com/actions/cache#cache-version)_ from the π(π(10000))-1=200 will be **(168-114)+(160-114)=54+46=100**. Here are our layout that is provided using _[Jekyll/Liquid](https://jekyllrb.com/docs/liquid/)_ to facilitate the cycle:
 
+```note
+- The number 35 is an important number. It’s the first number on the right-hand side that’s a product of two prime factors of 5 X 7. The sum of 5+7 = 12. Since the right-handed numbers are distributed evenly by 6, we can add 42(7X6) to 35 and land on the number 77. So now we know that starting with the number 35 if we add 42 continuously we will NEVER land on a prime number. We can also add 30(5x6) to 35 and land on 65. We also know that 5 + 13 =18 and 7+11= 18.
+- The next number that introduces a product of two primes is 65 (5X13) 5+13 = 18. So we can take 78(6X13) and add this to 65 and land on 143. Which is the product of (11X13) Starting with 65 we can add 78 continuously and NEVER land on a prime number.
+- In the meantime 77 (The product of 7 and 11 now introduces the prime number 11 into the mix. So 77 + 66 (6X11) = 143. Starting with 77 we can add 66 continuously and NEVER land on a prime number. **Note-You can’t add multiples of 6 until that multiple is introduced into the sequence. This may seem obvious to you, but it wasn’t to me.
+```
+
 ```
   #8  |------- 5® --------|------------ 7® --------------|
       | 1 |-------------- 77 = 4² + 5² + 6² -------------|
