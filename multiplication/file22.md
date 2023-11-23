@@ -11,6 +11,8 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 [![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
 
+![](https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif)
+
 ```
 $True Prime Pairs:
 (5,77), (11,13), (17,19)
@@ -24,7 +26,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |     |  3  |                           |
   1   +------+  2  +-----+----                       |
       |      |     |  4  |                           |
-      |      +-----+-----+                           |
+      |      +-----+-----+                           |      (y)
       |  2   |     |  5  | (7)                       |   f(1000) √ 
       |      |  3  +-----+                           |       ↓
       |      |     |  6  |                          11s ‹-- ∆28 = (71-43)
@@ -32,7 +34,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |     |  7  |                           |
       |      |  4  +-----+                           |
       |  3   |     |  8  | (11)                      |
-      |      +-----+-----+                           |
+      |      +-----+-----+                           |            (z)
       |      |     |  9  |‹-- ∆9 = 329 - π(168) + 1 = 289 ← f(89²)=1000 √
   2   +------|  5* +-----+-----                      |
       |      |     |  10 |                           |
@@ -48,7 +50,7 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |     |  15 |                           7 x 24 = 168
   3*  +------+  8  +-----+-----       } (36)         |         ↑
       |      |     |  16 |                           |     π(1000) √
-      |      |-----+-----+                           |
+      |      |-----+-----+                           |        (x)
       |  6   |     |  17 | (19)                      |
       |      |  9  +-----+                           |
       |      |     |  18 | -------------------------- 
