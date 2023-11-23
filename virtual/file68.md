@@ -58,6 +58,6 @@ Mathematical fields were created, we got the ***Turing Machine***, fancy looking
 
 ***f(18) = f(7) + f(11) = (1+7+29) + 11th prime = 37 + 31 = 36 + 32 = 68***
 
-Quarks are elementary particles possessing familiar properties such as mass and charge, but they never exist as free particles. Instead they join together by the strong force into bound states.
+Quarks are elementary particles possessing familiar properties but they never exist as free particles. Instead they join together by the strong force into bound states.
 
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/260269050-deb0e309-2178-4dc5-a1d6-30c81c4a8305.png)
