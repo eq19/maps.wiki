@@ -56,6 +56,18 @@ Priority	Page Name
 0.0 – 0.3	Outdated information or old news that has become less relevant
 ```
 
+```note
+The following are a list of observations about the Prime Number Folio Coordinate System. There’s an algorithm too. More than one. These observations are in no way mathematically rigorous.
+- The number 35 is an important number. It’s the first number on the right-hand side that’s a product of two prime factors of `5 x 7 = 35`. The sum of `5 + 7 = 12`. Since the right-handed numbers are distributed evenly by 6, we can add `7 x 6 = 42` to 35 and land on the number 77.
+- So now we know that starting with the number 35 if we add 42 continuously we will ***NEVER land on a prime number***. We can also add`5 x 6 = 42` to 35 and land on 65.
+- We also know that `7 + 11 = 18`. The next number that introduces a product of two primes is `5 x 13 = 65` and `5 + 13 = 18`. So we can take `6 x 13 = 78` and add this to 65 and land on 143. Which is the product of `11 x 13 = 143`. Starting with 65 we can add 78 continuously and ***NEVER land on a prime number***.
+- In the meantime 77 (The product of 7 and 11 now introduces the prime number 11 into the mix. So `77 +(6x11) = 143`. ***Starting with 77 we can add 66 continuously and NEVER land on a prime number***. Note: You can’t add multiples of 6 until that multiple is introduced into the sequence. This may seem obvious to you, but it wasn’t to me.
+
+The Prime Number Folio Coordinate System and it’s natural numbers are all you need to find a prime number or a composite number and it’s factors. ***No need for complex numbers or the Reimann Hypothesis***. _([Medium](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7))_
+```
+
+[![The Prime Number Folio Coordinate System ](https://user-images.githubusercontent.com/8466209/285091346-8eb3dfda-4b06-4186-bf5d-a3050db5fe1b.png)](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7)
+
 By this object orientation then the _[reinjected primes](https://github.com/actions/cache#cache-version)_ from the π(π(10000))-1=200 will be **(168-114)+(160-114)=54+46=100**. Here are our layout that is provided using _[Jekyll/Liquid](https://jekyllrb.com/docs/liquid/)_ to facilitate the cycle:
 
 ```
@@ -74,18 +86,6 @@ By this object orientation then the _[reinjected primes](https://github.com/acti
           Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
          {98}                                       |  └── 110 - 123 (14x)» 70
 ```
-
-```note
-The following are a list of observations about the Prime Number Folio Coordinate System. There’s an algorithm too. More than one. These observations are in no way mathematically rigorous.
-- The number 35 is an important number. It’s the first number on the right-hand side that’s a product of two prime factors of `5 x 7 = 35`. The sum of `5 + 7 = 12`. Since the right-handed numbers are distributed evenly by 6, we can add `7 x 6 = 42` to 35 and land on the number 77.
-- So now we know that starting with the number 35 if we add 42 continuously we will ***NEVER land on a prime number***. We can also add`5 x 6 = 42` to 35 and land on 65.
-- We also know that `7 + 11 = 18`. The next number that introduces a product of two primes is `5 x 13 = 65` and `5 + 13 = 18`. So we can take `6 x 13 = 78` and add this to 65 and land on 143. Which is the product of `11 x 13 = 143`. Starting with 65 we can add 78 continuously and ***NEVER land on a prime number***.
-- In the meantime 77 (The product of 7 and 11 now introduces the prime number 11 into the mix. So `77 +(6x11) = 143`. ***Starting with 77 we can add 66 continuously and NEVER land on a prime number***. Note: You can’t add multiples of 6 until that multiple is introduced into the sequence. This may seem obvious to you, but it wasn’t to me.
-
-The Prime Number Folio Coordinate System and it’s natural numbers are all you need to find a prime number or a composite number and it’s factors. ***No need for complex numbers or the Reimann Hypothesis***. _([Medium](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7))_
-```
-
-[![The Prime Number Folio Coordinate System ](https://user-images.githubusercontent.com/8466209/285091346-8eb3dfda-4b06-4186-bf5d-a3050db5fe1b.png)](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7)
 
 Both scheme are carrying a correlation between two (2) number of 89 and 109 which provide the bilateral of 12 to the 24 cells of prime hexagon.
 
