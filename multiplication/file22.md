@@ -9,8 +9,6 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 ![](https://user-images.githubusercontent.com/36441664/93509564-1d23c100-f94a-11ea-992b-78472d112f75.jpg)
 
-![](https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png## )
-
 [![Hebrew numerals](https://user-images.githubusercontent.com/8466209/281598162-9778d949-c9af-4155-9f93-bede58eef276.png)](https://en.wikipedia.org/wiki/Hebrew_numerals)
 
 ![image](https://user-images.githubusercontent.com/8466209/285321021-a71703a1-1007-4ddd-862b-16c8f9f3e8a5.png)
