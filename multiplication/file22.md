@@ -15,6 +15,8 @@ By taking the correlation of these 11 partitions with the logical sequence of nu
 
 ![](https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif)
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/a14c6a73-2997-4cc3-b72f-03c6c9131def)
+
 ```
 $True Prime Pairs:
 (5,77), (11,13), (17,19)
