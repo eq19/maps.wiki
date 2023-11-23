@@ -68,7 +68,7 @@ The Prime Number Folio Coordinate System and it’s natural numbers are all you 
 
 [![The Prime Number Folio Coordinate System ](https://user-images.githubusercontent.com/8466209/285091346-8eb3dfda-4b06-4186-bf5d-a3050db5fe1b.png)](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7)
 
-By this object orientation then the _[reinjected primes](https://github.com/actions/cache#cache-version)_ from the π(π(10000))-1=200 will be **(168-114)+(160-114)=54+46=100**. Here are our layout that is provided using _[Jekyll/Liquid](https://jekyllrb.com/docs/liquid/)_ to facilitate the cycle:
+By this object orientation then the _[reinjected primes](https://github.com/actions/cache#cache-version)_ from the π(π(10000))-1=200 will be **(168-114)+(160-114)=54+46=100**. 
 
 ```
   #8  |------- 5® --------|------------ 7® --------------|
@@ -86,6 +86,8 @@ By this object orientation then the _[reinjected primes](https://github.com/acti
           Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
          {98}                                       |  └── 110 - 123 (14x)» 70
 ```
+
+Here are our layout that is provided using _[Jekyll/Liquid](https://jekyllrb.com/docs/liquid/)_ to facilitate the cycle:
 
 ```scss
 {% raw %}
