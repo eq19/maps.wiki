@@ -69,7 +69,7 @@ The following are a list of observations about the Prime Number Folio Coordinate
 The Prime Number Folio Coordinate System and it’s natural numbers are all you need to find a prime number or a composite number and it’s factors. ***No need for complex numbers or the Reimann Hypothesis***. _([Medium](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7))_
 ```
 
-[![The Prime Number Folio Coordinate System ](https://user-images.githubusercontent.com/8466209/285091346-8eb3dfda-4b06-4186-bf5d-a3050db5fe1b.png)](https://medium.com/invisible-illness/prime-number-folio-coordinate-system-78b316b65cf7)
+[![The Prime Number Folio Coordinate System ](https://user-images.githubusercontent.com/8466209/285091346-8eb3dfda-4b06-4186-bf5d-a3050db5fe1b.png)](https://drive.google.com/file/d/1SE6UamC9ew0fIraKHstytwjQMY4LmVe8/view)
 
 By this object orientation then the _[reinjected primes](https://github.com/actions/cache#cache-version)_ from the π(π(10000))-1=200 will be **(168-114)+(160-114)=54+46=100**. 
 
