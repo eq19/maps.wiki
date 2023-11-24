@@ -5,6 +5,8 @@
 ---
 # Keyring (spin 6)
 
+![a-73-star-of-david-open](https://github.com/eq19/eq19.github.io/assets/8466209/4f017a5d-3f2b-47d6-852d-6a2e8c5b8e50)
+
 ***π(32(109²-89²)) = 1000***
 
 ```
@@ -51,6 +53,10 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
 ------|------|-----+-----+-----  ∆18 = 2x∆9 = 618 √ ‹--------------- 30 {+1/2}
 ```
 
+The function that appears in the denominator is _[Partition Function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas ***in the third and fourth lines*** is _[Euler's pentagonal number theorem](https://en.m.wikipedia.org/wiki/Pentagonal_number_theorem)_ where `p(33) = 10143` landed exactly by `n - 7`.
+
+![](https://user-images.githubusercontent.com/8466209/280958173-e25a8bb6-0f0d-44ae-bb2b-47be18929006.png)
+
 ```note
 Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.```
 
@@ -63,7 +69,3 @@ You likely noticed I began with 2 rather than 1 or 0 when I first constructed th
 ***0 + 30 + 36 + 102 = 168 = π(1000)***
 
 [![19 vs 18](https://user-images.githubusercontent.com/8466209/211178117-9a879fd0-163b-442b-87bf-49d76c0b6c50.png)](https://www.hexspin.com/0-1-and-negative-numbers/)
-
-The function that appears in the denominator is _[Partition Function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function)_. The equality between the product on the first line and the formulas ***in the third and fourth lines*** is _[Euler's pentagonal number theorem](https://en.m.wikipedia.org/wiki/Pentagonal_number_theorem)_ where `p(33) = 10143` landed exactly by `n - 7`.
-
-![](https://user-images.githubusercontent.com/8466209/280958173-e25a8bb6-0f0d-44ae-bb2b-47be18929006.png)
