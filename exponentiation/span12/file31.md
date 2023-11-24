@@ -3,7 +3,7 @@
 🔨: prime
 📂: intro
 ---
-# Quantum Chromodymamics (maps)
+# Quantum Chromodynamics (maps)
 
 {% include list.liquid all=true %}
 
