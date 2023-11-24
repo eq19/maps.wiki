@@ -92,4 +92,6 @@ Sub  | i  |  β  | f
 
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)
 
+![a-triangle-sandwich-3](https://github.com/eq19/eq19.github.io/assets/8466209/4dbd4199-685a-4a1a-a0f1-c6d9343349d7)
+
 ![](https://user-images.githubusercontent.com/8466209/225824209-ba2b9fe0-1a29-4208-940e-3351243ab0ba.png)
