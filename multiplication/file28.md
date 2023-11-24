@@ -28,6 +28,8 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 
 ![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
 
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)
+
 ```
 Sub  | i  |  β  | f   
 =======+====+=====+=======  ===   ===   ===   ===   ===   ===
