@@ -3,7 +3,7 @@
 🔨: syntax
 📂: intro
 ---
-# Power of 168 vs 618 (lexer)
+# Quantum Electrodynamics (lexer)
 
 {% include list.liquid all=true %}
 
