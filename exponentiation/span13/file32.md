@@ -3,7 +3,7 @@
 🔨: prime
 📂: intro
 ---
-# Δ(19 vs 18) Scenario (feed)
+# Quantum Gravity (feed)
 
 {% include list.liquid all=true %}
 
