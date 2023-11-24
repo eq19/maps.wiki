@@ -28,9 +28,9 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 
 ![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
 
-![a-triangle-sandwich-3](https://github.com/eq19/eq19.github.io/assets/8466209/4dbd4199-685a-4a1a-a0f1-c6d9343349d7)
-
 [![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)](https://www.elitarotstrickingly.com/blog/the-tarot-of-eli-llc-major-arcana-thoth-tarot-atu-iv-the-emperor-the-37563431-a4fb-4d3b-ba5e-275b310dd20b)
+
+![a-triangle-sandwich-3](https://github.com/eq19/eq19.github.io/assets/8466209/4dbd4199-685a-4a1a-a0f1-c6d9343349d7)
 
 ![](https://user-images.githubusercontent.com/8466209/225824209-ba2b9fe0-1a29-4208-940e-3351243ab0ba.png)
 
