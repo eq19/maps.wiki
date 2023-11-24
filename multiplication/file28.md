@@ -14,6 +14,12 @@ n.wikipedia.org/wiki/Rank_of_a_partition))_
 
 [![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
 
+[![partitions](https://user-images.githubusercontent.com/8466209/241397948-2330e830-d3f5-43e2-b019-80559215a97a.png)](https://math.osu.edu/sites/math.osu.edu/files/whatisthecrank.pdf)
+
+## Scalar Superfield
+
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
+
 One must therefore imagine scenarios in which these extra dimensions would not be observed in experiments so one of solution would be [truncated approach](https://arxiv.org/pdf/2101.07678).
 
 ![a-tree-maze-7](https://github.com/eq19/eq19.github.io/assets/8466209/c26ff8b9-1f62-4f2d-9934-7714e8dbd300)
@@ -25,12 +31,6 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 ![dreidel-letters-3](https://github.com/eq19/eq19.github.io/assets/8466209/2d7fa031-745c-4c8f-98a3-a1704c3007c8)
 
 ![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
-
-[![partitions](https://user-images.githubusercontent.com/8466209/241397948-2330e830-d3f5-43e2-b019-80559215a97a.png)](https://math.osu.edu/sites/math.osu.edu/files/whatisthecrank.pdf)
-
-## Scalar Superfield
-
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
 
 [![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)](https://www.elitarotstrickingly.com/blog/the-tarot-of-eli-llc-major-arcana-thoth-tarot-atu-iv-the-emperor-the-37563431-a4fb-4d3b-ba5e-275b310dd20b)
 
