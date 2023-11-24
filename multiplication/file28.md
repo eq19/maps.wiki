@@ -14,11 +14,9 @@ n.wikipedia.org/wiki/Rank_of_a_partition))_
 
 [![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
 
-[![partitions](https://user-images.githubusercontent.com/8466209/241397948-2330e830-d3f5-43e2-b019-80559215a97a.png)](https://math.osu.edu/sites/math.osu.edu/files/whatisthecrank.pdf)
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
 
 ## Scalar Superfield
-
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
 
 ![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
 
