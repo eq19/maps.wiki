@@ -30,9 +30,11 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 
 [![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)](https://www.elitarotstrickingly.com/blog/the-tarot-of-eli-llc-major-arcana-thoth-tarot-atu-iv-the-emperor-the-37563431-a4fb-4d3b-ba5e-275b310dd20b)
 
+![](https://user-images.githubusercontent.com/8466209/225824209-ba2b9fe0-1a29-4208-940e-3351243ab0ba.png)
+
 ![a-triangle-sandwich-3](https://github.com/eq19/eq19.github.io/assets/8466209/4dbd4199-685a-4a1a-a0f1-c6d9343349d7)
 
-![](https://user-images.githubusercontent.com/8466209/225824209-ba2b9fe0-1a29-4208-940e-3351243ab0ba.png)
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
 
 ```
 Sub  | i  |  β  | f   
