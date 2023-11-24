@@ -3,7 +3,7 @@
 🔨: prime
 📂: intro
 ---
-# Quantum Chromodynamics (maps)
+# Strong Force (maps)
 
 {% include list.liquid all=true %}
 
