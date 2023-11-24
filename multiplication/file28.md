@@ -98,4 +98,4 @@ Sub  | i  |  β  | f
 
 ![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)
+[![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)](https://www.elitarotstrickingly.com/blog/the-tarot-of-eli-llc-major-arcana-thoth-tarot-atu-iv-the-emperor-the-37563431-a4fb-4d3b-ba5e-275b310dd20b)
