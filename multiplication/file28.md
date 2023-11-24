@@ -26,6 +26,8 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 
 [![partitions](https://user-images.githubusercontent.com/8466209/241397948-2330e830-d3f5-43e2-b019-80559215a97a.png)](https://math.osu.edu/sites/math.osu.edu/files/whatisthecrank.pdf)
 
+![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
+
 ```
 Sub  | i  |  β  | f   
 =======+====+=====+=======  ===   ===   ===   ===   ===   ===
