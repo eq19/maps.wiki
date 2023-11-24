@@ -3,7 +3,7 @@
 🔨: implementation
 📂: intro
 ---
-# The Implementation (grammar)
+# Theory of Everything (grammar)
 
 {% include list.liquid all=true %}
 
