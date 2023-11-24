@@ -42,6 +42,10 @@ I wondered if that property might hold for the incremental powers of phi as well
 
 _[FeynCalc](https://feyncalc.github.io/)_ is a Mathematica package for symbolic evaluation of Feynman diagrams and algebraic calculations in quantum field theory and elementary particle physics. 
 
+```note
+***They are the imaginary time versions of statistical mechanics partition functions, giving rise to a close connection between these two areas of physics***. Partition functions can rarely be solved for exactly, although free theories do admit such solutions. Instead, a _[perturbative approach](https://core.ac.uk/download/pdf/76996904.pdf)_ is usually implemented, this being equivalent to summing over Feynman diagrams. _([Wikiwand](https://www.wikiwand.com/en/Partition_function_%28quantum_field_theory%29))_
+```
+
 [![default](https://user-images.githubusercontent.com/8466209/224119544-f6819ad1-150b-48e9-a396-b51fe65a7fbe.png)](https://arxiv.org/pdf/1602.04182.pdf)
 
 ![](https://user-images.githubusercontent.com/8466209/206918483-5016aa03-2bc1-4dcf-a7dd-29f2c4453787.png)
