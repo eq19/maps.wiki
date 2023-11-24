@@ -3,7 +3,7 @@
 🔨: prime
 📂: intro
 ---
-# Primes Platform (maps)
+# Quantum Chromodymamics (maps)
 
 {% include list.liquid all=true %}
 
