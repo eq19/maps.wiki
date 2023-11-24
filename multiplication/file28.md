@@ -18,11 +18,11 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 
 ![a-tree-maze-7](https://github.com/eq19/eq19.github.io/assets/8466209/c26ff8b9-1f62-4f2d-9934-7714e8dbd300)
 
-![dreidel-letters-3](https://github.com/eq19/eq19.github.io/assets/8466209/2d7fa031-745c-4c8f-98a3-a1704c3007c8)
-
 ```note
 “Eliason’s work has been both praised and criticized within the academic community. Some scholars have praised his innovative approach to the study of the Torah and the insights that it has yielded. Others have criticized his methods as being overly subjective and lacking in scientific rigor.
 ```
+
+![dreidel-letters-3](https://github.com/eq19/eq19.github.io/assets/8466209/2d7fa031-745c-4c8f-98a3-a1704c3007c8)
 
 ![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
 
