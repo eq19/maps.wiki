@@ -14,11 +14,11 @@ n.wikipedia.org/wiki/Rank_of_a_partition))_
 
 [![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
 
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
+![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
 
 ## Scalar Superfield
 
-![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
 
 [![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)](https://www.elitarotstrickingly.com/blog/the-tarot-of-eli-llc-major-arcana-thoth-tarot-atu-iv-the-emperor-the-37563431-a4fb-4d3b-ba5e-275b310dd20b)
 
