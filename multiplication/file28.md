@@ -34,6 +34,8 @@ One must therefore imagine scenarios in which these extra dimensions would not b
 
 [![dreidel-letters-3](https://github.com/eq19/eq19.github.io/assets/8466209/2d7fa031-745c-4c8f-98a3-a1704c3007c8)](https://allmynoodles.com/torah-geometry/)
 
+Despite the controversy surrounding his work, Eric Eliason’s Torah geometry and gematria remain a fascinating subject of study for those interested in the mysteries of religious texts and the ways in which they can be interpreted and understood.
+
 ## Triangular Wave
 
 ![a-triangle-sandwich-3](https://github.com/eq19/eq19.github.io/assets/8466209/4dbd4199-685a-4a1a-a0f1-c6d9343349d7)
