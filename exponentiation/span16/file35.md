@@ -3,7 +3,7 @@
 🔨: recycling
 📂: intro
 ---
-# Prime Recycling ζ(s) (syntax)
+# Grand Unified Theory (syntax)
 
 {% include list.liquid all=true %}
 
