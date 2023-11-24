@@ -3,7 +3,7 @@
 🔨: syntax
 📂: intro
 ---
-# Quantum Electrodynamics (lexer)
+# Electromagnetism (lexer)
 
 {% include list.liquid all=true %}
 
