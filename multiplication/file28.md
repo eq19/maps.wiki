@@ -1,6 +1,6 @@
 ---
 💎: 28
-🔨: exchange
+🔨: 105
 📂: intro
 ---
 # Exchange (spin 10)
