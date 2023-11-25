@@ -111,112 +111,8 @@ Dyson introduced the concept in the context of a study of _[certain congruence p
 
 [Young tableaux](https://en.wikipedia.org/wiki/Young_tableau) were introduced by Alfred Young, a mathematician at Cambridge University, in 1900. They were then applied to the study of the symmetric group. Their theory was further developed by many mathematicians, including [W. V. D. Hodge](https://en.wikipedia.org/wiki/Hodge_theory)
 
-### The rank of a partition
 
-By our project, this partition stands as [the prime identity](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity). The tabulation below shows the [2nd prime identity](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot) where the 20 out of the [largest part = 21](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#compositions) goes to [rank = 10](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_10_imaginary-md) via [crank = 20-11 = 9](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#file-18_09_residual-md). These 10 and 9 are associated with the ***[19th prime identitity](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#file-19_root-md)***.
-
-```
-           largest part = 21 → 11+13+12 = 36  →  MEC30
-                        ↓                      |
----+-----+-----+-----+-----+                   ↓
- 1 | 19  | 1   | 20  | 21  |-------------------|-----
----+-----+-----+-----+-----+                   ↓     |
- 2 | 18  | 21  | 39  | 60  |-------------------      |
----+-----+-----+-----+-----+                   |     |
- 3 |{63} | 40  | 103 | 143 |-------------      |     |
----+-----+-----+-----+-----+             |     |     |
- 4 | 37  | 104 | 141 | 245 |-------      |     |     |
----+-----+-----+-----+-----+       |     |     |     |
- 5 | 10* | 142 | 152 | 294 |- 11** | 13  | 12  | 12  | 18
----+-----+-----+-----+-----+       |     |     |     |
- 6 | 24  | 153 | 177 | 332 |-------      |     |     |
----+-----+-----+-----+-----+             |     |     |
- 7 | 75  | 178 | 253 | 431 |-------------      |     |
----+-----+-----+-----+-----+                   |     |
- 8 | 30  | 254 | 284 | 538 |-------------------      |
----+-----+-----+-----+-----+                   ↓     |
- 9 | 1   | 285 | 286 | 571 |-------------------|-----
-===+=====+=====+=====+=====+                   ↓
-45 | 277 |                      ← 11+13+12=36 ←  MEC30
----+-----+                                     |
- ↑
-Note:
-10* stands as the central rank
-11** stands as the central parts
-```
-
-By having a total of 571, the congruence properties is composed in to the last of 20/10 = 2 numbers of 285 and 286 throughout the cumulative sum of [45 objects](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#addition-zone) that are [forming](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-crank-of-a-partition) the _[10x11=110 objects](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#partition-function)_ of ***18th prime identity***.
-
-***(71+6) + (43-6) = 77 + 37 = 11x7 + 30+13-6***
-
-[![Factorization](https://user-images.githubusercontent.com/8466209/228433870-3941279d-4740-4282-8132-f2154673b1ce.png)](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#centralizing)
-
-This scheme of 19 vs 18 stands as our _[19 vs 18 Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)_ while the tensor of 110 objects are obtained by observing centralizing ***the first 20 to 10 objects*** from [polarizing](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot) of 2x11x13=286 objects out of ***the central pair 11 and 13*** within _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_. 
-
-### The crank of a partition
-
-In [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra), this tensor is known as _[eigenvector](https://mathworld.wolfram.com/Eigenvector.html)_, a nonzero vector that changes at most by a scalar factor when that linear transformation is applied to it. The corresponding _[eigenvalues](https://en.wikipedia.org/wiki/Eigenvalues)_ is the factor by which the eigenvector is scaled.
-
->In this shear mapping the red arrow changes direction, but the blue arrow does not. The blue arrow is an eigenvector of this shear mapping because it does not change direction, and since its length is unchanged, its eigenvalue is 1 _([Wikipedia](https://en.wikipedia.org/wiki/Eigenvalues#Overview))_.
-
-[![File:Mona_Lisa_eigenvector_grid](https://user-images.githubusercontent.com/8466209/229377643-ef8d94d0-d8b7-468a-8154-31c8e332edf9.jpg)](https://en.wikipedia.org/wiki/Eigenvalues#Overview)
-
-Dyson discovered that _the eigenvalue_ of these matrices are spaced apart in exactly the same manner as _[Montgomery conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture)_ of the nontrivial zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function). Means it also depends on _Riemann hypotesis_ which is still in a major issue. Similar case left science today many unsolved problems that associated with. 
-
-[![Eigenvectors_of_a_linear_operator](https://user-images.githubusercontent.com/8466209/228168805-ab93185d-4172-4284-8459-040e2f8797d4.gif)](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors#Overview)
-
-The rank cannot be used to prove the theorem combinatorially, Dayson wrote an arithmetical coefficient similar to, but more recondite than, the rank of a partition; and called this hypothetical coefficient as the "crank" of the partition.
-
->The values  p(1),,,,,,p(8)} of the partition function (1, 2, 3, 5, 7, 11, 15, and 22) can be determined by counting the [Young diagrams](https://github.com/eq19/lexer#young-diagrams) for the partitions of the numbers from 1 to 8 _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)))_.
-
-[![image](https://user-images.githubusercontent.com/8466209/230748873-6761c929-261c-429c-bf14-f30851f6a12e.png)](https://arxiv.org/pdf/2302.07971.pdf)
-
-Since 286 has the prime factors of 11 and 13 so it is also the product of the middle two numbers of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_. Therefore, _the eigenvalue_ of the 11 parts also determines the equal size rotation of crank partitions of 13 prime identity.
-
-```
-$True Prime Pairs:
-(5,7), (11,13), (17,19)
- 
-layer | node | sub |  i  |  f
-------+------+-----+----------
-      |      |     |  1  |     ◄-----------------------------
-      |      |  1  +-----+                                   |
-      |  1   |     |  2  | (5)                               |
-      |      |-----+-----+                                   |
-      |      |     |  3  |                                   |
-  1   +------+  2  +-----+----                               |
-      |      |     |  4  |                                   |
-      |      +-----+-----+                                   |
-      |  2   |     |  5  | (7)                               |
-      |      |  3  +-----+                                   |
-      |      |     |  6  |                                   |
-------+------+-----+-----+------                             |
-      |      |     |  7  |                                   |
-      |      |  4  +-----+
-      |  3   |     |  8  | (11) ◄-- 11 parts of rank 10 = 110
-      |      +-----+-----+
-      |      |     |  9  |                                   |
-  2   +------|  5  +-----+-----                              |
-      |      |     |  10 |                                   |
-      |      |-----+-----+                                   |
-      |  4   |     |  11 | (13) ◄----------------------------
-      |      |  6  +-----+
-      |      |     |  12 |
-------+------+-----+-----+-------------------- (36)
-      |      |     |  13 |
-      |      |  7  +-----+
-      |  5   |     |  14 | (17) ◄----------------------------
-      |      |-----+-----+                                   |
-      |      |     |  15 | 0 axis ◄-- partitions of the (13) ◄-- rotation
-  3   +------+  8  +-----+-----                              |
-      |      |     |  16 |      ◄----------------------------
-      |      |-----+-----+
-      |  6   |     |  17 | (19)
-      |      |  9  +-----+
-      |      |     |  18 |
-------|------|-----+-----+-------------------- (72)
-```
-
+Dyson discovered that _the eigenvalue_ of these matrices are spaced apart in exactly the same manner as _[Mo
 Unfortunately the rotation of this eigenvalues deals with [four-dimensional space-time](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space) which was already a big issue. Speculation is that the unfinished book of Ramanujan's partition, series of Dyson's solutions and hugh of Einstein's papers tend to solve it.
 
 >On the other hand, one does not yet have a mathematically complete example of a quantum gauge theory in 4D Space vs Time, nor even a precise definition of quantum gauge theory in four dimensions. Will this change in the 21st century? We hope so! _([Clay Institute's - Official problem description](https://claymath.org/sites/default/files/yangmills.pdf))_.
@@ -247,9 +143,6 @@ The subclasses of partitions develops characters similar to the distribution of 
 >The approach taken is to think of the solutions of an equation as a geometric object. For example, an equation in two variables defines a curve in the plane. More generally, an equation, or system of equations, in two or more variables defines a curve, a surface or some other such object in n-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
 
 ![](https://user-images.githubusercontent.com/8466209/201362034-7a0c83f3-d310-4b92-b3e5-fc1f832693fc.png)
-
-Dyson has many [series of formal solution](https://en.wikipedia.org/wiki/Freeman_Dyson#Dyson_series). An expl
-[![Batch Jacobian](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
 
 This idea was done as the earliest in 1960s by [Swinnerton-Dyer](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#physical-result) using the University of Cambridge Computer Laboratory to get the number of points modulo p (denoted by Np) for a large number of primes p on elliptic curves whose rank was known. 
 
