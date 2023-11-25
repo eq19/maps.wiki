@@ -134,65 +134,6 @@ In 1904 the French mathematician Henri Poincaré asked if the three dimensional 
 
 [![Poincaré Conjecture](https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#replication-fork)
 
-The initial primes that forced the number line into this complex coil. Without a prime number in the outer set of triangles, the number line does not change to an outward course and remains forever contained in the 24 cells shown above.
-
->The minor hexagons form solely from the order, and type, of primes along the number line. Perhaps they have no significance. however, as they do form I suspect they must connect to deeper things in mathematics _([Prime Hexagon](http://www.hexspin.com/minor-hexagons/))_.
-
-![Δ300](https://user-images.githubusercontent.com/36441664/105412087-d0892300-5c66-11eb-9c3e-19d8652b478c.png)
-
-![gif-dribbb](https://user-images.githubusercontent.com/8466209/229562944-94851029-3f80-49e5-a6bc-b4ea0a931d61.gif)
-
-Phi and its members have a pisano period if the resulting fractional numbers are truncated. If one instead rounds to the nearest number, the modular values for the first two terms are flipped compared to the 24th and 25th values as seen below.
-
-[![phi’s cousin, the Fibonacci Series](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
-
-Numbers fill the hexagon by spiraling until a prime number is met, then it jumps to the next minor hexagon and begins to spiral again.  As the numbers continue to fill the field, the other minor hexagons from, purple, cyan and yellow.
-
-***(2112/82) − (576/82) = 24***
-
-![image](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
-```
-layer | node | sub |     i    |   f
-------+------+-----+----------+------                                             ---
-      |      |     |    1,2:1 |  71 (2,3) -------------                            |
-      |      |  1  +----------+                        |                           |
-      |  1   |     |        2 |                        |                          (5) 
-      |      |-----+----------+                        |                           |
-      |      |     |        3 |                        |                           |
-  1   +------+  2  +----------+----                    |                          ---
-      |      |     |        4 |                        |                           |
-      |      +-----+----------+                        |                           |
-      |  2   |     |        5 |                        |                          (7) 
-289   |      |  3  +----------+                        |                           |
-|     |      |     |        6 |                        | {6®}                      |
-------+------+-----+----------+------      } (36)      | ↓                        ---
-      |      |     |     11:7√| 50/10+9 (20) ----› ¤ √ | 29=MEC30 - Δ1             |
-      |      |  4  +----------+                        | ↓                         |
-      |  3   |     |     12:8√| 9+60+40 (26) √ --      | from 329-40 √           (11) 
-      |      +-----+----------+                  |     | ↓ lagging                 |
-      |      |     |     13:9√| 9+60 (27) √      | {2®} from 168 (Triangular) √    |
-  2   +------|  5  +----------+-----             |     | ↓ leading                ---
-      |      |     |    14:10√| 9+60+40 (28) √ --      | goes to 329 √             |
-      |      |-----+----------+                        |                           |
-      |  4   |     | 15,18:11√| 71 (29,30,31,32) ------                          (13)
-329   |      |  6  +----------+                                                    |
-|     |      |     |    19:12√| {70} (36)                                          |
-------+------+-----+----------+------------------                                 ---
-      |      |     |    20:13√| (20-11)x10 (38) ‹- ¤ √                             |
-      |      |  7  +----------+                                                    |
-      |  5   |     |       14 |                                                  (17) 
-      |      |-----+----------+                                                    |
-      |      |     |       15 |                                                    |
-  3   +------+  8  +----------+-----                                              ---
-      |      |     |       16 |                                                    |
-      |      |-----+----------+                                                    |
-      |  6   |     |    28:17√| 100(50)                                          (19) 
-168   |      |  9  +----------+                                                    |
-|     |      |     |    29:18√| 50(68)                                             |
-------|------|-----+----------+------                                             ---
-```
-
-## Prime factor abundances
 
 The genetic material of a cell or an organism refers to those materials found in the nucleus, mitochondria and cytoplasm, which play a fundamental role in determining the structure of cell substances and capable of self-propagating and variation.
 
