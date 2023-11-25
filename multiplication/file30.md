@@ -1,6 +1,6 @@
 ---
 💎: 30
-🔨: manifest
+🔨: 103
 📂: spacetime
 ---
 # Manifest (spin 12)
