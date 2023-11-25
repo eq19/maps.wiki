@@ -1,3 +1,8 @@
+---
+💎: 0
+🔨: 30
+📂: intro
+---
 # [Prime Identity](https://eq19.com/)
 
 Here we would like to compile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
