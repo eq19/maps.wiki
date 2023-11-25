@@ -1,6 +1,6 @@
 ---
 💎: 33
-🔨: syntax
+🔨: [16,17,18]
 📂: intro
 ---
 # Electromagnetism (lexer)
