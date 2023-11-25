@@ -248,32 +248,7 @@ The subclasses of partitions develops characters similar to the distribution of 
 
 ![](https://user-images.githubusercontent.com/8466209/201362034-7a0c83f3-d310-4b92-b3e5-fc1f832693fc.png)
 
-Dyson has many [series of formal solution](https://en.wikipedia.org/wiki/Freeman_Dyson#Dyson_series). An explicitly time-dependent _[Schrödinger equation](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#schr%C3%B6dinger-equation)_ by iteration, and the time-ordering operator {T} as entity of basic importance of quantum mechanics, are also named after Dyson .
-
-### Relation to the primes
-
-The Ulam spiral or prime spiral is a graphical depiction of the set of prime numbers, devised by mathematician Stanisław Ulam in 1963 and popularized in Martin Gardner's Mathematical Games column in Scientific American a short time later.
-
->Both Ulam and Gardner noted that the existence of such prominent lines ***is not unexpected***, as lines in the spiral correspond to quadratic polynomials, and certain such polynomials, such as Euler's prime-generating polynomial x²-x+41, are believed to produce a high density of prime numbers. Nevertheless, the Ulam spiral is connected with **major unsolved problems** in number theory such as Landau's problems _([Wikipedia](https://en.wikipedia.org/wiki/Ulam_spiral))_.
-
-[![prime Sacks_spiral](https://user-images.githubusercontent.com/8466209/229820606-b2bbd7fb-3300-4507-8080-fb27ed6fd512.png)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sacks_spiral.svg/120px-Sacks_spiral.svg.png)
-
-According to the results of Princeton University USA in 1972, the distribution of the prime numbers shows in the Riemann zeta function between the position of its complex zeros and middle axis is identical with the rotation curve of energy distribution. 
-
-***37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)***
-
-![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
-
-In the second opposing member, the position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position 11 as a prime number is now forced to determine _a new axis-symmetrical zero position_.
-
->Note that when 77 contains 'Lucky 7 and 11' as prime factors it is also the product of the middle two numbers of this sequence (11*7 = 77) _([Prime Curios!](https://t5k.org/curios/page.php/77.html))_.
-
-![MEC30 Localization](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
-
-When the subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent .
-
->It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. You would first flatten out its axes into a matrix, and flatten out the gradient into a vector _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_. 
-
+Dyson has many [series of formal solution](https://en.wikipedia.org/wiki/Freeman_Dyson#Dyson_series). An expl
 [![Batch Jacobian](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
 
 This idea was done as the earliest in 1960s by [Swinnerton-Dyer](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#physical-result) using the University of Cambridge Computer Laboratory to get the number of points modulo p (denoted by Np) for a large number of primes p on elliptic curves whose rank was known. 
@@ -283,6 +258,7 @@ This idea was done as the earliest in 1960s by [Swinnerton-Dyer](https://gist.gi
 [![The Birch and Swinnerton-Dyer conjecture ](https://user-images.githubusercontent.com/8466209/218376819-e17c97cf-1f1d-4363-a1ce-2b1c355591c3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rational-vs-irrational)
 
 It is stated that Np for a curve E with rank r obeys an asymptotic law and is still remain unsolved. Thus it would mean that using Euler's identity to get a definite pattern of prime distribution is still a long way to go.
+
 ## Section layers
 
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
