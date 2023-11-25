@@ -1,6 +1,6 @@
 ---
 💎: 27
-🔨: recycling
+🔨: 106
 📂: intro
 ---
 # Recycling (spin 9)
