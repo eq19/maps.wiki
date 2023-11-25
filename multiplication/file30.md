@@ -128,6 +128,111 @@ On the other hand, one does not yet have a mathematically complete example of a 
 
 More generally, the central problem is to determine when an equation in n-dimensional space has solutions. However at this point, we finaly found that the prime distribution has something to do with _[the subclasses of rank and crank partitions](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-subclasses-of-each-partitions)_.
 
+In 1904 the French mathematician Henri Poincaré asked if the three dimensional sphere is characterized as the unique simply connected three manifold. This question, the Poincaré conjecture, was a special case of Thurston's geometrization conjecture. 
+
+>Perelman's proof tells us that every three manifold is built from a set of standard pieces, each with one of eight well-understood geometries _([ClayMath Institute](https://www.claymath.org/millennium-problems/poincar%C3%A9-conjecture))_.
+
+[![Poincaré Conjecture](https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#replication-fork)
+
+The initial primes that forced the number line into this complex coil. Without a prime number in the outer set of triangles, the number line does not change to an outward course and remains forever contained in the 24 cells shown above.
+
+>The minor hexagons form solely from the order, and type, of primes along the number line. Perhaps they have no significance. however, as they do form I suspect they must connect to deeper things in mathematics _([Prime Hexagon](http://www.hexspin.com/minor-hexagons/))_.
+
+![Δ300](https://user-images.githubusercontent.com/36441664/105412087-d0892300-5c66-11eb-9c3e-19d8652b478c.png)
+
+![gif-dribbb](https://user-images.githubusercontent.com/8466209/229562944-94851029-3f80-49e5-a6bc-b4ea0a931d61.gif)
+
+Phi and its members have a pisano period if the resulting fractional numbers are truncated. If one instead rounds to the nearest number, the modular values for the first two terms are flipped compared to the 24th and 25th values as seen below.
+
+[![phi’s cousin, the Fibonacci Series](https://user-images.githubusercontent.com/8466209/229198281-8dbd72fb-cd0b-46c3-8a2c-ddc66107333e.png)](https://www.hexspin.com/phi-not-pi-and-why-i-truncate-to-determine-integer-values/)
+
+Numbers fill the hexagon by spiraling until a prime number is met, then it jumps to the next minor hexagon and begins to spiral again.  As the numbers continue to fill the field, the other minor hexagons from, purple, cyan and yellow.
+
+***(2112/82) − (576/82) = 24***
+
+![image](https://user-images.githubusercontent.com/8466209/226644534-00cf4fe3-04f9-4b28-8a8b-674bcf4bd585.png)
+```
+layer | node | sub |     i    |   f
+------+------+-----+----------+------                                             ---
+      |      |     |    1,2:1 |  71 (2,3) -------------                            |
+      |      |  1  +----------+                        |                           |
+      |  1   |     |        2 |                        |                          (5) 
+      |      |-----+----------+                        |                           |
+      |      |     |        3 |                        |                           |
+  1   +------+  2  +----------+----                    |                          ---
+      |      |     |        4 |                        |                           |
+      |      +-----+----------+                        |                           |
+      |  2   |     |        5 |                        |                          (7) 
+289   |      |  3  +----------+                        |                           |
+|     |      |     |        6 |                        | {6®}                      |
+------+------+-----+----------+------      } (36)      | ↓                        ---
+      |      |     |     11:7√| 50/10+9 (20) ----› ¤ √ | 29=MEC30 - Δ1             |
+      |      |  4  +----------+                        | ↓                         |
+      |  3   |     |     12:8√| 9+60+40 (26) √ --      | from 329-40 √           (11) 
+      |      +-----+----------+                  |     | ↓ lagging                 |
+      |      |     |     13:9√| 9+60 (27) √      | {2®} from 168 (Triangular) √    |
+  2   +------|  5  +----------+-----             |     | ↓ leading                ---
+      |      |     |    14:10√| 9+60+40 (28) √ --      | goes to 329 √             |
+      |      |-----+----------+                        |                           |
+      |  4   |     | 15,18:11√| 71 (29,30,31,32) ------                          (13)
+329   |      |  6  +----------+                                                    |
+|     |      |     |    19:12√| {70} (36)                                          |
+------+------+-----+----------+------------------                                 ---
+      |      |     |    20:13√| (20-11)x10 (38) ‹- ¤ √                             |
+      |      |  7  +----------+                                                    |
+      |  5   |     |       14 |                                                  (17) 
+      |      |-----+----------+                                                    |
+      |      |     |       15 |                                                    |
+  3   +------+  8  +----------+-----                                              ---
+      |      |     |       16 |                                                    |
+      |      |-----+----------+                                                    |
+      |  6   |     |    28:17√| 100(50)                                          (19) 
+168   |      |  9  +----------+                                                    |
+|     |      |     |    29:18√| 50(68)                                             |
+------|------|-----+----------+------                                             ---
+```
+
+## Prime factor abundances
+
+The genetic material of a cell or an organism refers to those materials found in the nucleus, mitochondria and cytoplasm, which play a fundamental role in determining the structure of cell substances and capable of self-propagating and variation.
+
+![The genetic material](https://user-images.githubusercontent.com/36441664/160698918-395f9ba0-0c2f-418d-a2e2-b1bbbbbe058c.jpg)
+
+![torus](https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png)
+
+Spirals following other tilings of the plane also generate lines rich in prime numbers, for example hexagonal spirals. Hexagonal number spiral with prime numbers in green and more highly composite numbers in darker shades of blue.
+
+![default](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)
+
+### Ricci Flow
+
+Finite collections of objects are considered 0-dimensional. Objects that are "dragged" versions of zero-dimensional objects are then called one-dimensional. Similarly, objects which are dragged one-dimensional objects are two-dimensional, and so on. 
+
+>The basic ideas leading up to this result (including the dimension invariance theorem, domain invariance theorem, and Lebesgue covering dimension) were developed by **Poincaré**, Brouwer, Lebesgue, Urysohn, and Menger _([MathWorld](https://mathworld.wolfram.com/Dimension.html))_.
+
+![default](https://user-images.githubusercontent.com/8466209/221333839-bd4edd90-9996-49a3-9d4d-20f7997004c3.png)
+
+The Ricci flow is a pde for evolving the metric tensor in a Riemannian manifold to make it “rounder”, in the hope that one may draw topological conclusions from the existence of such “round” metrics.
+
+>Poincaré hypothesized that if such a space has the additional property that each loop in the space can be continuously tightened to a point, then it is necessarily a three-dimensional sphere _([Wikipedia](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture))_
+
+![default](https://user-images.githubusercontent.com/8466209/222646190-34a8dc8b-f8f2-4a6c-b06e-5612aa00e754.png)
+
+The Ricci Flow method has now been _[developed](http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7)_ not only in to geometric but also to the conversion of facial shapes in three (3) dimensions to computer data. A big leap in the field of AI ([Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)). No wonder now all the science leads to it.
+
+![](https://user-images.githubusercontent.com/36441664/88372848-e5bcec00-cdc0-11ea-8b8a-09b579a257f9.png)
+
+So what we've discussed on this wiki is entirely nothing but an embodiment of this solved [Poincare Conjecture](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture). This is the one placed with id: 10 (ten) which stands as the basic algorithm of _[π(10)=(2,3,5,7)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#lexer-vs-parser)_.
+
+[![Poincaré Conjecture](https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg)](https://www.claymath.org/millennium-problems/poincar%C3%A9-conjecture)
+
+Many relevant topics, such as trustworthiness, explainability, and ethics are characterized by implicit anthropocentric and anthropomorphistic conceptions and, for instance, the pursuit of human-like intelligence.
+
+>AI is one of the most debated subjects of today and there seems little common understanding concerning the differences and similarities of human intelligence and artificial intelligence _([Human vs AI](https://www.frontiersin.org/articles/10.3389/frai.2021.622364/full))_.
+
+![](https://user-images.githubusercontent.com/8466209/200475393-f3e42f0b-d291-4f17-93c4-9bec6e6943de.png)
+
+Despite of any debated subjects regarding _Human vs AI_, the said AI would not even close to the ability of human brain without undertanding of _[GAP](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4)_ functionality between left and right of the human brain. Let's find it in details on further discussion.
 ## Section layers
 
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
