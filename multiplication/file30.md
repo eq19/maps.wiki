@@ -14,19 +14,25 @@ It is stated by _[DE102011101032A9](https://patents.google.com/patent/DE10201110
 
 In number theory, ***[the partition functionp(n) ](https://en.wikipedia.org/wiki/Partition_function_(number_theory))*** represents the number of possible partitions of a non-negative integer n. Integers can be considered either in themselves or as solutions to equations (_[Diophantine geometry](https://en.wikipedia.org/wiki/Diophantine_geometry)_).
 
->The central problem is to determine when a Diophantine equation has solutions, and if it does, how many. Two examples of an elliptic curve, that is, a curve of genus 1 having at least ***one rational point***. Either graph can be seen as a slice of a torus in four-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
+```note
+The central problem is to determine when a Diophantine equation has solutions, and if it does, how many. Two examples of an elliptic curve, that is, a curve of genus 1 having at least ***one rational point***. Either graph can be seen as a slice of a torus in four-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
+```
 
 [![Number theory](https://user-images.githubusercontent.com/8466209/227834941-50c822bc-a5b5-47df-82c1-6df288aa24ef.png)](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry)
 
 One of the main reason is that one does not yet have a mathematically complete example of a quantum gauge theory in four-dimensional space-time. It is even a sign that Einstein’s equations on the energy of empty space are somehow incomplete.
 
->Throughout his life, Einstein published hundreds of books and articles. He published more than 300 scientific papers and 150 non-scientific ones. On 5 December 2014, universities and archives announced the release of Einstein's papers, comprising more than 30,000 unique documents _([Wikipedia](https://en.wikipedia.org/wiki/Albert_Einstein#Scientific_career))_.
+```note
+Throughout his life, Einstein published hundreds of books and articles. He published more than 300 scientific papers and 150 non-scientific ones. On 5 December 2014, universities and archives announced the release of Einstein's papers, comprising more than 30,000 unique documents _([Wikipedia](https://en.wikipedia.org/wiki/Albert_Einstein#Scientific_career))_.
+```
 
 ![default](https://user-images.githubusercontent.com/8466209/227863531-b8b9a02a-148c-4048-b7cb-1d1ff820b6be.png)
 
 Dyson introduced the concept in the context of a study of _[certain congruence properties](https://en.wikipedia.org/wiki/Ramanujan%27s_congruences)_ of the partition function discovered by the mathematician Srinivasa Ramanujan who the one that found the interesting behaviour of the [taxicab number 1729](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity).
 
->In _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#number-theory)_ and combinatorics, [rank of a partition](https://en.wikipedia.org/wiki/Rank_of_a_partition) of a positive integer is a certain integer associated with the partition meanwhile the [crank of a partition](https://en.wikipedia.org/wiki/Crank_of_a_partition) of an integer is a certain integer associated with that partition _([Wikipedia](https://en.wikipedia.org/wiki/Freeman_Dyson#Crank_of_a_partition))_.
+```note
+In _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#number-theory)_ and combinatorics, [rank of a partition](https://en.wikipedia.org/wiki/Rank_of_a_partition) of a positive integer is a certain integer associated with the partition meanwhile the [crank of a partition](https://en.wikipedia.org/wiki/Crank_of_a_partition) of an integer is a certain integer associated with that partition _([Wikipedia](https://en.wikipedia.org/wiki/Freeman_Dyson#Crank_of_a_partition))_.
+```
 
 [![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Freeman_Dyson#Rank_of_a_partition)
 
@@ -114,7 +120,9 @@ Dyson introduced the concept in the context of a study of _[certain congruence p
 Dyson discovered that _the eigenvalue_ of these matrices are spaced apart in exactly the same manner as _[Mo
 Unfortunately the rotation of this eigenvalues deals with [four-dimensional space-time](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space) which was already a big issue. Speculation is that the unfinished book of Ramanujan's partition, series of Dyson's solutions and hugh of Einstein's papers tend to solve it.
 
->On the other hand, one does not yet have a mathematically complete example of a quantum gauge theory in 4D Space vs Time, nor even a precise definition of quantum gauge theory in four dimensions. Will this change in the 21st century? We hope so! _([Clay Institute's - Official problem description](https://claymath.org/sites/default/files/yangmills.pdf))_.
+```note
+On the other hand, one does not yet have a mathematically complete example of a quantum gauge theory in 4D Space vs Time, nor even a precise definition of quantum gauge theory in four dimensions. Will this change in the 21st century? We hope so! _([Clay Institute's - Official problem description](https://claymath.org/sites/default/files/yangmills.pdf))_.
+```
 
 [![Geometry of 4D rotations](https://user-images.githubusercontent.com/8466209/229301443-d3b4d5a1-a586-40cd-a6a3-515bb2808335.png)](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space#Geometry_of_4D_rotations)
 
@@ -126,10 +134,11 @@ The above scheme is also applied in to our project sections which is consists of
 
 [![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)
 
-
 Dayson introduced the idea of rank of a partition to accomplish the task he set for himself. He made the following conjectures which were proved in 1954 by _[Peter Swinnerton-Dyer](https://en.wikipedia.org/wiki/Peter_Swinnerton-Dyer)_ an English mathematician specialising in _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#number-theory)_.
 
->Dayson's friend the neurologist and author Oliver Sacks said: "A favourite word of Freeman's about doing science and being creative is the word ***subversive*** (tending or intending to subvert or overthrow, destroy, or undermine an established or existing system, especially a legally constituted or a set of beliefs), and he's done that all his life _([Wikipedia](https://en.wikipedia.org/wiki/Freeman_Dyson#Biography))_.
+```note
+Dayson's friend the neurologist and author Oliver Sacks said: "A favourite word of Freeman's about doing science and being creative is the word ***subversive*** (tending or intending to subvert or overthrow, destroy, or undermine an established or existing system, especially a legally constituted or a set of beliefs), and he's done that all his life _([Wikipedia](https://en.wikipedia.org/wiki/Freeman_Dyson#Biography))_.
+```
 
 ```
 N(0, 5, 5n + 4) = N(1, 5, 5n + 4) = N(2, 5, 5n + 4) = N(3, 5, 5n + 4) = N(4, 5, 5n + 4)
@@ -138,19 +147,25 @@ N(0, 7, 7n + 5) = N(1, 7, 7n + 5) = N(2, 7, 7n + 5) = . . . = N(6, 7, 7n + 5)
 
 The concepts of rank and crank can both be used to classify partitions of certain integers into subclasses of equal size. The two concepts produce different subclasses of partitions. This is illustrated in the following two tables.
 
->Although not in the form that Dayson have defined, it was found that the last problem on which Ramanujan worked on before his death was cranks. Berndt and his coauthors have given substantial evidence that Ramanujan knew about the function _([Wikipedia](https://en.wikipedia.org/wiki/Crank_of_a_partition#Ramanujan_and_cranks))_.
+```note
+Although not in the form that Dayson have defined, it was found that the last problem on which Ramanujan worked on before his death was cranks. Berndt and his coauthors have given substantial evidence that Ramanujan knew about the function _([Wikipedia](https://en.wikipedia.org/wiki/Crank_of_a_partition#Ramanujan_and_cranks))_.
+```
 
 [![default](https://user-images.githubusercontent.com/8466209/228412737-ab2f87a4-cdb1-4dc6-9a8c-907edef0ed19.png)](https://en.wikipedia.org/wiki/Crank_of_a_partition#Basic_result)
 
 The subclasses of partitions develops characters similar to the distribution of prime numbers. This results in a fundamental causal relation to the primes, systemically the products are entered into the position system.   
 
->The approach taken is to think of the solutions of an equation as a geometric object. For example, an equation in two variables defines a curve in the plane. More generally, an equation, or system of equations, in two or more variables defines a curve, a surface or some other such object in n-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
+```note
+The approach taken is to think of the solutions of an equation as a geometric object. For example, an equation in two variables defines a curve in the plane. More generally, an equation, or system of equations, in two or more variables defines a curve, a surface or some other such object in n-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
+```
 
 ![](https://user-images.githubusercontent.com/8466209/201362034-7a0c83f3-d310-4b92-b3e5-fc1f832693fc.png)
 
 This idea was done as the earliest in 1960s by [Swinnerton-Dyer](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#physical-result) using the University of Cambridge Computer Laboratory to get the number of points modulo p (denoted by Np) for a large number of primes p on elliptic curves whose rank was known. 
 
->From these numerical results ***the conjecture predicts that the data should form a line of slope equal to the rank of the curve***, which is 1 in this case drawn in red in red on the graph _([Wikipedia](https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture#Current_status))_.
+```note
+From these numerical results ***the conjecture predicts that the data should form a line of slope equal to the rank of the curve***, which is 1 in this case drawn in red in red on the graph _([Wikipedia](https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture#Current_status))_.
+```
 
 [![The Birch and Swinnerton-Dyer conjecture ](https://user-images.githubusercontent.com/8466209/218376819-e17c97cf-1f1d-4363-a1ce-2b1c355591c3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rational-vs-irrational)
 
