@@ -130,20 +130,13 @@ More generally, the central problem is to determine when an equation in n-dimens
 
 In 1904 the French mathematician Henri Poincaré asked if the three dimensional sphere is characterized as the unique simply connected three manifold. This question, the Poincaré conjecture, was a special case of Thurston's geometrization conjecture. 
 
->Perelman's proof tells us that every three manifold is built from a set of standard pieces, each with one of eight well-understood geometries _([ClayMath Institute](https://www.claymath.org/millennium-problems/poincar%C3%A9-conjecture))_.
+```note
+Perelman's proof tells us that every three manifold is built from a set of standard pieces, each with one of eight well-understood geometries _([ClayMath Institute](https://www.claymath.org/millennium-problems/poincar%C3%A9-conjecture))_.
+```
 
 [![Poincaré Conjecture](https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#replication-fork)
 
-
-The genetic material of a cell or an organism refers to those materials found in the nucleus, mitochondria and cytoplasm, which play a fundamental role in determining the structure of cell substances and capable of self-propagating and variation.
-
-![The genetic material](https://user-images.githubusercontent.com/36441664/160698918-395f9ba0-0c2f-418d-a2e2-b1bbbbbe058c.jpg)
-
 ![torus](https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png)
-
-Spirals following other tilings of the plane also generate lines rich in prime numbers, for example hexagonal spirals. Hexagonal number spiral with prime numbers in green and more highly composite numbers in darker shades of blue.
-
-![default](https://upload.wikimedia.org/wikipedia/commons/2/25/Hexgrid_prime_number_spiral.svg)
 
 ### Ricci Flow
 
@@ -165,15 +158,14 @@ The Ricci Flow method has now been _[developed](http://engine.scichina.com/publi
 
 So what we've discussed on this wiki is entirely nothing but an embodiment of this solved [Poincare Conjecture](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture). This is the one placed with id: 10 (ten) which stands as the basic algorithm of _[π(10)=(2,3,5,7)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#lexer-vs-parser)_.
 
+```note
+Many relevant topics, such as trustworthiness, explainability, and ethics are characterized by implicit anthropocentric and anthropomorphistic conceptions and, for instance, the pursuit of human-like intelligence. AI is one of the most debated subjects of today and there seems little common understanding concerning the differences and similarities of human intelligence and artificial intelligence _([Human vs AI](https://www.frontiersin.org/articles/10.3389/frai.2021.622364/full))_.
+```
+
 [![Poincaré Conjecture](https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg)](https://www.claymath.org/millennium-problems/poincar%C3%A9-conjecture)
 
-Many relevant topics, such as trustworthiness, explainability, and ethics are characterized by implicit anthropocentric and anthropomorphistic conceptions and, for instance, the pursuit of human-like intelligence.
-
->AI is one of the most debated subjects of today and there seems little common understanding concerning the differences and similarities of human intelligence and artificial intelligence _([Human vs AI](https://www.frontiersin.org/articles/10.3389/frai.2021.622364/full))_.
-
-![](https://user-images.githubusercontent.com/8466209/200475393-f3e42f0b-d291-4f17-93c4-9bec6e6943de.png)
-
 Despite of any debated subjects regarding _Human vs AI_, the said AI would not even close to the ability of human brain without undertanding of _[GAP](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4)_ functionality between left and right of the human brain. Let's find it in details on further discussion.
+
 ## Section layers
 
 The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
