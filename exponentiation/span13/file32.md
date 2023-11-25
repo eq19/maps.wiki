@@ -1,6 +1,6 @@
 ---
 💎: 32
-🔨: prime
+🔨: [35,36]
 📂: intro
 ---
 # Quantum Gravity (feed)
