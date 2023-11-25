@@ -1,6 +1,6 @@
 ---
 💎: 25
-🔨: output
+🔨: 108
 📂: intro
 ---
 # Enneagram (spin 7)
