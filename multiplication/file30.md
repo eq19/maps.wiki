@@ -10,6 +10,28 @@ The five (5) of integer number partitions shows a profound connection between th
 
 It is stated by _[DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en)_ that using Euler's identity, the [MEC30 standard](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#eulers-identity) is more accurately than a measurement. The distribution of prime numbers is a central point of study in _[number theory](https://en.wikipedia.org/wiki/Number_theory)_. So let's start from there.
 
+## Rational Objects
+
+In number theory, ***[the partition functionp(n) ](https://en.wikipedia.org/wiki/Partition_function_(number_theory))*** represents the number of possible partitions of a non-negative integer n. Integers can be considered either in themselves or as solutions to equations (_[Diophantine geometry](https://en.wikipedia.org/wiki/Diophantine_geometry)_).
+
+>The central problem is to determine when a Diophantine equation has solutions, and if it does, how many. Two examples of an elliptic curve, that is, a curve of genus 1 having at least ***one rational point***. Either graph can be seen as a slice of a torus in four-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
+
+[![Number theory](https://user-images.githubusercontent.com/8466209/227834941-50c822bc-a5b5-47df-82c1-6df288aa24ef.png)](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry)
+
+One of the main reason is that one does not yet have a mathematically complete example of a quantum gauge theory in four-dimensional space-time. It is even a sign that Einstein’s equations on the energy of empty space are somehow incomplete.
+
+>Throughout his life, Einstein published hundreds of books and articles. He published more than 300 scientific papers and 150 non-scientific ones. On 5 December 2014, universities and archives announced the release of Einstein's papers, comprising more than 30,000 unique documents _([Wikipedia](https://en.wikipedia.org/wiki/Albert_Einstein#Scientific_career))_.
+
+![default](https://user-images.githubusercontent.com/8466209/227863531-b8b9a02a-148c-4048-b7cb-1d1ff820b6be.png)
+
+Dyson introduced the concept in the context of a study of _[certain congruence properties](https://en.wikipedia.org/wiki/Ramanujan%27s_congruences)_ of the partition function discovered by the mathematician Srinivasa Ramanujan who the one that found the interesting behaviour of the [taxicab number 1729](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity).
+
+>In _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#number-theory)_ and combinatorics, [rank of a partition](https://en.wikipedia.org/wiki/Rank_of_a_partition) of a positive integer is a certain integer associated with the partition meanwhile the [crank of a partition](https://en.wikipedia.org/wiki/Crank_of_a_partition) of an integer is a certain integer associated with that partition _([Wikipedia](https://en.wikipedia.org/wiki/Freeman_Dyson#Crank_of_a_partition))_.
+
+[![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Freeman_Dyson#Rank_of_a_partition)
+
+[Young tableaux](https://en.wikipedia.org/wiki/Young_tableau) were introduced by Alfred Young, a mathematician at Cambridge University, in 1900. They were then applied to the study of the symmetric group. Their theory was further developed by many mathematicians, including [W. V. D. Hodge](https://en.wikipedia.org/wiki/Hodge_theory)
+
 ```
   Sub  | i  |     β | f   
 =======+====+=======+=======  ===   ===   ===   ===   ===   ===
@@ -89,29 +111,6 @@ It is stated by _[DE102011101032A9](https://patents.google.com/patent/DE10201110
 =======+====+=======+====                             ====  ----
 ```
 
-## Rational Objects
-
-In number theory, ***[the partition functionp(n) ](https://en.wikipedia.org/wiki/Partition_function_(number_theory))*** represents the number of possible partitions of a non-negative integer n. Integers can be considered either in themselves or as solutions to equations (_[Diophantine geometry](https://en.wikipedia.org/wiki/Diophantine_geometry)_).
-
->The central problem is to determine when a Diophantine equation has solutions, and if it does, how many. Two examples of an elliptic curve, that is, a curve of genus 1 having at least ***one rational point***. Either graph can be seen as a slice of a torus in four-dimensional space _([Wikipedia](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry))_.
-
-[![Number theory](https://user-images.githubusercontent.com/8466209/227834941-50c822bc-a5b5-47df-82c1-6df288aa24ef.png)](https://en.wikipedia.org/wiki/Number_theory#Diophantine_geometry)
-
-One of the main reason is that one does not yet have a mathematically complete example of a quantum gauge theory in four-dimensional space-time. It is even a sign that Einstein’s equations on the energy of empty space are somehow incomplete.
-
->Throughout his life, Einstein published hundreds of books and articles. He published more than 300 scientific papers and 150 non-scientific ones. On 5 December 2014, universities and archives announced the release of Einstein's papers, comprising more than 30,000 unique documents _([Wikipedia](https://en.wikipedia.org/wiki/Albert_Einstein#Scientific_career))_.
-
-![default](https://user-images.githubusercontent.com/8466209/227863531-b8b9a02a-148c-4048-b7cb-1d1ff820b6be.png)
-
-Dyson introduced the concept in the context of a study of _[certain congruence properties](https://en.wikipedia.org/wiki/Ramanujan%27s_congruences)_ of the partition function discovered by the mathematician Srinivasa Ramanujan who the one that found the interesting behaviour of the [taxicab number 1729](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#prime-identity).
-
->In _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#number-theory)_ and combinatorics, [rank of a partition](https://en.wikipedia.org/wiki/Rank_of_a_partition) of a positive integer is a certain integer associated with the partition meanwhile the [crank of a partition](https://en.wikipedia.org/wiki/Crank_of_a_partition) of an integer is a certain integer associated with that partition _([Wikipedia](https://en.wikipedia.org/wiki/Freeman_Dyson#Crank_of_a_partition))_.
-
-[![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Freeman_Dyson#Rank_of_a_partition)
-
-[Young tableaux](https://en.wikipedia.org/wiki/Young_tableau) were introduced by Alfred Young, a mathematician at Cambridge University, in 1900. They were then applied to the study of the symmetric group. Their theory was further developed by many mathematicians, including [W. V. D. Hodge](https://en.wikipedia.org/wiki/Hodge_theory)
-
-
 Dyson discovered that _the eigenvalue_ of these matrices are spaced apart in exactly the same manner as _[Mo
 Unfortunately the rotation of this eigenvalues deals with [four-dimensional space-time](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space) which was already a big issue. Speculation is that the unfinished book of Ramanujan's partition, series of Dyson's solutions and hugh of Einstein's papers tend to solve it.
 
@@ -121,7 +120,12 @@ Unfortunately the rotation of this eigenvalues deals with [four-dimensional spac
 
 More generally, the central problem is to determine when an equation in n-dimensional space has solutions. However at this point, we finaly found that the prime distribution has something to do with _[the subclasses of rank and crank partitions](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-subclasses-of-each-partitions)_.
 
-## The subclasses of each partitions
+## Section layers
+
+The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
+
+[![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)
+
 
 Dayson introduced the idea of rank of a partition to accomplish the task he set for himself. He made the following conjectures which were proved in 1954 by _[Peter Swinnerton-Dyer](https://en.wikipedia.org/wiki/Peter_Swinnerton-Dyer)_ an English mathematician specialising in _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#number-theory)_.
 
@@ -151,39 +155,3 @@ This idea was done as the earliest in 1960s by [Swinnerton-Dyer](https://gist.gi
 [![The Birch and Swinnerton-Dyer conjecture ](https://user-images.githubusercontent.com/8466209/218376819-e17c97cf-1f1d-4363-a1ce-2b1c355591c3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#rational-vs-irrational)
 
 It is stated that Np for a curve E with rank r obeys an asymptotic law and is still remain unsolved. Thus it would mean that using Euler's identity to get a definite pattern of prime distribution is still a long way to go.
-
-## Section layers
-
-The above scheme is also applied in to our project sections which is consists of four (4) zones, the 1st- layer covers addition and multiplication zones, the rest are single zones.
-
-[![Section layers](https://user-images.githubusercontent.com/8466209/260024883-f0246ce7-0a26-40a6-bc6f-4fcca4a6f1a4.png)](https://www.eq19.com/#eulers-identity)
-
-This way will also be our approach to _[Euler's identity](https://www.eq19.com/#eulers-identity)_ showing **two distinc halves** of (Δ1) from middle 0 in [The Primes Platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform).
-
-```tip
-When we multiply 114 minor hexagons again by six (6) minus the duplicaton within those layers we got 114x6-30-30-5 = 684-65 which is also 619. So what. Are these **30,30, 5** also related with **(Δ1)**?
-```
-
-[![Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://www.eq19.com/addition/file02.html)
-
-Base on the above streching on 18s structure and repeating on MEC30 it is clear that there will be a residual vector by the higher primes. So where would they go?
-
-```note
-The position 19 in the second term gives a redundant value of the template 7 of 7 × 7 = 49. The opposite prime position of the 19 is 11. So in this second term the 11th-prime number 31 is now forced to determine ***a new axis-symmetrical zero position***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en))_ 
-```
-
-***37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)***
-
-![image](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
-
-You may find that the axis repeats by ***3 (three) folded layers*** of MEC30 which resulting ***eight (8) prime pairs*** in an opposite arragement of ***primes 29 and 89***.
-
-```note
-We call this double strand a convolution, which results in an opposite arrangement. It represents the natural vibration, thus also the redundant vibrations in the energy transfer. In the 6 For example, in the graph, the even number 60 is folded. At folding of the even number 60 6 result in ***8 prime pairs***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en))_
-```
-
-***89^2 - 1 = 7920 = 22 x 360 = 66 x 120 = (168 - 102) x 120***
-
-[![partition level of 29 and 89](https://user-images.githubusercontent.com/8466209/244139208-378b2229-c3e8-4f1f-8829-dee6687348fb.png)](https://www.eq19.com/exponentiation/)
-
-This (Δ1) scheme is actually [the quantum way](https://github.com/eq19) of our project algorithm.<br>Let's discuss about where this (Δ1) is actually coming from.
