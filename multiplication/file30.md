@@ -118,15 +118,17 @@ In _[number theory](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3e
 ```
 
 Dyson discovered that _the eigenvalue_ of these matrices are spaced apart in exactly the same manner as _[Mo
-Unfortunately the rotation of this eigenvalues deals with [four-dimensional space-time](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space) which was already a big issue. Speculation is that the unfinished book of Ramanujan's partition, series of Dyson's solutions and hugh of Einstein's papers tend to solve it.
+Unfortunately the rotation of this eigenvalues deals with [four-dimensional space-time](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space) which was already a big issue.
+
+![torus](https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png)
+
+Speculation is that the unfinished book of Ramanujan's partition, series of Dyson's solutions and hugh of Einstein's papers tend to solve it.
 
 ```note
 On the other hand, one does not yet have a mathematically complete example of a quantum gauge theory in 4D Space vs Time, nor even a precise definition of quantum gauge theory in four dimensions. Will this change in the 21st century? We hope so! _([Clay Institute's - Official problem description](https://claymath.org/sites/default/files/yangmills.pdf))_.
 ```
 
 [![Geometry of 4D rotations](https://user-images.githubusercontent.com/8466209/229301443-d3b4d5a1-a586-40cd-a6a3-515bb2808335.png)](https://en.wikipedia.org/wiki/Rotations_in_4-dimensional_Euclidean_space#Geometry_of_4D_rotations)
-
-More generally, the central problem is to determine when an equation in n-dimensional space has solutions. However at this point, we finaly found that the prime distribution has something to do with _[the subclasses of rank and crank partitions](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-subclasses-of-each-partitions)_.
 
 In 1904 the French mathematician Henri Poincaré asked if the three dimensional sphere is characterized as the unique simply connected three manifold. This question, the Poincaré conjecture, was a special case of Thurston's geometrization conjecture. 
 
@@ -136,19 +138,23 @@ Perelman's proof tells us that every three manifold is built from a set of stand
 
 [![Poincaré Conjecture](https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png)](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#replication-fork)
 
-![torus](https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png)
+More generally, the central problem is to determine when an equation in n-dimensional space has solutions. However at this point, we finaly found that the prime distribution has something to do with _[the subclasses of rank and crank partitions](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#the-subclasses-of-each-partitions)_.
 
 ### Ricci Flow
 
 Finite collections of objects are considered 0-dimensional. Objects that are "dragged" versions of zero-dimensional objects are then called one-dimensional. Similarly, objects which are dragged one-dimensional objects are two-dimensional, and so on. 
 
->The basic ideas leading up to this result (including the dimension invariance theorem, domain invariance theorem, and Lebesgue covering dimension) were developed by **Poincaré**, Brouwer, Lebesgue, Urysohn, and Menger _([MathWorld](https://mathworld.wolfram.com/Dimension.html))_.
+```note
+The basic ideas leading up to this result (including the dimension invariance theorem, domain invariance theorem, and Lebesgue covering dimension) were developed by **Poincaré**, Brouwer, Lebesgue, Urysohn, and Menger _([MathWorld](https://mathworld.wolfram.com/Dimension.html))_.
+```
 
 ![default](https://user-images.githubusercontent.com/8466209/221333839-bd4edd90-9996-49a3-9d4d-20f7997004c3.png)
 
 The Ricci flow is a pde for evolving the metric tensor in a Riemannian manifold to make it “rounder”, in the hope that one may draw topological conclusions from the existence of such “round” metrics.
 
->Poincaré hypothesized that if such a space has the additional property that each loop in the space can be continuously tightened to a point, then it is necessarily a three-dimensional sphere _([Wikipedia](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture))_
+```note
+Poincaré hypothesized that if such a space has the additional property that each loop in the space can be continuously tightened to a point, then it is necessarily a three-dimensional sphere _([Wikipedia](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture))_
+```
 
 ![default](https://user-images.githubusercontent.com/8466209/222646190-34a8dc8b-f8f2-4a6c-b06e-5612aa00e754.png)
 
