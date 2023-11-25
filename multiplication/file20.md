@@ -1,6 +1,6 @@
 ---
 💎: 20
-🔨: scenarios
+🔨: 113
 📂: intro
 ---
 # Scenarios (spin 2)
