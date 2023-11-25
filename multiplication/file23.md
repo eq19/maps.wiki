@@ -1,6 +1,6 @@
 ---
 💎: 23
-🔨: mapping
+🔨: 110
 📂: intro
 ---
 # Mapping (spin 5)
