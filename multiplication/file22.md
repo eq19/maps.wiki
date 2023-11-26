@@ -5,6 +5,8 @@
 ---
 # Entrypoint (spin 4)
 
+{% include list.liquid all=true %}
+
 By taking the correlation of these 11 partitions with the logical sequence of numbers there would be a ***[series expansion](https://www.eq19.com/multiplication/#elementary-structure)***.
 
 ![](https://user-images.githubusercontent.com/36441664/93509564-1d23c100-f94a-11ea-992b-78472d112f75.jpg)
