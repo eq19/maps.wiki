@@ -8,6 +8,8 @@
 
 {% include list.liquid all=true %}
 
+## Addition Zones
+
 Here we would like to compile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
 
 ```note
@@ -92,7 +94,7 @@ layer | node | sub |  i  |  f
 
 The main background is that, as you may also aware, the prime number theorem describes the ***asymptotic distribution*** of prime numbers which is still a major problem in mathematic. 
 
-## Zeta Function
+## Multiplication Zones
 
 Instead of getting a proved formula we came to a unique expression called ***zeta function***. This expression first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. 
 
@@ -114,7 +116,11 @@ Meanwhile obtaining the non complex numbers it is easier to look at a graph like
 
 [![non complex numbers](https://user-images.githubusercontent.com/8466209/219214486-e6412fb0-d190-45ae-990f-524532661444.png)](https://primes.utm.edu/howmany.html#better)
 
-And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging. The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
+And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
+
+## Exponentiation Zones
+
+The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
 
 ```warning
 A. E. Ingham says it this way: Considerable importance was attached formerly to a function suggested by Riemann as an approximation to π(x)... This function represents π(x) with astonishing accuracy for all values of x for which π(x) has been calculated, but we now see that its superiority over Li(x) ***is illusory***... and for special values of x (as large as we please) the one approximation will deviate as widely as the other from the true value _([primes.utm.edu](https://primes.utm.edu/howmany.html#better))_.
@@ -151,7 +157,7 @@ _Sehr leider Herr Riemann. Bis jetzt Leute können den Fall immer noch nicht lö
 
 On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced. Or may be ***start again from the Euleur Function***.
 
-## Euler's identity
+## Identition Zones
 
 _[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
 
