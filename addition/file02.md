@@ -1,6 +1,7 @@
 ---
 💎: 2
-🔨: 25
+🚀: 25
+🔨: 2
 📂: intro
 ---
 # True Prime Pairs
