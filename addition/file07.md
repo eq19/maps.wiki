@@ -5,6 +5,8 @@
 ---
 # Power of **[168](https://www.eq19.com/intro/#tabulate-prime-by-%CF%801000168)** vs **[618](https://www.eq19.com/intro/#tabulate-prime-by-1000%CF%86618)**
 
+{% include list.liquid all=true %}
+
 Now the following results: Due to the convolution and starting from the desired value of the prime position pairs, the product templates and prime numbers templates of _the prime number 7 lie in the numerical Double strand parallel opposite_.
 
 ![](https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg)
