@@ -5,6 +5,8 @@
 ---
 # Recycling (spin 9)
 
+{% include list.liquid all=true %}
+
 [![multilateral sum simmetry](https://user-images.githubusercontent.com/8466209/281736420-005a17ae-f8d5-49ab-9331-c0d7dbec6a04.png)](https://www.primesdemystified.com/First1000Primes.html)
 
 ![](https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg)
