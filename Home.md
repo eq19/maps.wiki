@@ -6,6 +6,8 @@
 ---
 # [Prime Identity](https://eq19.com/)
 
+{% include list.liquid all=true %}
+
 Here we would like to compile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
 
 ```note
