@@ -1,6 +1,7 @@
 ---
 💎: 3
-🔨: 24
+🚀: 24
+🔨: 60
 📂: intro
 ---
 # Primes Platform
