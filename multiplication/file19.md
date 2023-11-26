@@ -6,6 +6,8 @@
 
 # Spacetime (spin 1)
 
+{% include list.liquid all=true %}
+
 ## Series Expansion
 
 ![](https://user-images.githubusercontent.com/8466209/202855623-cd58afdf-e05b-4517-b3dd-b01e70011814.gif)
