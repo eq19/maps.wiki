@@ -5,6 +5,8 @@
 ---
 # Twisting (spin 8)
 
+{% include list.liquid all=true %}
+
 ## Reversal behaviour
 
 There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. 
