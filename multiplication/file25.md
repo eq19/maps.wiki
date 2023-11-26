@@ -5,6 +5,8 @@
 ---
 # Enneagram (spin 7)
 
+{% include list.liquid all=true %}
+
 ***(17+13) + (11+19) = (7+11) + (19+23) = 60***
 
 ![](https://user-images.githubusercontent.com/8466209/282209643-d04e69a1-0d6e-4b05-b63a-62f43e706266.png)
