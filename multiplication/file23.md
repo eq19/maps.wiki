@@ -5,6 +5,8 @@
 ---
 # Mapping (spin 5)
 
+{% include list.liquid all=true %}
+
 ![](https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png## )
 
 ![](https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif)
