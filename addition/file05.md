@@ -5,6 +5,8 @@
 ---
 # Δ([19 vs 18](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)) Scenario
 
+{% include list.liquid all=true %}
+
 ## Phylogenetic Tree
 
 When these subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent .
