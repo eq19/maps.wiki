@@ -1,7 +1,8 @@
 ---
 💎: 0
-🔨: 30
-📂: intro
+🚀: 30
+🔨: 4
+📂: 1
 ---
 # [Prime Identity](https://eq19.com/)
 
