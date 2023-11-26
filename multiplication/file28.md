@@ -5,6 +5,8 @@
 ---
 # Exchange (spin 10)
 
+{% include list.liquid all=true %}
+
 In mathematics, the rank of a partition is the number obtained by subtracting the number of parts in the partition from the largest part in the partition.
  
 ```note
