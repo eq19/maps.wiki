@@ -5,6 +5,8 @@
 ---
 # Feeding (spin 3)
 
+{% include list.liquid all=true %}
+
 ![Programming implementasi](https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif)
 
 [![](https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png)](https://consciousvortex.com/)
