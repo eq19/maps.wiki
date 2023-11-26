@@ -10,7 +10,7 @@ We are going to assign prime identity as a ***standard model*** that attempts to
 
 {% include list.liquid all=true %}
 
-This unification was inspired from the theoretical work by [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa) who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Pion)_ of the strong nuclear force.
+This unification was inspired from the theoretical work by [Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa) who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Pion)_ of strong nuclear force.
 
 ## Addition Zones
 
