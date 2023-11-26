@@ -6,7 +6,7 @@
 ---
 # Prime Identity
 
-We are going to assign prime identity as a ***standard model*** that attempts to stimulate quantum field models called ***[₠Quantum](https://eq19.com/)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
+We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[₠Quantum](https://eq19.com/)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
 {% include list.liquid all=true %}
 
