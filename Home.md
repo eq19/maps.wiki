@@ -4,9 +4,9 @@
 🔨: 4
 📂: 1
 ---
-# [Prime Identity](https://eq19.com/)
+# Prime Identity
 
-We are going to assign the prime field as a ***standard model*** that attempts to stimulate quantum field models called ***₠Quantum*** for the _[four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
+We are going to assign the prime field as a ***standard model*** that attempts to stimulate quantum field models called ***[₠Quantum](https://eq19.com/)*** for the _[four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
 {% include list.liquid all=true %}
 
