@@ -1,6 +1,7 @@
 ---
 💎: 13
-🔨: 20
+🚀: 20
+🔨: 30
 📂: intro
 ---
 # Prime Recycling ζ(s)
