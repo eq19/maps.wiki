@@ -5,6 +5,8 @@
 ---
 # Keyring (spin 6)
 
+{% include list.liquid all=true %}
+
 [![a-73-star-of-david-open](https://user-images.githubusercontent.com/8466209/285325173-4f017a5d-3f2b-47d6-852d-6a2e8c5b8e50.png)](https://allmynoodles.com/torah-geometry/)
 
 ***π(32(109²-89²)) = 1000***
