@@ -5,6 +5,8 @@
 ---
 # Scenarios (spin 2)
 
+{% include list.liquid all=true %}
+
 ## Mobius Strip
 
 ```note
