@@ -1,7 +1,8 @@
 ---
 💎: 33
-🔨: [16,17,18]
-📂: intro
+🚀: 11
+🔨: 3
+📂: 
 ---
 # Electromagnetism (lexer)
 
