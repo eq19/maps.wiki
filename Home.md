@@ -96,7 +96,7 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-The main background is that, as you may also aware, the prime number theorem describes the ***asymptotic distribution*** of prime numbers which is still a major problem in mathematic. 
+The main background is that, as you may aware, the prime number theorem describes the ***asymptotic distribution*** of prime numbers which is still a major problem in mathematic. 
 
 ## Multiplication Zones
 
