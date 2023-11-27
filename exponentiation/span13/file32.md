@@ -2,7 +2,7 @@
 💎: 32
 🚀: 13
 🔨: 2
-📂: intro
+📂: 1
 ---
 # Quantum Gravity (feed)
 
