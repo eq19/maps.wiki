@@ -159,7 +159,9 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 {:.bg-white.text-black.m-5}
 _Sehr leider Herr Riemann. Bis jetzt Leute können den Fall immer noch nicht lösen._
 
-On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced. Or may be ***start again from the Euleur Function***.
+On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
+
+Or may be ***start again from the Euleur Function***.
 
 ## Identition Zones
 
