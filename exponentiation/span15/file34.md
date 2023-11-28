@@ -4,7 +4,6 @@
 🔨: 4
 📂: 19
 ---
-# Electroweak Theory (parser)
 
 {% include list.liquid all=true %}
 
