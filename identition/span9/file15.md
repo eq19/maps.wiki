@@ -3,7 +3,7 @@
 🔨: exchange
 📂: intro
 ---
-# Quadratic Polynomials (9th)
+# Quadratic Polynomials (span 9)
 
 {% include list.liquid all=true %}
 
