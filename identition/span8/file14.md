@@ -3,7 +3,7 @@
 🔨: recycling
 📂: intro
 ---
-# Fundamental Forces (8th)
+# Fundamental Forces (span 8)
 
 {% include list.liquid all=true %}
 
