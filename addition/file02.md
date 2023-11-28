@@ -40,4 +40,8 @@ $True Prime Pairs:
  -----+-----+---------
 ```
 
-{% include virtual/span0/multiplet.liquid all=true %}
+{% assign test1="virtual/file68.md" %}
+{% assign test2="virtual/file50.md" %}
+
+{% include {{ test1 }} all=true %}
+{% include {{ test2 }} all=true %}
