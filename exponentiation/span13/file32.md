@@ -4,7 +4,6 @@
 🔨: 2
 📂: 12
 ---
-# Quantum Gravity (feed)
 
 {% include list.liquid all=true %}
 
