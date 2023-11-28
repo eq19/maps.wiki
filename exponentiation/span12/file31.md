@@ -4,7 +4,6 @@
 🔨: 4
 📂: 17
 ---
-# Strong Force (maps)
 
 {% include list.liquid all=true %}
 
