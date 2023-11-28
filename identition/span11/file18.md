@@ -1,5 +1,5 @@
 ---
-💎: 12
+💎: 1
 🔨: manifest
 📂: spacetime
 ---
