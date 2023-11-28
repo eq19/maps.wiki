@@ -3,7 +3,7 @@
 🔨: entrypoint
 📂: intro
 ---
-# Vibrating Strings (3rd)
+# Vibrating Strings (span 3)
 
 {% include list.liquid all=true %}
 
