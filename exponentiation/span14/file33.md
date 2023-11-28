@@ -4,7 +4,7 @@
 🔨: 3
 📂: 11
 ---
-# Electromagnetism (lexer)
+# Electroweak Theory (parser)
 
 {% include list.liquid all=true %}
 
