@@ -3,7 +3,7 @@
 🔨: recycling
 📂: intro
 ---
-# Series Expansion (8th)
+# Symmetric Expansion (8th)
 
 {% include list.liquid all=true %}
 
