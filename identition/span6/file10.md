@@ -3,7 +3,7 @@
 🔨: output
 📂: intro
 ---
-# Basic Transformation (6th)
+# Basic Transformation (span 6)
 
 {% include list.liquid all=true %}
 
