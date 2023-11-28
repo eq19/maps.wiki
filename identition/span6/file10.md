@@ -3,7 +3,7 @@
 🔨: output
 📂: intro
 ---
-# Hidden Dimensions (6th)
+# Basic Transformation (6th)
 
 {% include list.liquid all=true %}
 
