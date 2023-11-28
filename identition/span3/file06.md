@@ -3,7 +3,7 @@
 🔨: entrypoint
 📂: intro
 ---
-# Fundamental Forces (3rd)
+# Symmetric Expansion (3rd)
 
 {% include list.liquid all=true %}
 
