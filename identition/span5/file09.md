@@ -3,7 +3,7 @@
 🔨: keyring
 📂: intro
 ---
-# Hidden Dimensions (5th)
+# Hidden Dimensions (span 5)
 
 {% include list.liquid all=true %}
 
