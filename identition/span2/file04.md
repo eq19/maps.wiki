@@ -3,7 +3,7 @@
 🔨: feeding
 📂: intro
 ---
-# Elementary Particles (2nd)
+# Symmetric Expansion (2nd)
 
 {% include list.liquid all=true %}
 
