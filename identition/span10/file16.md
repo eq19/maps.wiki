@@ -3,7 +3,7 @@
 🔨: runner
 📂: intro
 ---
-# Truncated Perturbation (10th)
+# Truncated Perturbation (span 10)
 
 {% include list.liquid all=true %}
 
