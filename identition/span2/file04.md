@@ -3,7 +3,7 @@
 🔨: feeding
 📂: intro
 ---
-# Symmetric Expansion (2nd)
+# Series Expansion (2nd)
 
 {% include list.liquid all=true %}
 
