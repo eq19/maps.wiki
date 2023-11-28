@@ -3,7 +3,7 @@
 🔨: recycling
 📂: intro
 ---
-# Symmetric Expansion (8th)
+# Fundamental Forces (8th)
 
 {% include list.liquid all=true %}
 
