@@ -3,7 +3,7 @@
 🔨: manifest
 📂: spacetime
 ---
-# The Extra Dimensions (11th)
+# The Extra Dimensions (span 11)
 
 {% include list.liquid all=true %}
 
