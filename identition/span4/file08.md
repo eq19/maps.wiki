@@ -3,7 +3,7 @@
 🔨: mapping
 📂: intro
 ---
-# Parallel Universes (4th)
+# Parallel Universes (span 4)
 
 {% include list.liquid all=true %}
 
