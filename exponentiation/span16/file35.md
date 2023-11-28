@@ -4,7 +4,7 @@
 🔨: 3
 📂: 18
 ---
-# Grand Unified Theory (syntax)
+# Quantum Gravity (feed)
 
 {% include list.liquid all=true %}
 
