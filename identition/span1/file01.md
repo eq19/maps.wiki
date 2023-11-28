@@ -4,7 +4,7 @@
 🔨: 9
 📂: 71
 ---
-# Wormhole Theory (1st)
+# Wormhole Theory (span 1)
 
 {% include list.liquid all=true %}
 
