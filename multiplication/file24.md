@@ -2,7 +2,7 @@
 💎: 24
 🚀: 109
 🔨: 6
-📂: intro
+📂: orgs
 ---
 # Keyring (spin 6)
 
