@@ -1,6 +1,7 @@
 ---
 💎: 10
-🔨: feeding
+🚀: 2
+🔨: 2
 📂: intro
 ---
 # Series Expansion (span 2)
