@@ -2,7 +2,7 @@
 💎: 20
 🚀: 113
 🔨: 2
-📂: intro
+📂: gist
 ---
 # Scenarios (spin 2)
 
