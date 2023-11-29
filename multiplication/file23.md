@@ -2,7 +2,7 @@
 💎: 23
 🚀: 110
 🔨: 5
-📂: intro
+📂: gist
 ---
 # Mapping (spin 5)
 
