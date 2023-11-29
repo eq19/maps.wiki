@@ -1,6 +1,7 @@
 ---
 💎: 2
-🔨: runner
+🚀: 10
+🔨: 2
 📂: intro
 ---
 # Truncated Perturbation (span 10)
