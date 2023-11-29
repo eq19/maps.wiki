@@ -2,7 +2,7 @@
 💎: 9
 🚀: 3
 🔨: 12
-📂: intro
+📂: orgs
 ---
 # Vibrating Strings (span 3)
 
