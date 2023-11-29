@@ -2,7 +2,7 @@
 💎: 6
 🚀: 6
 🔨: 2
-📂: intro
+📂: orgs
 ---
 # Basic Transformation (span 6)
 
