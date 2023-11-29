@@ -1,6 +1,7 @@
 ---
 💎: 9
-🔨: entrypoint
+🚀: 3
+🔨: 12
 📂: intro
 ---
 # Vibrating Strings (span 3)
