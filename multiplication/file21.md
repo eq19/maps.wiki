@@ -2,7 +2,7 @@
 💎: 21
 🚀: 112
 🔨: 3
-📂: intro
+📂: gist
 ---
 # Feeding (spin 3)
 
