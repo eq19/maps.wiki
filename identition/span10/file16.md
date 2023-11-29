@@ -2,7 +2,7 @@
 💎: 2
 🚀: 10
 🔨: 2
-📂: intro
+📂: orgs
 ---
 # Truncated Perturbation (span 10)
 
