@@ -2,7 +2,7 @@
 💎: 3
 🚀: 9
 🔨: 6
-📂: intro
+📂: orgs
 ---
 # Quadratic Polynomials (span 9)
 
