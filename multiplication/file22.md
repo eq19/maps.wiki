@@ -2,7 +2,7 @@
 💎: 22
 🚀: 111
 🔨: 4
-📂: intro
+📂: gist
 ---
 # Entrypoint (spin 4)
 
