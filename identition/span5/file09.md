@@ -2,7 +2,7 @@
 💎: 7
 🚀: 5
 🔨: 4
-📂: intro
+📂: orgs
 ---
 # Hidden Dimensions (span 5)
 
