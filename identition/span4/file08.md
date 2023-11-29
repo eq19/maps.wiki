@@ -1,7 +1,7 @@
 ---
 💎: 8
-🚀: 4
-🔨: 12
+🚀: 8
+🔨: 37
 📂: orgs
 ---
 # Parallel Universes (span 4)
