@@ -2,7 +2,7 @@
 💎: 17
 🚀: 19
 🔨: 5
-📂: intro
+📂: gist
 ---
 # The Implementation
 
