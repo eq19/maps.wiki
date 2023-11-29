@@ -2,7 +2,7 @@
 💎: 25
 🚀: 108
 🔨: 7
-📂: intro
+📂: gist
 ---
 # Enneagram (spin 7)
 
