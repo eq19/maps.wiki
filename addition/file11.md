@@ -2,7 +2,7 @@
 💎: 11
 🚀: 21
 🔨: 30
-📂: intro
+📂: gist
 ---
 # The Scheme 13:9
 
