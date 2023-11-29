@@ -2,7 +2,7 @@
 💎: 4
 🚀: 8
 🔨: 2
-📂: intro
+📂: orgs
 ---
 # Fundamental Forces (span 8)
 
