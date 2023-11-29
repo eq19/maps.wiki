@@ -1,6 +1,7 @@
 ---
 💎: 6
-🔨: output
+🚀: 6
+🔨: 2
 📂: intro
 ---
 # Basic Transformation (span 6)
