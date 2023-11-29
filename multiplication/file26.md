@@ -2,7 +2,7 @@
 💎: 26
 🚀: 107
 🔨: 8
-📂: intro
+📂: gist
 ---
 # Twisting (spin 8)
 
