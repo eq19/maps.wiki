@@ -1,6 +1,7 @@
 ---
 💎: 3
-🔨: exchange
+🚀: 9
+🔨: 6
 📂: intro
 ---
 # Quadratic Polynomials (span 9)
