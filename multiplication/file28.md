@@ -2,7 +2,7 @@
 💎: 28
 🚀: 105
 🔨: 10
-📂: intro
+📂: gist
 ---
 # Exchange (spin 10)
 
