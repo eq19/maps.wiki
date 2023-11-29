@@ -2,7 +2,7 @@
 💎: 10
 🚀: 2
 🔨: 2
-📂: intro
+📂: orgs
 ---
 # Series Expansion (span 2)
 
