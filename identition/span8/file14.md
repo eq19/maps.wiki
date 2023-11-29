@@ -1,6 +1,7 @@
 ---
 💎: 4
-🔨: recycling
+🚀: 8
+🔨: 2
 📂: intro
 ---
 # Fundamental Forces (span 8)
