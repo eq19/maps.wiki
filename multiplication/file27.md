@@ -2,7 +2,7 @@
 💎: 27
 🚀: 106
 🔨: 9
-📂: intro
+📂: gist
 ---
 # Recycling (spin 9)
 
