@@ -2,7 +2,7 @@
 💎: 29
 🚀: 104
 🔨: 11
-📂: intro
+📂: gist
 ---
 # Runners (spin 11)
 
