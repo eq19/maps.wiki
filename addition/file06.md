@@ -1,7 +1,7 @@
 ---
 💎: 6
 🚀: 24
-🔨: 60
+🔨: 17
 📂: gist
 ---
 # Primes Platform
