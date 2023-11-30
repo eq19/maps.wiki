@@ -1,21 +1,22 @@
 ---
-💎: 16
-🚀: 110
-🔨: 5
+💎: 17
+🚀: 108
+🔨: 7
 📂: gist
 ---
-# Mapping (spin 5)
+# Enneagram (spin 7)
 
 {% include list.liquid all=true %}
 
-![](https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png## )
+***(17+13) + (11+19) = (7+11) + (19+23) = 60***
 
-![](https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif)
+![](https://user-images.githubusercontent.com/8466209/282209643-d04e69a1-0d6e-4b05-b63a-62f43e706266.png)
 
-![](https://user-images.githubusercontent.com/8466209/225830554-007fbd06-9d7d-44e8-867d-c7b0188bf488.png)
+***7 x 24 = 168 = π(1000)***
 
 ```
 $True Prime Pairs:
+(5,$True Prime Pairs:
 (5,7$True Prime Pairs:
 (5,7), (11,13), (17,19)
  
@@ -31,13 +32,13 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      +-----+-----+                           |
       |  2   |     |  5  | (7)                       |
       |      |  3  +-----+                           |
-      |      |     |  6  |                          11s ‹-- ∆28 = (71-43) √
+      |      |     |  6  |                          11s ‹-- ∆28 = (71-43)
 ------+------+-----+-----+------      } (36)         |
       |      |     |  7  |                           |
       |      |  4  +-----+                           |
       |  3   |     |  8  | (11)                      |
       |      +-----+-----+                           |
-      |      |     |  9  |‹-- 2x∆9 = ∆18 = (89-71) √ |
+      |      |     |  9  |‹-- ∆9 = ∆18/2 = (89-71)/2 |
   2   +------|  5* +-----+-----                      |
       |      |     |  10 |                           |
       |      |-----+-----+                           |
@@ -49,18 +50,22 @@ layer | node | sub |  i  |  f.                                       MEC 30 / 2
       |      |  7  +-----+                           |
       |  5   |     |  14 | (17)                      |
       |      |-----+-----+                           |
-      |      |     |  15 |                           7s ‹-- ∆24 = (43-19)
+      |      |     |  15 |‹-- 2x∆9 = ∆18 = (61-43) √ | 7s ‹-- ∆24 = (43-19)
   3*  +------+  8  +-----+-----       } (36)         |
       |      |     |  16 |                           |
       |      |-----+-----+                           |
       |  6   |     |  17 | (19)                      |
       |      |  9  +-----+                           |
       |      |     |  18 | -------------------------- 168
-------|------|-----+-----+-----  ∆18 = 2x∆9 = 618 √ ‹--------------- 30 {+1/2}
+------|------|-----+-----+-----  ∆37 = ∆18+∆19 = ∆28+∆9 = 786  ‹---- 30 {+1/2}
 ```
 
-***(17+13) + (11+19) = (7+11) + (19+23) = 60***
+```note
+Using Euler's method to find p(40): A ruler with plus and minus signs (grey box) is slid downwards, the relevant terms added or subtracted. The positions of the signs are given by differences of alternating natural (blue) and odd (orange) numbers. In the SVG file, hover over the image to move the ruler _([Wikipedia](https://en.wikipedia.org/wiki/Partition_function_(number_theory)#Generating_function))_.
+```
 
-![](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
+***π(π(π(1000th prime))) + 1 = 40***
 
-![](https://user-images.githubusercontent.com/8466209/219261961-10e4d77f-ead3-43d4-9407-f01d83f1f204.png)
+[![Euler_partition_function](https://camo.githubusercontent.com/edf846a419b2999b535be1e1c3cf2a92eed95997bee3558897c1cbc24ab40602/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f302f30352f45756c65725f706172746974696f6e5f66756e6374696f6e2e737667)](https://www.eq19.com/addition/file02.html#true-prime-pairs)
+
+As explicitly indicated by `n - 7` within identition zones this `p(33)` behave reversal to the _[exponentiation zones](https://www.eq19.com/exponentiation/#exponentiation-zones-31-36)_ so it would stand as [`π(π(π(1000th prime)))+1`](https://www.eq19.com/addition/file02.html#true-prime-pairs). Within these 1000 primes there will be fractions which end up with _[168 identities](https://www.eq19.com/identition/#the-powers-of-pi)_.

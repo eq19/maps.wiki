@@ -1,91 +1,107 @@
 ---
-💎: 14
-🚀: 112
-🔨: 3
+💎: 21
+🚀: 104
+🔨: 11
 📂: gist
 ---
-# Feeding (spin 3)
+# Runners (spin 11)
 
 {% include list.liquid all=true %}
 
-![Programming implementasi](https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif)
+![](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)
 
-[![](https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png)](https://consciousvortex.com/)
+![](https://user-images.githubusercontent.com/8466209/241397948-2330e830-d3f5-43e2-b019-80559215a97a.png)
 
-![image](https://user-images.githubusercontent.com/8466209/283162298-3497c908-f74f-49df-af80-e61a927b19aa.png)
+## Rational Objects
 
-For some Enneagram theorists the lines connecting the points add further meaning to the information provided by the descriptions of the types. Sometimes called the "security" and "stress" points, or points of "integration" and "disintegration".
+```
+Sub  | i  |  β  | f   
+=======+====+=====+=======  ===   ===   ===   ===   ===   ===
+ 1:1:0 | 1  |   1 | 2 {71}   1     1     |     |     |     |
+-------+----+-----+-------  ---   ---    |     |     |     |
+ 1:2:1 | 2  |   2 | 3 {71}         |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:2:2 | 3  |   3 | 7 = 1 + 2x3    |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:3:3 | 4  |   4 | 10 = 9 + 1     |     |     |     |     |  
+-------+----+-----+----            |     |     |     |     |
+ 1:3:4 | 5  |   5 | 11 = 9 + 2     |     |     |     |     |
+-------+----+-----+----            9     1‘    |    Δ100   |
+*1:3:5 | 6  |   6 | 12 = 9 + 3     |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:4:6 | 7  |   7 | 13 = 9 + 4     |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+ 1:4:7 | 8  |   8 | 14 = 9 + 5     |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:4:8 |{9} |   9 | 15 = 9 + 6     |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:4:9 |{10}|  10 | 19 = 9 + 10    |     |     |     |     |
+=======+====+=====+====           ===   ---    1"   ---    |
+ 2:1:0 | 11 |  20 | 20 = 19 + log 10¹    |     |     |     |
+-------+----+-----+----                  |     |     |     |
+ 2:2:1 | 12 |  30 | 26 = 20 + 2x3        |     |     |     |
+-------+----+-----+----                  |     |     |     |
+*2:2:2 | 13 |  40 | 27 = 26 + 1 √        |     |     |     | ← start here ✓
+-------+----+-----+----                  |     |     |     |
+*2:3:3 | 14 |  50 | 28 = 26 + 2          |     |     |     |
+-------+----+-----+----                  |     |     |     |
+ 2:3:4 | 15 |  60 | 29 = 26 + 3          9‘    |   Δ200  Δ600
+-------+----+-----+----                  |     |     |     |
+*2:3:5 | 16 |  70 | 30 = 26 + 4          |     |     |     |
+-------+----+-----+----                  |     |     |     |
+*2:4:6 | 17 |  80 | 31 = 26 + 5          |     |     |     |
+-------+----+-----+----                  |     |     |     |
+ 2:4:7 |{18}|  90 | 32 = 26 + 6          |     |     |     |
+-------+----+-----+----                  |     |     |     |
+*2:4:8 |{19}| 100 | 36 = 26 + 10         |     |     |     |
+=======+====+=====+====                 ===   ---   ---    |
+*2:4:9 | 20 | 200 | 38 = 36 + log 10²          |     |     |
+-------+----+-----+----                        |     |     |
+ 3:1:0 | 21 | 300 | 40 = 36 + 2 x log 10²      |     |     |
+-------+----+-----+----                        |     |     |
+ 3:2:1 | 22 | 400 | 41 = 40 + 1                |     |     |
+-------+----+-----+----                        |     |     |
+*3:2:2 | 23 | 500 | 42 = 40 + 2                |     |     |
+-------+----+-----+----                        |     |     |
+*3:3:3 | 24 | 600 | 43 = 40 + 3                9"  Δ300    |
+-------+----+-----+----                        |     |     |
+ 3:3:4 | 25 | 700 | 44 = 40 + 4                |     |     |
+-------+----+-----+----                        |     |     |
+*3:3:5 | 26 | 800 | 45 = 40 + 5                |     |     |
+-------+----+-----+----                        |     |     |
+*3:4:6 | 27 | 900 | 46 = 40 + 6                |     |     |
+-------+----+-----+----                        |     |     |
+ 3:4:7 |{28}|1000 | 50 = 40 + 10               |     |     |
+=======+====+=====+====                       ===  ====  ----
+*3:4:8 |{29}|2000 | 68 = 50 + 3 x (2x3)      {10³} Δ600  Δ300
+=======+====+=====+====                        Δ         ====
+ 3:4:9 |{30}|3000 |{71}= 68 + log 10³ ---------¤         Δ900   
+```
+
+## Dimensional patterns
+
+Here we adopt an analysis of variance called _N/P-Integration_ that was applied to find the best set of environmental variables that describe the density out of distance matrices.
 
 ```note
-From this perspective, there are twenty-seven (27) distinct personality patterns, because people of each of the nine (9) types also express themselves as one of the three (3) subtypes _([Wikipedia](https://en.wikipedia.org/wiki/Enneagram_of_Personality#Instinctual_subtypes))_.
+With collaborators, we regularly work on projects where we want to understand the taxonomic and functional diversity of microbial community in the context of metadata often recorded under specific hypotheses. Integrating (***N-/P- integration***; see figure below) these datasets require a fair deal of multivariate statistical analysis for which I have shared the [code](https://userweb.eng.gla.ac.uk/umer.ijaz/bioinformatics/ecological.html) on this website. _([Umer.Ijaz](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro))_
 ```
 
-![](https://user-images.githubusercontent.com/36441664/72740943-43d20200-3bd9-11ea-9a57-49516138a23f.jpg)
+[![N-/P- integration](https://github.com/eq19/eq19.github.io/assets/8466209/661ff31c-1224-40e6-b4d8-968c0bb1d396)](https://userweb.eng.gla.ac.uk/umer.ijaz/#intro)
 
-![](https://user-images.githubusercontent.com/8466209/283157995-0c0ac1a5-ca06-49ca-a226-17e7065c909f.png)
-
-## Mobius Strips
-
-![Mobius Strip](https://user-images.githubusercontent.com/8466209/283152686-01a7a295-d34c-4b95-923c-10f91c2983f9.png)
-
-![image](https://user-images.githubusercontent.com/36441664/276617374-f69dd637-a11c-47b2-a3ac-f90a5c95c939.png)
-
-![image](https://github.com/eq19/eq19.github.io/assets/8466209/fb390c30-b9c6-425b-b766-733a8138d3ff)
-
-***7 + 11 + 13 = 31***
-
-```
-7), (11,13), (17,19)
- 
-layer | node | sub |  i  |  f.                                       MEC 30 / 2
-------+------+-----+-----+------      ‹------------------------------ 0 {-1/2}
-      |      |     |  1  | --------------------------
-      |      |  1  +-----+                           |    
-      |  1   |     |  2  | (5)                       |
-      |      |-----+-----+                           |
-      |      |     |  3  |                           |
-  1   +------+  2  +-----+----                       |
-      |      |     |  4  |                           |
-      |      +-----+-----+                           |
-      |  2   |     |  5  | (7)                       |
-      |      |  3  +-----+                           |
-      |      |     |  6  |                          11x28 + π(71) + 1 = 329 √
-------+------+-----+-----+------      } (36)         |
-      |      |     |  7  |                           |
-      |      |  4  +-----+                           |
-      |  3   |     |  8  | (11)                      |
-      |      +-----+-----+                           |
-      |      |     |  9  |‹-- 2x∆9 = ∆18 = (89-71)   |
-  2   +------|  5* +-----+-----                      |
-      |      |     |  10 |                           |
-      |      |-----+-----+                           |
-      |  4   |     |  11 | (13) --------------------- 
-      |      |  6  +-----+            ‹------------------------------ 15 {0}
-      |      |     |  12 |---------------------------
-------+------+-----+-----+------------               |
-      |      |     |  13 |                           |
-      |      |  7  +-----+                           |
-      |  5   |     |  14 | (17)                      |
-      |      |-----+-----+                           |
-      |      |     |  15 |                           7 x 24 = 168
-  3*  +------+  8  +-----+-----       } (36)         |
-      |      |     |  16 |                           |
-      |      |-----+-----+                           |
-      |  6   |     |  17 | (19)                      |
-      |      |  9  +-----+                           |
-      |      |     |  18 | -------------------------- 
-------|------|-----+-----+-----  ∆18 = 2x∆9 = 2s(repeat) √ ‹-------- 30 {+1/2}
-```
-
-***12th prime = 37 = 19 + 18***
-
-![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/261781073-d29de686-b885-40aa-a585-0665a56cca9a.png)
-
-The most question here is how ∆1 actually working between minus 1 and plus 1? Here we finally come to Euler's identity by MEC30. These positions: `1 7 11 13 17 19 23 29` refer as ***the basic system of MEC30***.
+In vector calculus, the Jacobian matrix of a vector-valued function of several variables is the matrix of all its first-order partial derivatives. 
 
 ```note
-Because the value 30 is the first (common) product of the first 3 primes. ***And this 30th order repeats itself to infinity. Even in the first 30s system, therefore, the positions are fixed in which the number information positions itself to infinity***. We call it the first member of the MEC 30. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en))_ 
+It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. ***You would first flatten out its axes into a matrix, and flatten out the gradient into a vector.*** _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_
 ```
 
-[![MEC30](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation)
+[![Tensorflow - Batch Jacobian](https://user-images.githubusercontent.com/36441664/128624639-b5d8c73f-79af-4433-8b7b-28a35e331d21.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
 
+When the subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent.
+
+```note
+***When this matrix is square, that is, when the function takes the same number of variables as input as the number of vector components of its output, its determinant is referred to as the Jacobian determinant***. Both the matrix and (if applicable) the determinant ad  often referred to simply as the Jacobian in literature. _([Wikipedia](https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant))_
+```
+
+[![Hessian matrix for Newton Method](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.eq19.com/exponentiation/)
+
+Since such interactions result in a change in momentum, they can give rise to classical _[Newtonian forces](https://en.wikipedia.org/wiki/Newtonian_mechanics)_ of rotation and revolution by means of [orbital structure](https://www.eq19.com/multiplication/#orbital-structure).

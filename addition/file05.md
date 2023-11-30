@@ -1,23 +1,47 @@
 ---
-💎: 7
-🚀: 23
-🔨: 40
+💎: 5
+🚀: 25
+🔨: 2
 📂: gist
 ---
-# Δ([19 vs 18](https://gist.github.com/eq19/b32915925d9d365e2e9351f0c4ed786e#polar-plot)) Scenario
+# True Prime Pairs
 
 {% include list.liquid all=true %}
 
-## Phylogenetic Tree
+This is the partial of _[the mapping scheme](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831)_ of our [₠Quantum Project](https://github.com/eq19). Our mapping is _[simulating](https://www.amcrou.ch/configuring-environments-when-building-sites-with-jekyll)_ a recombination of the **three (3) layers** of these [prime pairs](https://en.wikipedia.org/wiki/Twin_prime). 
 
-When these subclasses of partitions are flatten out into a matrix, you want to take the Jacobian of each of a stack of targets with respect to a stack of sources, where the Jacobians for each target-source pair are independent .
+![default](https://user-images.githubusercontent.com/8466209/199364847-6a8d2d64-ee12-4379-bfa6-9f5d9fa7da59.png)
 
->It's possible to build a _[Hessian matrix](https://en.wikipedia.org/wiki/Hessian_matrix)_ for a _[Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization)_ step using the Jacobian method. You would first flatten out its axes into a matrix, and flatten out the gradient into a vector _([Tensorflow](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian))_. 
+In short this project is mapping [the quantum way](https://www.eq19.com/) within a huge of **[prime objects (5 to 19)](https://github.com/eq19)** by [lexering](https://www.eq19.com/lexer) (11) the un[grammar](https://www.eq19.com/grammar)ed feed (7) and [parsering](https://www.eq19.com/parser) (13) across [syntax](https://www.eq19.com/syntax) (17). 
 
-[![Batch Jacobian](https://user-images.githubusercontent.com/8466209/229297019-4583e9a7-273d-4489-ab87-37c88be16adb.png)](https://www.tensorflow.org/guide/advanced_autodiff#batch_jacobian)
+```note
+The 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
+- Their sum is 36 which is [the smallest square](https://primes.utm.edu/curios/page.php?number_id=270) that is the sum of a twin prime pair {17, 19}.
+- This 36 is the smallest number expressible as the sum of consecutive prime in **two (2) ways** (5+7+11+13 and 17+19). 
+```
 
-The code is interspersed with python, shell, perl, also demonstrates how multiple languages can be integrated seamlessly. These include generating variants of their abundance profile, assigning taxonomy and finally generating a rooted [phylogenetic tree](https://en.wikipedia.org/wiki/Phylogenetic_tree).
+```liquid
+$True Prime Pairs:
+ (5,7), (11,13), (17,19)
+ 
+ layer|  i  |   f
+ -----+-----+---------
+      |  1  | 5
+   1  +-----+
+      |  2  | 7
+ -----+-----+---  } 36 » 6®
+      |  3  | 11
+   2  +-----+
+      |  4  | 13
+ -----+-----+---------
+      |  5  | 17
+   3  +-----+     } 36 » 6®
+      |  6  | 19
+ -----+-----+---------
+```
 
-[![16S rRNA amplicons study](https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg)](https://colab.research.google.com/drive/17Up0gSGF9euhqQ8Ext_2GtSptiPdt4HP)
+{% assign test1="virtual/file68.md" %}
+{% assign test2="virtual/file50.md" %}
 
-By taking a distinc function between f(π) as P vs f(i) as NP where e<sup>iπ</sup> + 1 = 0 then theoretically they shall be correlated to get an expression of the prime platform similar to the _Mathematical Elementary Cell 30 ([MEC30](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs))_.
+{% include {{ test1 }} all=true %}
+{% include {{ test2 }} all=true %}
