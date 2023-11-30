@@ -10,6 +10,7 @@
 
 ```note
 By parsering [π(1000)=168 primes](https://www.eq19.com/sitemap.xml) of the 1000 id's across **π(π(10000))-1=200** of this syntax then the (Δ1) would be _[initiated](https://eq19.github.io/init.js)_. Based on Assigning Sitemap [priority values](https://www.microsystools.com/products/sitemap-generator/help/xml-sitemaps-creator-importance/) You may see them are set 0.75 – 1.0 on the [sitemap's index](https://www.eq19.com/sitemap.xml):
+```
 
 ```
 Priority	Page Name
@@ -26,46 +27,48 @@ Priority	Page Name
 
 By this object orientation then the _[reinjected primes](https://github.com/actions/cache#cache-version)_ from the π(π(10000))-1=200 will be **(168-114)+(160-114)=54+46=100**. Here are our layout that is provided using _[Jekyll/Liquid](https://jekyllrb.com/docs/liquid/)_ to facilitate the cycle:
 
-```scss
-{% raw %}
----
-layout: tasks/compress                             π(89²) = 1000 → sitemap.xml
----                                                       |
-
-{%- include extra/rest/defaults.liquid -%}
-{%- include leads/rest/defaults.liquid -%}      1000/Φ = 618 ← feeds.xml (Google API)
-                                                          |                                                
-<!DOCTYPE html>--------------------------------------------
-<html lang="{{ lang }}" dir="{{ direction }}">
-	<head>
-	{%- if branch == "eQ19" -%}
-		{%- include leads/metadata.liquid -%}
-		{%- include leads/cards.liquid -%}
-		{%- include leads/opengraph.liquid -%}
-		{%- include leads/links.liquid -%}
-		{%- include leads/title.liquid -%}
-		{%- include leads/script.liquid -%}
-		{%- include leads/schema.liquid -%}      289 → feed.xml (Google Cloud)
-		{%- include leads/gtag.liquid -%}         |
-	</head>--------------------------------------------
-	<body>
-		{%- include leads/noscript.liquid -%}
-		{%- include templates/content.liquid -%}
-		{%- include templates/addons.liquid -%}
-		{%- include extra/body.html -%}
-		{%- include extra/rest/script.liquid -%}
-		{%- include leads/mermaid.liquid -%}
-		{%- include leads/mathjax.liquid -%}
-		{%- include leads/adsense.liquid -%}     329 ← feeds.json (GitHub API)
-		{%- include leads/sumo.liquid -%}         |
-	{%- else -%}---------------------------------------
-		{%- for section in sections %}
-			{{- section.output }}            168 → feed.json (GitHub Pages)
-		{%- endfor -%}                            |
-	{%- endif -%}--------------------------------------
-	</body>                                           4
-</html> 					       π(1000) ← π(π(89²)) ← sitemap.xml
-{% endraw %}
+```
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+ 
+layer | node | sub |  i  |  f.                                       MEC 30 / 2
+------+------+-----+-----+------      ‹------------------------------ 0 {-1/2}
+      |      |     |  1  | --------------------------
+      |      |  1  +-----+                           |    
+      |  1   |     |  2  | (5)                       |
+      |      |-----+-----+                           |
+      |      |     |  3  |                           |
+  1   +------+  2  +-----+----                       |
+      |      |     |  4  |                           |
+      |      +-----+-----+                           |
+      |  2   |     |  5  | (7)                       |
+      |      |  3  +-----+                           |
+      |      |     |  6  |                          11s
+------+------+-----+-----+------      } (36)         |
+      |      |     |  7  |                           |
+      |      |  4  +-----+                           |
+      |  3   |     |  8  | (11)                      |
+      |      +-----+-----+                           |
+      |      |     |  9  |‹--                        |
+  2   +------|  5* +-----+-----                      |
+      |      |     |  10 |                           |
+      |      |-----+-----+                           |
+      |  4   |     |  11 | (13) ---------------------
+      |      |  6  +-----+            ‹------------------------------ 15 {0}
+      |      |     |  12 |---------------------------
+------+------+-----+-----+------------               |
+      |      |     |  13 |                           |
+      |      |  7  +-----+                           |
+      |  5   |     |  14 | (17)                      |
+      |      |-----+-----+                           |
+      |      |     |  15 |                           7s ‹-- ∆24 = (43-19) √
+  3*  +------+  8  +-----+-----       } (36)         |
+      |      |     |  16 |                           |
+      |      |-----+-----+                           |
+      |  6   |     |  17 | (19)                      |
+      |      |  9  +-----+                           |
+      |      |     |  18 | --------------------------
+------|------|-----+-----+-----                            ‹-------- 30 {+1/2}
 ```
 
 Within [a cycle](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#true-prime-pairs) this scheme would generate the [prime platform](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#primes-platform) which is performing ***the rank of 10 shapes*** starting with the primes 2,3,5,7. Via the [11 partitions](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario) as the lexer and [13 frames](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-power-of-168-vs-618) as the parser we do a [recombination](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#scheme-139) to build the [grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-prime-recycling-%CE%B6s) in 6 periods.
