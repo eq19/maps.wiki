@@ -1,5 +1,5 @@
 ---
-💎: 3
+💎: 2
 🚀: 19
 🔨: multiplication 
 📂: zones
