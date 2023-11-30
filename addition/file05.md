@@ -1,7 +1,7 @@
 ---
 💎: 5
 🚀: 25
-🔨: 2
+🔨: 18
 📂: gist
 ---
 # True Prime Pairs
