@@ -1,7 +1,7 @@
 ---
 💎: 10
 🚀: 20
-🔨: 14
+🔨: 12
 📂: gist
 ---
 # Prime Recycling ζ(s)
