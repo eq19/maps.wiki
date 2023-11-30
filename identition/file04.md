@@ -1,5 +1,5 @@
 ---
-💎: 5
+💎: 4
 🚀: 19
 🔨: identition
 📂: zones
