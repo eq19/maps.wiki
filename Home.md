@@ -1,7 +1,7 @@
 ---
 💎: 0
 🚀: 30
-🔨: 4
+🔨: 0
 📂: base
 ---
 # Prime Identity
