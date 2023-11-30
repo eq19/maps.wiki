@@ -18,7 +18,7 @@ This identition zones stands as one of the solution to deal with the residual pr
 By this image you would see how [the earth movements](https://youtu.be/oW2GT48ZLwA) should actually work based on _[spacetime](https://en.wikipedia.org/wiki/Spacetime)_ curved by mass and energy on our solar system. But it is still not enough.
 
 ```note
-Five consistent versions of superstring theory were developed before it was conjectured in the mid-1990s that they were all different limiting cases of a single theory in **11 dimensions** known as M-theory _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
+Five consistent versions of superstring theory were developed before it was conjectured in the mid-1990 that they were all different limiting cases of a single theory in **11 dimensions** known as M-theory _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_.
 ```
 
 [![Solar Ststem](https://user-images.githubusercontent.com/8466209/223703153-6ea330bf-92e8-433b-9ebe-660430a87a29.gif)](https://www.eq19.com/exponentiation/#subclasses-of-partition)
