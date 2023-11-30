@@ -1,5 +1,5 @@
 ---
-💎: 4
+💎: 3
 🚀: 19
 🔨: exponentiation
 📂: zones
