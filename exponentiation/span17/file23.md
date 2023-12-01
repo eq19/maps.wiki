@@ -1,7 +1,7 @@
 ---
 💎: 31
 🚀: 156
-🔨: 9
+🔨: 1
 📂: main
 ---
 # Strong Force (maps)
