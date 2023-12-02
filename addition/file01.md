@@ -5,7 +5,7 @@
 📂: 0
 ---
 
-# Addition Zones (1-18)
+# Addition Zones (0-18)
 
 Addition is the form of an expression set equal to zero as the ***additive identity*** which is common practice in several areas of mathematics.
 
