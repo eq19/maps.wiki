@@ -2,7 +2,7 @@
 💎: 28
 🚀: 36
 🔨: 151
-📂: 36
+📂: 12
 ---
 # Theory of Everything (grammar)
 
