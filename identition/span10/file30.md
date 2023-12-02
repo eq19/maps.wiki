@@ -1,8 +1,8 @@
 ---
-💎: 40
+💎: 30
 🚀: 149
 🔨: 2
-📂: orgs
+📂: 40
 ---
 # Truncated Perturbation (span 10)
 
