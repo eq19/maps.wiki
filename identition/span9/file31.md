@@ -1,8 +1,8 @@
 ---
-💎: 42
+💎: 31
 🚀: 148
 🔨: 6
-📂: orgs
+📂: 42
 ---
 # Quadratic Polynomials (span 9)
 
