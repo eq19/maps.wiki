@@ -1,8 +1,8 @@
 ---
-💎: 50
+💎: 34
 🚀: 145
 🔨: 2
-📂: orgs
+📂: 50
 ---
 # Basic Transformation (span 6)
 
