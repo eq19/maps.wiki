@@ -2,7 +2,7 @@
 💎: 36
 🚀: 143
 🔨: 37
-📂: 56
+📂: 4
 ---
 # Parallel Universes (span 4)
 
