@@ -6,19 +6,11 @@
 ---
 # Prime Identity
 
-We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[₠Quantum](https://eq19.com/)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
-
-{% include list.liquid all=true %}
-
-This presentation was inspired by [theoretical works](https://github.com/eq19/eq19.github.io/files/13468466/OU1938-Y1.1.pdf) from _[Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)_ who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Pion)_ of strong nuclear force.
+{{ site.github.latest_release.body }}
 
 ## Addition Zones
 
 Here we would like to recompile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
-
-```tip
-{{ site.github.latest_release.body }}
-```
 
 ```note
 It is a taxicab number, and is variously known as Ramanujan's number and the Ramanujan-Hardy number, after an anecdote of the British mathematician _[GH Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)_ when he visited Indian mathematician _[Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan)_ in hospital _([Wikipedia](https://en.wikipedia.org/wiki/1729_(number)))_.
