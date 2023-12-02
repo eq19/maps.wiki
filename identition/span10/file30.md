@@ -1,7 +1,7 @@
 ---
 💎: 30
-🚀: 149
-🔨: 2
+🚀: 40
+🔨: 149
 📂: 10
 ---
 # Truncated Perturbation (span 10)
