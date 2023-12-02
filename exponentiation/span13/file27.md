@@ -2,7 +2,7 @@
 💎: 27
 🚀: 35
 🔨: 152
-📂: 35
+📂: 13
 ---
 # Grand Unified Theory (syntax)
 
