@@ -17,7 +17,7 @@ This presentation was inspired by [theoretical works](https://github.com/eq19/eq
 Here we would like to recompile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
 
 ```tip
-{{ docs.latest_release.body }}
+{{ site.github.latest_release.body }}
 ```
 
 ```note
