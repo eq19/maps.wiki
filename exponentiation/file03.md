@@ -5,7 +5,7 @@
 📂: 30
 ---
 
-# Exponentiation Zones (31-36)
+# Exponentiation Zones (30-36)
 
 Exponentiation is an operation involving two numbers, the base and the exponent or power. Exponentiation is written as ***b<sup>n</sup>***, where ***b*** is the base and ***n*** is the power.
 
