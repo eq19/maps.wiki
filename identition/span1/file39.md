@@ -24,6 +24,8 @@ The Klein bottleis in someways a 3D version of the Mobius strip and even though 
 
 ![Fiddler_crab_mobius_strip](https://github.com/eq19/eq19.github.io/assets/8466209/4e817847-439e-431c-830c-86baa87da064)
 
+![](https://user-images.githubusercontent.com/8466209/206978905-7df27d75-949c-489f-b499-00866cbd3110.png)
+
 [![Klein bottle](https://user-images.githubusercontent.com/8466209/228749672-e1db5df4-8843-4c73-b3a1-b16d21188c52.png)](https://ibmathsresources.com/2014/08/05/non-euclidean-geometry-v-theshapeoftheuniverse/)
 
 ## Twisted Universes
