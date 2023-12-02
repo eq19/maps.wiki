@@ -1,8 +1,8 @@
 ---
-💎: 66
+💎: 38
 🚀: 141
 🔨: 39
-📂: orgs
+📂: 66
 ---
 # Series Expansion (span 2)
 
