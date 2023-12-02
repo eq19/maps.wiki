@@ -2,7 +2,7 @@
 💎: 35
 🚀: 144
 🔨: 36
-📂: 54
+📂: 5
 ---
 # Hidden Dimensions (span 5)
 
