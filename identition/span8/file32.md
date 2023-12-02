@@ -2,7 +2,7 @@
 💎: 32
 🚀: 147
 🔨: 2
-📂: 44
+📂: 8
 ---
 # Fundamental Forces (span 8)
 
