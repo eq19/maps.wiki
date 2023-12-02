@@ -1,7 +1,7 @@
 ---
 💎: 8
-🚀: 160
-🔨: 15
+🚀: 15
+🔨: 160
 📂: 7
 ---
 # Power of **[168](https://www.eq19.com/intro/#tabulate-prime-by-%CF%801000168)** vs **[618](https://www.eq19.com/intro/#tabulate-prime-by-1000%CF%86618)**
