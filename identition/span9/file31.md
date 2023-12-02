@@ -1,7 +1,7 @@
 ---
 💎: 31
-🚀: 148
-🔨: 6
+🚀: 42
+🔨: 148
 📂: 9
 ---
 # Quadratic Polynomials (span 9)
