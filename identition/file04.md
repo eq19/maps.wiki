@@ -64,7 +64,14 @@ In order to propagate this annihilation and how they interact with each other we
 In physics, string theory is a theoretical framework in which the point-like particles of particle physics are replaced by ***one-dimensional objects*** called strings.
 
 ```warning
-The concept of eleven dimensions is a theoretical one in physics and cosmology, specifically in the realm of string theory and M-theory. ***These theories propose that our observable universe is made up of 11 dimensions, rather than the traditional three dimensions of length, width, and height, and the fourth dimension of time***. The additional dimensions are thought to be compactified or curled up, meaning that they are not directly observable by us in our everyday experience. ***As for the cosmic philosophy, it is important to note that these theories are still considered speculative and have not been proven through experimental evidence***. However, they do offer a new perspective on the nature of our universe and the _[fundamental forces](https://www.eq19.com/exponentiation/#fundamental-forces)_ that govern it. Some scientists and philosophers argue that these theories may provide new insights into the origins of the universe and the nature of reality itself. Ultimately, the concept of eleven dimensions is a fascinating area of study that continues to inspire new research and discoveries in the field of physics and cosmology. _(ChatGPT)_
+The concept of eleven dimensions is a theoretical one in physics and cosmology, specifically in the realm of string theory and M-theory.
+- ***These theories propose that our observable universe is made up of 11 dimensions, rather than the traditional three dimensions of length, width, and height, and the fourth dimension of time***.
+- The additional dimensions are thought to be compactified or curled up, meaning that they are not directly observable by us in our everyday experience.
+- ***As for the cosmic philosophy, it is important to note that these theories are still considered speculative and have not been proven through experimental evidence***.
+- However, they do offer a new perspective on the nature of our universe and the _[fundamental forces](https://www.eq19.com/exponentiation/#fundamental-forces)_ that govern it.
+- Some scientists and philosophers argue that these theories may provide new insights into the origins of the universe and the nature of reality itself. 
+
+Ultimately, the concept of eleven dimensions is a fascinating area of study that continues to inspire new research and discoveries in the field of physics and cosmology. _(ChatGPT)_
 ```
 
 ![M-theory](https://github.com/eq19/eq19.github.io/assets/8466209/38b6bb71-6e4b-4020-aa59-03d83873ffc5)
