@@ -1,7 +1,7 @@
 ---
 💎: 34
-🚀: 145
-🔨: 2
+🚀: 50
+🔨: 145
 📂: 6
 ---
 # Basic Transformation (span 6)
