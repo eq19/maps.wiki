@@ -2,7 +2,7 @@
 💎: 3
 🚀: 165
 🔨: 3
-📂: zone
+📂: 36
 ---
 
 # Exponentiation Zones (31-36)
