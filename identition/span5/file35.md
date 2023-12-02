@@ -1,8 +1,8 @@
 ---
-💎: 54
+💎: 35
 🚀: 144
 🔨: 36
-📂: orgs
+📂: 54
 ---
 # Hidden Dimensions (span 5)
 
