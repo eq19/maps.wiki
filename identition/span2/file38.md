@@ -2,7 +2,7 @@
 💎: 38
 🚀: 141
 🔨: 39
-📂: 66
+📂: 2
 ---
 # Series Expansion (span 2)
 
