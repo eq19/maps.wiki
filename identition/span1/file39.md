@@ -1,8 +1,8 @@
 ---
-💎: 68
+💎: 39
 🚀: 140
 🔨: 40
-📂: orgs
+📂: 68
 ---
 # Wormhole Theory (span 1)
 
