@@ -16,6 +16,10 @@ This presentation was inspired by [theoretical works](https://github.com/eq19/eq
 
 Here we would like to recompile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
 
+```tip
+{{ docs.latest_release.body }}
+```
+
 ```note
 It is a taxicab number, and is variously known as Ramanujan's number and the Ramanujan-Hardy number, after an anecdote of the British mathematician _[GH Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)_ when he visited Indian mathematician _[Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan)_ in hospital _([Wikipedia](https://en.wikipedia.org/wiki/1729_(number)))_.
 ```
