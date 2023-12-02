@@ -1,8 +1,8 @@
 ---
-💎: 36
+💎: 28
 🚀: 151
 🔨: 4
-📂: main
+📂: 36
 ---
 # Theory of Everything (grammar)
 
