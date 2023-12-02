@@ -299,7 +299,7 @@ Prime numbers are numbers that have only 2 factors: 1 and themselves.
 In conclusion, the number 1 is neither prime nor composite.
 ```
 
-***77 + (29+11) + (25+6) + 11 + 7 + 5 = 77+40+31+18+5 = 171***
+***(11x7) + (29+11) + (25+6) + (11+7) + (4+1) = 77+40+31+18+5 = 171***
 
 [![extended branes](https://github.com/eq19/eq19.github.io/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://www.eq19.com/identition/#partition-function)
 
