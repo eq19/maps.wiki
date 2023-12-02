@@ -1,8 +1,8 @@
 ---
-💎: 60
+💎: 37
 🚀: 142
 🔨: 38
-📂: orgs
+📂: 60
 ---
 # Vibrating Strings (span 3)
 
