@@ -2,7 +2,7 @@
 💎: 37
 🚀: 142
 🔨: 38
-📂: 60
+📂: 3
 ---
 # Vibrating Strings (span 3)
 
