@@ -2,7 +2,7 @@
 💎: 26
 🚀: 34
 🔨: 153
-📂: 34
+📂: 14
 ---
 # Electroweak Theory (parser)
 
