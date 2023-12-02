@@ -193,17 +193,7 @@ The modern (perturbative) quantum mechanical view of the fundamental forces othe
 To unify the interactions of this four (4) fundamental forces we assign a group of number from ***30 to 36*** reflect to the ***[fifth (5th) hexagon](https://www.eq19.com/exponentiation/#root-functions)*** of prime hexagons.
 
 ```warning
-Theories of everything (TOE), which integrate GUTs with a quantum gravity theory face a greater barrier, because no quantum gravity theories, which include string theory, loop quantum gravity, and twistor theory, have secured wide acceptance.
-- ***The four components*** of the Higgs field (squares) ***break the electroweak symmetry and interact with other particles to [give them mass](https://youtu.be/G0Q4UAiKacw), with three the components becoming part of the massive W and Z bosons (1-30)***.
-- ***The strong force is carried by eight proposed particles called gluons***, which are intimately connected to a quantum number called color, their governing theory is thus called ***quantum chromodynamics (31)***.
-- Some theories look for a graviton to complete the Standard Model list of force-carrying particles, while others, like loop quantum gravity, emphasize the possibility that ***time-space itself may have a quantum aspect to it (32)***.
-- Attempts to TOE show unification of the four forces called Grand Unified Theories (GUTs) and have been partially successful, with connections proven between weak forces in electroweak theory and ***quantum electrodynamics (33)***.
-- [The exchange of virtual pions](https://www.eq19.com/identition/#the-powers-of-pi) along with vector, rho and omega mesons, provides an explanation for ***the residual strong force between nucleons***. Allowed decays of the neutral Higgs boson, H, (circled) ***satisfy electroweak charge conservation (34)***.
-- ***[Unification of the strong force](https://www.eq19.com/addition/#18s-structure)*** is expected at such high energies that it cannot be directly tested, but it may have observable consequences in the following ***unobserved decay of the proton (35)***.
-- Pions are not produced in radioactive decay, but commonly are in ***high-energy collisions between hadrons***. Pions also ***result from some matter–antimatter annihilation events (36)***.
-- All types of pions are also produced in natural processes when high-energy cosmic-ray protons and other hadronic cosmic-ray components ***interact with matter in Earth's atmosphere (37-102)***.
-
-Although unification of forces is generally anticipated, ***much remains to be done to prove its validity*** _([College Physics 2e - Pdf](https://assets.openstax.org/oscms-prodcms/media/documents/College_Physics_2e-WEB_7Zesafu.pdf))_.
+{{ site.github.latest_release.body }}
 ```
 
 [![TOE](https://user-images.githubusercontent.com/36441664/274626323-c1547d51-169b-471e-99ce-ba060f3ab603.jpg)](https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_%28OpenStax%29/33%3A_Particle_Physics/33.06%3A_GUTs_-_The_Unification_of_Forces)
