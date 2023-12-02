@@ -2,7 +2,7 @@
 💎: 33
 🚀: 146
 🔨: 14
-📂: 48
+📂: 7
 ---
 # Elementary Particles (span 7)
 
