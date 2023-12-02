@@ -2,7 +2,7 @@
 💎: 29
 🚀: 150
 🔨: 5
-📂: 39
+📂: 11
 ---
 # The Extra Dimensions (span 11)
 
