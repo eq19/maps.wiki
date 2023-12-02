@@ -2,7 +2,7 @@
 💎: 2
 🚀: 166
 🔨: 2
-📂: 18
+📂: 1
 ---
 
 # Multiplication Zones (18-30)
