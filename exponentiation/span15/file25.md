@@ -2,7 +2,7 @@
 💎: 25
 🚀: 33
 🔨: 154
-📂: 16
+📂: 15
 ---
 # Electromagnetism (lexer)
 
