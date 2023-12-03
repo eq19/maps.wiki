@@ -1,87 +1,110 @@
 ---
-💎: 18
-🚀: 107
-🔨: 5
-📂: 25
+💎: 20
+🚀: 105
+🔨: 3
+📂: 27
 ---
-# Twisting (spin 8)
+# Exchange (spin 10)
 
 {% include list.liquid all=true %}
 
-## Reversal behaviour
-
-There are many other [prime curiousity](https://primes.utm.edu/curios/page.php?short=619) has been stated for this number 619 but [almost none](https://primes.utm.edu/curios/page.php?short=618) about 619-1 which is 618. 
-
-![(786) 618-FEED](https://github.com/eq19/eq19.github.io/assets/8466209/112ca4f3-983f-4ec4-b4ec-c75e9b4addae)
-
-There are set of sequence known as _[Fibonacci retracement](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20to%20the%20right.)_. For unknown reasons, these Fibonacci ratios seem to play a role in the _[stock market](https://www.eq19.com/exponentiation/#hexagonal-patterns)_, just as they do in nature. 
-
-```note
-The mathematically significant Fibonacci sequence defines a set of ratios known as _Fibonacci retracements_ which can be used to determine probable ***[entry and exit points](https://www.eq19.com/exponentiation/#parsering-structure)*** for the equities when paired with additional momentum. The Fibonacci retracement levels are 0.236, 0.382, ***0.618, and 0.786***.
-- The key Fibonacci ratio of 61.8% is found by dividing one number in the series by the number that follows it. For example, 21 divided by 34 equals 0.6176, and 55 divided by 89 equals about 0.61798.
-- The 38.2% ratio is discovered by dividing a number in the series by the number located two spots to the right. For instance, 55 divided by 144 equals approximately 0.38194.
-- The 23.6% ratio is found by dividing one number in the series by the number that is three places to the right. For example, 8 divided by 34 equals about 0.23529.
-- The 78.6% level is given by the _[square root](https://youtu.be/K-AvE0B1KMw)_ of 61.8%, while not officially a Fibonacci ratio, 0.5 is also commonly referenced (50% is derived not from the Fibonacci sequence but rather from the idea that on average stocks retrace half their earlier movements). _([Golden Ratio - Articles](https://www.fnb.co.za/blog/investments/articles/FibonacciandtheGoldenRatio/))_
-```
-
-[![Fibonacci retracement](https://user-images.githubusercontent.com/36441664/277129518-a7bfc713-40f5-47a5-9a1d-37c3e3fde1ff.png)](https://www.investopedia.com/ask/answers/05/fibonacciretracement.asp#:~:text=The%20key%20Fibonacci%20ratio%20of,two%20spots%20)
-
-They are used to determine critical points where an _[asset's momentum is likely to reverse](https://www.eq19.com/identition/#the-powers-of-10)_. This study cascade culminating in the Fibonacci digital root sequence (also period-24). 
-
-***(11-0)x3 + (18-11)x5 = 11x3 + 7x5 = 33 + 35 = 68***
-
-```
-$True Prime Pairs:
-(5,7$True Prime Pairs:
-(5,7), (11,13), (17,19)
+In mathematics, the rank of a partition is the number obtained by subtracting the number of parts in the partition from the largest part in the partition.
  
-layer | node | sub |  i  |  f.                                       MEC 30 / 2
-------+------+-----+-----+------      ‹------------------------------ 0 {-1/2}
-      |      |     |  1  | --------------------------
-      |      |  1  +-----+                           |    
-      |  1   |     |  2  | (5)                       |
-      |      |-----+-----+                           |
-      |      |     |  3  |                           |
-  1   +------+  2  +-----+----                       |
-      |      |     |  4  |‹-- ∆19 = f(1000th) √      |
-      |      +-----+-----+                           |
-      |  2   |     |  5  | (7)                       |
-      |      |  3  +-----+                           |
-      |      |     |  6  |                          11s ‹-- ∆28 = (71-43)
-------+------+-----+-----+------      } (36)         |
-      |      |     |  7  |                           |
-      |      |  4  +-----+                           |
-      |  3   |     |  8  | (11)                      |
-      |      +-----+-----+                           |
-      |      |     |  9  |‹-- ∆9 = ∆18/2 = (89-71)/2 |
-  2   +------|  5* +-----+-----                      |
-      |      |     |  10 |                           |
-      |      |-----+-----+                           |
-      |  4   |     |  11 | (13) --------------------- 329 = f(10000) √
-      |      |  6  +-----+            ‹------------------------------ 15 {0}
-      |      |     |  12 |---------------------------
-------+------+-----+-----+------------               |
-      |      |     |  13 |                           |
-      |      |  7  +-----+                           |
-      |  5   |     |  14 | (17)                      |
-      |      |-----+-----+                           |
-      |      |     |  15 |‹-- 2x∆9 = ∆18 = (61-43)   | 7s ‹-- ∆24 = (43-19)
-  3*  +------+  8  +-----+-----       } (36)         |
-      |      |     |  16 |                           |
-      |      |-----+-----+                           |
-      |  6   |     |  17 | (19)                      |
-      |      |  9  +-----+                           |
-      |      |     |  18 | -------------------------- 168 = π(1000) √
-------|------|-----+-----+-----  ∆37 = ∆18+∆19 = ∆28+∆9 = 786  ‹---- 30 {+1/2}
+```note
+The concept was introduced by [Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson)in a paper published in the journal [Eureka](https://en.wikipedia.org/wiki/Eureka_(University_of_Cambridge_magazine)). It was [presented](https://en.wikipedia.org/wiki/Rank_of_a_partition#cite_note-Dyson-1) in the context of a study of certain [congruence](https://en.wikipedia.org/wiki/Congruence_relation) properties of the [partition function](https://en.wikipedia.org/wiki/Partition_function_(number_theory)) discovered by the Indian mathematical genius [Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan). _([Wikipedia](https://e
+n.wikipedia.org/wiki/Rank_of_a_partition))_
 ```
 
-The 619 is the **114th prime**. By the _[True Prime Pairs](#true-prime-pairs)_ it is laid on the last index of 6 with prime 19 where as **6x19** is also 114. Let's put 19 hexagons within the 3 layers. 
+[![Rank_of_a_partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
+
+![](https://user-images.githubusercontent.com/36441664/275302565-33186ad7-adf7-4ce3-baa5-c5359d7aa90d.png)
+
+## Scalar Superfield
+
+![image](https://github.com/eq19/eq19.github.io/assets/8466209/b19ef4e9-a83a-4ea1-9d0c-d5af593a7857)
+
+[![image](https://github.com/eq19/eq19.github.io/assets/8466209/5bab3597-d90c-4a7c-95ec-e0f0d54059f2)](https://www.elitarotstrickingly.com/blog/the-tarot-of-eli-llc-major-arcana-thoth-tarot-atu-iv-the-emperor-the-37563431-a4fb-4d3b-ba5e-275b310dd20b)
+
+One must therefore imagine scenarios in which these extra dimensions would not be observed in experiments so one of solution would be [truncated approach](https://arxiv.org/pdf/2101.07678).
+
+![a-tree-maze-7](https://github.com/eq19/eq19.github.io/assets/8466209/c26ff8b9-1f62-4f2d-9934-7714e8dbd300)
 
 ```note
-[_TON ***618***_](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4) is the largest black hole in the universe. It’s so large that it has pioneered the classification of “[Ultramassive black hole](https://en.wikipedia.org/wiki/List_of_most_massive_black_holes#List),” with Solar Mass of ***66*** trillion of our suns! Boasts an extremely high gravitational pull as a result of inspiring mass, and might have been formed by the merging of more than one black hole in the past _([Largest.org](https://largest.org/nature/black-holes/))_.
+“Eliason’s work has been both praised and criticized within the academic community. Some scholars have praised his innovative approach to the study of the Torah and the insights that it has yielded. Others have criticized his methods as being overly subjective and lacking in scientific rigor. _([Torah Geometry](https://allmynoodles.com/torah-geometry/))_
 ```
 
-***786 - 618 = 168 = π(1000)***
+[![dreidel-letters-3](https://github.com/eq19/eq19.github.io/assets/8466209/2d7fa031-745c-4c8f-98a3-a1704c3007c8)](https://allmynoodles.com/torah-geometry/)
 
-[![entry and exit point](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)](https://www.eq19.com/exponentiation/#parsering-structure)
+Despite the controversy surrounding his work, Eric Eliason’s Torah geometry and gematria remain a fascinating subject of study for those interested in the mysteries of religious texts and the ways in which they can be interpreted and understood.
 
+## Triangular Wave
+
+![a-triangle-sandwich-3](https://github.com/eq19/eq19.github.io/assets/8466209/4dbd4199-685a-4a1a-a0f1-c6d9343349d7)
+
+## ![](https://user-images.githubusercontent.com/8466209/225824209-ba2b9fe0-1a29-4208-940e-3351243ab0ba.png)
+
+```
+Sub  | i  |  β  | f   
+=======+====+=====+=======  ===   ===   ===   ===   ===   ===
+ 1:1:0 | 1  |   1 | 2 {71}   1     1     |     |     |     |
+-------+----+-----+-------  ---   ---    |     |     |     |
+ 1:2:1 | 2  |   2 | 3 {71}         |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:2:2 | 3  |   3 |                |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:3:3 | 4  |   4 |                |     |     |     |     |  
+-------+----+-----+----            |     |     |     |     |
+ 1:3:4 | 5  |   5 |                |     |     |     |     |
+-------+----+-----+----            9     1‘    |    Δ100   |
+*1:3:5 | 6  |   6 |                |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:4:6 | 7  |   7 |                |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+ 1:4:7 | 8  |   8 |                |     |     |     |     |
+-------+----+-----+----            |     |     |     |     |
+*1:4:8 |{9} |   9 | 15 = 9 + 6 √   |     |     |     |     | ← 15 ✓
+-------+----+-----+----            |     |     |     |     |
+*1:4:9 |{10}|  10 | 19 = 9 + 10 √  |     |     |     |     |
+=======+====+=====+====           ===   ---    1"   ---    |
+ 2:1:0 | 11 |  20 | 20 = 19 + log 10 √   |     |     |     |
+-------+----+-----+----                  |     |     |     |
+ 2:2:1 | 12 |  30 |                      |     |     |     |
+-------+----+-----+----                  |     |     |     |
+*2:2:2 | 13 |  40 |                      |     |     |     |
+-------+----+-----+----                  |     |     |     |
+*2:3:3 | 14 |  50 |                      |     |     |     |
+-------+----+-----+----                  |     |     |     |
+ 2:3:4 | 15 |  60 |                      9‘    |   Δ200  Δ600
+-------+----+-----+----                  |     |     |     |
+*2:3:5 | 16 |  70 |                      |     |     |     |
+-------+----+-----+----                  |     |     |     |
+*2:4:6 | 17 |  80 |                      |     |     |     |
+-------+----+-----+----                  |     |     |     |
+ 2:4:7 |{18}|  90 | 32 = 26 + 6 √        |     |     |     |← 32 = 31 + ∆1✓
+-------+----+-----+----                  |     |     |     |
+*2:4:8 |{19}| 100 | 36 = 26 + 10 √       |     |     |     |
+=======+====+=====+====                 ===   ---   ---    |
+*2:4:9 | 20 | 200 | 38 = 36 + log 100 √        |     |     |
+-------+----+-----+----                        |     |     |
+ 3:1:0 | 21 | 300 |                            |     |     |
+-------+----+-----+----                        |     |     |
+ 3:2:1 | 22 | 400 |                            |     |     |
+-------+----+-----+----                        |     |     |
+*3:2:2 | 23 | 500 |                            |     |     |
+-------+----+-----+----                        |     |     |
+*3:3:3 | 24 | 600 |                            9"  Δ300    |
+-------+----+-----+----                        |     |     |
+ 3:3:4 | 25 | 700 |                            |     |     |
+-------+----+-----+----                        |     |     |
+*3:3:5 | 26 | 800 |                            |     |     |
+-------+----+-----+----                        |     |     |
+*3:4:6 | 27 | 900 | 46 = 40 + 6 √              |     |     |← 46 = 45 + ∆1 ✓
+-------+----+-----+----                        |     |     |
+ 3:4:7 |{28}|1000 | 50 = 68 - 18 = 40 + 10 √   |     |     |
+=======+====+=====+====                       ===  ====  ----
+*3:4:8 |{29}|2000 | 68 = 71 - log 1000 √           Δ600  Δ300
+=======+====+=====+====                                  ====
+ 3:4:9 |{30}|3000 |{71}                                  Δ900   
+```
+
+![](https://github-production-user-asset-6210df.s3.amazonaws.com/8466209/259260187-bde2248a-2feb-4c4b-85fe-f75de640775d.png)
