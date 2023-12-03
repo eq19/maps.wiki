@@ -1,11 +1,11 @@
 ---
 💎: 4
-🚀: 37
+🚀: 36
 🔨: 167
 📂: 3
 ---
 
-# Identition Zones (37-102)
+# Identition Zones (36-102)
 
 Identition is defined for a complex operation by extending one of the definitions of the exponential function from real exponents to complex exponents.
 
