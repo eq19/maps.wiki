@@ -1,10 +1,10 @@
 ---
 💎: 28
-🚀: 36
+🚀: 37
 🔨: 151
 📂: 12
 ---
-# Theory of Everything (grammar)
+# Theory of Everything (span 12)
 
 {% include list.liquid all=true %}
 
