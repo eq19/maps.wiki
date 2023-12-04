@@ -1,2 +1,2 @@
-* [[HOME|file00]]
+* [[Prime Identity|Home]]
 * [[Addition Zones (0-18)|file01]]
