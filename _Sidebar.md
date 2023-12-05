@@ -4,7 +4,7 @@
 0. [[Primes Platform|3]]
 0. [[Δ(19 vs 18) Scenario|4]]
 0. [[Power of 168 vs 618|5]]
-0. [[The Scheme 13:9|6]]
+0. [[The Scheme of 13:9|6]]
 0. [[Prime Recycling ζ(s)|7]]
 0. [[The Implementation|8]]
 0. [[Multiplication Zones (18-30)|9]]
