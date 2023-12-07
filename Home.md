@@ -184,3 +184,12 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 See that there are multiple repetition from addition to multiplication which may lead up to the concept of [11th-dimension](https://www.eq19.com/identition/#extra-dimensions). This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
+
+**[₠Quantum Project](https://github.com/eq19)**   
+Copyright © 2022 All rights reserved.
+
+Reference:
+* [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
+* [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
+* [The Prime Hexagon](https://www.hexspin.com/)
+* [The Primes Demystified](https://www.primesdemystified.com/First1000Primes.html)
