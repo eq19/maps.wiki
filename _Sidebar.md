@@ -26,7 +26,7 @@
 0. [[Electroweak Theory (parser)|25]]
 0. [[Grand Unified Theory (syntax)|26]]
 0. [[Identition Zones (36-102)|27]]
-0. [[Theory of Everything (span 12)|28]]
+0. [[Theories Of Everything (span12)|28]]
 0. [[The Extra Dimensions (span 11)|29]]
 0. [[Truncated Perturbation (span 10)|30]]
 0. [[Quadratic Polynomials (span 9)|31]]
