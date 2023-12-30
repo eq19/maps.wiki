@@ -84,3 +84,5 @@ The Prime Recycling ζ(s):
 |         102 -› 29:18| 50  | 50(68) ---------> Δ18                           |
 ----------------------+-----+                                                ---
 ```
+
+![](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)
