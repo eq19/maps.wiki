@@ -24,7 +24,7 @@ Scheme 13:9
            {43}
 ```
 
-![](https://user-images.githubusercontent.com/36441664/274339509-913c39a3-9fdf-4a02-91da-7bc7b746db27.png)
+![](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)
 
 ```py
 $True Prime Pairs:
