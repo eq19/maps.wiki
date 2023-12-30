@@ -38,36 +38,6 @@ True Prime Pairs:
 |-------- Bosons --------|----------- Fermions --------|-Gs-|
 ```
 
-```py
-Scheme:
- 168 + 329 + 289 = 786
- d(786) = d(7+8+6) = d(21) = d(3)
- 10+29+109+(109-100)²+100x10=π(10000)
- 
- Modulus:
-  30  «   60  »  90
-  |       |       |
- 3:29 « 1:6:8 » 28:9
- └── 3 + └── 6  + └── 9 = 18
- 
- |       2'     |        3'         |              5'              |               7'             |
- |--------------|-------------------|------------------------------|------------------------------|
- |     lexering = π(1000)           |                    parsering = 1000/Φ                       |
- |--------------|-------------------|------------------------------|------------------------------|
- |   mapping    |     feeding       |          syntaxing           |          grammaring          |
- +----+----+----+----+----+----+----+----+----+-----+----+----+----+----+----+-----+----+----+----+
- | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 |  39 | 40 | 41 | 42 | 43 | 44 | 45  | 46 | 47 | 48 |
- +----+----+----+----+----+----+----+----+----+-----+----+----+----+----+----+-----+----+----+----+
- |  2 | 60 | 40 | 1  | 30 | 30 | 5  | 1  | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
- +----+----+----+----+----+----+----+----+----+-----+----+----+----+----+----+-----+----+----+----+
- |  ° |ΔΔΔΔ  ΦΦ | •    ΔΔ   ΔΔ   ¤  | •    ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
- 
- |----- 102  ---|-------  66  ------|-------- 329 = 7 x 47 --------|- 289 = (8+9)² = 2 & (2³+9²) -|
- |---2x3x(8+9)--|---- 2x3x(2+9) ----|---- (1+2) & (2x9)+(2+9) -----|------ 2 & (8x9)+(8+9) -------|
- |--------- 168 = π(1000) ----------|------ 1229 = π(10000) -------|------ π(89²) = 1000 ---------|
- |--------- 168 = π(618xΦ) ---------|--------------- 618 = 1000/Φ = 1000x1000/1618 ---------------|
- ```
-
 <table>
 <tr><th rowspan="3">[[Bagan#Implementasi|Bagan]]</th><th rowspan="3">[[Diagram]]</th><th colspan="2">[[Internal|https://github.com/chetabahana/skema/wiki]]</th><th colspan="6">[[Mapping#Interaksi|Interface]]</th><th colspan="2">[[Github-API|Eksternal]]</th><th rowspan="3">[[All|https://marketleader.github.io/#bagan-projek]]</th></tr>
 <tr><th rowspan="2" textAlign='center' verticalAlign='middle'>[[Get|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]</th><th rowspan="2">[[&nbsp;Input&nbsp;|https://github.com/chetabahana]]</th><th colspan="3">[[Mapping#Internal|Interaksi Input (Query)]]</th><th colspan="3">[[Mapping#Eksternal|Interaksi Output (Result)]]</th><th rowspan="2">[[Output|https://chetabahana.github.io/]]</th><th rowspan="2">[[GitHub-Actions|Set]]</th></tr>
