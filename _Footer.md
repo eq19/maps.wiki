@@ -37,6 +37,8 @@ $True Prime Pairs:
 |-------- Bosons --------|----------- Fermions --------|-Gs-|
 ```
 
+![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
+
 ```py
 The Prime Recycling ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...**infinity**
