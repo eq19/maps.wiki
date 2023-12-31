@@ -8,7 +8,7 @@
 0. [[The Scheme of 13:9|7]]
 0. [[The Implementation|8]]
 0. [[Multiplication Zones (18-30)|9]]
-0. [[Scenarios (spin 2)|10]]
+0. [[Parameters (spin 2)|10]]
 0. [[Feeding (spin 3)|11]]
 0. [[Entrypoint (spin 4)|12]]
 0. [[Mapping (spin 5)|13]]
