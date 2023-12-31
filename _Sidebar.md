@@ -9,7 +9,7 @@
 0. [[The Implementation|8]]
 0. [[Multiplication Zones (18-30)|9]]
 0. [[Certain Parameters (spin 1)|10]]
-0. [[Feeding (spin 2)|11]]
+0. [[Angular Momentum (spin 2)|11]]
 0. [[Entrypoint (spin 3)|12]]
 0. [[Mapping (spin 4)|13]]
 0. [[Keyring (spin 5)|14]]
