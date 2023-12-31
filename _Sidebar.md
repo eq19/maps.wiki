@@ -14,7 +14,7 @@
 0. [[Mapping (spin 4)|13]]
 0. [[Keyring (spin 5)|14]]
 0. [[The Search of Graviton (spin 6)|15]]
-0. [[Twisting Retracement(spin 7)|16]]
+0. [[Twisting Retracement (spin 7)|16]]
 0. [[Recycling (spin 8)|17]]
 0. [[Exchange (spin 9)|18]]
 0. [[Runners (spin 10)|19]]
