@@ -13,7 +13,7 @@
 0. [[Entrypoint (spin 3)|12]]
 0. [[Mapping (spin 4)|13]]
 0. [[Keyring (spin 5)|14]]
-0. [[Graviton (spin 6)|15]]
+0. [[The Search of Graviton (spin 6)|15]]
 0. [[Twisting (spin 7)|16]]
 0. [[Recycling (spin 8)|17]]
 0. [[Exchange (spin 9)|18]]
