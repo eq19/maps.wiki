@@ -39,6 +39,7 @@ The True Prime Pairs:
 |--------- {53} ---------|---- {48} ----|---- {48} ----|---- {43} ----|
 |---------- 5¤ ----------|------------ {96} -----------|----- 3¤ -----|
 |-------- Bosons --------|---------- Fermions ---------|-- Gravitons--|
+      13 variations               48 variations          11 variations 
 ```
 
 ![](https://user-images.githubusercontent.com/8466209/225589915-8f7690c8-4c17-4232-be51-63e79efb2c51.png)
