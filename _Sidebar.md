@@ -11,7 +11,7 @@
 0. [[Certain Parameters (spin 1)|10]]
 0. [[The Angular Momentum (spin 2)|11]]
 0. [[Entrypoint of Momentum (spin 3)|12]]
-0. [[Mapping (spin 4)|13]]
+0. [[The Mapping of Spacetime (spin 4)|13]]
 0. [[Similar Order of Magnitude (spin 5)|14]]
 0. [[The Search for The Graviton (spin 6)|15]]
 0. [[Twisting Retracement (spin 7)|16]]
