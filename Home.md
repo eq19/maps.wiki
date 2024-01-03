@@ -179,7 +179,7 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 An Independent claim is also included for the localization and determination of (I), or their material structures, by graphical representation of base sequences on various media, based on the new assignments and the derived vibrations and amplitudes _(Open Patent Data [DE19991049059](https://www.surechembl.org/document/DE-19949059-A1))_.
 ```
 
-![](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)
+[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://github.com/eq19/eq19.github.io/files/13814949/DE102011101032A9.pdf)
 
 See that there are multiple repetition from addition to multiplication which may lead up to the concept of [11th-dimension](https://www.eq19.com/identition/#extra-dimensions). This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 
