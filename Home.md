@@ -167,7 +167,7 @@ The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://gis
 
 The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
 
-```tip
+```note
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
@@ -176,7 +176,7 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
 ```tip
-An Independent claim is also included for the localization and determination of (I), or their material structures, by graphical representation of base sequences on various media, based on the new assignments and the derived vibrations and amplitudes _(Open Patent Data [DE19991049059](https://www.surechembl.org/document/DE-19949059-A1))_.
+An Independent claim is also included for the localization and determination, or their material structures, by graphical representation of base sequences on various media, based on the new assignments and the derived vibrations and amplitudes.
 ```
 
 [![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://github.com/eq19/eq19.github.io/files/13814949/DE102011101032A9.pdf)
