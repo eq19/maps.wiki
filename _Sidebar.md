@@ -3,7 +3,7 @@
 0. [[True Prime Pairs|2]]
 0. [[Primes Platform|3]]
 0. [[Pairwise Scenario|4]]
-0. [[Power of 168 vs 618|5]]
+0. [[Power of Magnitude|5]]
 0. [[Prime Recycling ζ(s)|6]]
 0. [[The Pairwise Disjoint|7]]
 0. [[Physical Implementation|8]]
