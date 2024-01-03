@@ -6,7 +6,7 @@
 0. [[Power of 168 vs 618|5]]
 0. [[Prime Recycling ζ(s)|6]]
 0. [[The Scheme of 13:9|7]]
-0. [[The Implementation|8]]
+0. [[Physical Implementation|8]]
 0. [[Multiplication Zones (18-30)|9]]
 0. [[Elementary Particles (spin 1)|10]]
 0. [[The Angular Momentum (spin 2)|11]]
