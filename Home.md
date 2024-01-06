@@ -184,7 +184,7 @@ See that there are multiple repetition from addition to multiplication which may
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
 
 **[eQuantum Project](https://github.com/eq19)**   
-Copyright © 2022-2024
+Copyright © 2023-2024
 
 Reference:
 * [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
