@@ -8,7 +8,7 @@
 0. [[The Prime Recycling ζ(s)|7]]
 0. [[Implementation in Physics|8]]
 0. [[Multiplication Zones (18-30)|9]]
-0. [[Elementary Particles (spin 1)|10]]
+0. [[Symmetrical Breaking (spin 1)|10]]
 0. [[The Angular Momentum (spin 2)|11]]
 0. [[Entrypoint of Momentum (spin 3)|12]]
 0. [[The Mapping of Spacetime (spin 4)|13]]
