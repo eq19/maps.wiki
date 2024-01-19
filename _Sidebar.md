@@ -22,7 +22,7 @@
 0. [[Exponentiation Zones (30-36)|21]]
 0. [[Chromodynamics (maps)|22]]
 0. [[Quantum Gravity (feed)|23]]
-0. [[The Electrodynamic (lexer)|24]]
+0. [[Electrodynamics (lexer)|24]]
 0. [[Electroweak Theory (parser)|25]]
 0. [[Grand Unified Theory (syntax)|26]]
 0. [[Identition Zones (36-102)|27]]
