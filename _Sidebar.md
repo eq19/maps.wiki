@@ -20,7 +20,7 @@
 0. [[The Mapping Order (spin 10)|19]]
 0. [[Magnitude Order (spin 11)|20]]
 0. [[Exponentiation Zones (30-36)|21]]
-0. [[Weak Forces (maps)|22]]
+0. [[Electrodynamics (maps)|22]]
 0. [[Quantum Gravity (feed)|23]]
 0. [[Chromodynamics (lexer)|24]]
 0. [[Electroweak Theory (parser)|25]]
