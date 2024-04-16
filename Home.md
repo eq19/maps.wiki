@@ -176,7 +176,7 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 See that there are multiple repetition from addition to multiplication which may lead up to the concept of [11th-dimension](https://www.eq19.com/identition/#extra-dimensions). This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
 ```
 
-[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://github.com/eq19/eq19.github.io/files/13814949/DE102011101032A9.pdf)
+[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/addition/)
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
 
