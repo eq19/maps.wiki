@@ -173,7 +173,7 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
 ```tip
-See that there are multiple repetition from addition to multiplication which may lead up to the concept of [11th-dimension](https://www.eq19.com/identition/#extra-dimensions). This path is being applied as you can find on the left sidebar. (Please change the view to desktop mode if you are on mobile browser).
+{{ site.github.latest_release.body }}
 ```
 
 [![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/addition/)
