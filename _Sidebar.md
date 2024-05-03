@@ -37,6 +37,6 @@
 0. [[Parallel Universes (span 4)|36]]
 0. [[Vibrating Strings (span 3)|37]]
 0. [[Series Expansion (span 2)|38]]
-0. [[Wormhole Theory (span 1)|68]]
+0. [[Wormhole Theory (span 1)|68|]]
 
 0. (total pages)
