@@ -188,5 +188,5 @@ Copyright © 2023-2024
 Reference:
 * [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
 * [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
-* [The Prime Hexagon](https://www.hexspin.com/)
+* [The Prime Hexagon](https://youtu.be/fQL4KRH3wUQ)
 * [The Primes Demystified](https://www.primesdemystified.com/First1000Primes.html)
