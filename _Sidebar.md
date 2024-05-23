@@ -13,7 +13,7 @@
 0. [[Entrypoint of Momentum (spin 10)|21|]]
 0. [[The Mapping of Spacetime (spin 11)|22|]]
 0. [[Similar Order of Magnitude (spin 12)|23|]]
-0. [[The Search for Graviton (spin 13)|24|]]
+0. [[Searching for The Graviton (spin 13)|24|]]
 0. [[Elementary Retracements (spin 14)|25|]]
 0. [[The Recycling Momentum (spin 15)|26|]]
 0. [[Exchange Entrypoint (spin 16)|27|]]
