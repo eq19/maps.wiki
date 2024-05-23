@@ -15,7 +15,7 @@
 0. [[Similar Order of Magnitude (spin 12)|23|]]
 0. [[Searching for The Graviton (spin 13)|24|]]
 0. [[Elementary Retracements (spin 14)|25|]]
-0. [[The Recycling Momentum (spin 15)|26|]]
+0. [[Recycling of Momentum (spin 15)|26|]]
 0. [[Exchange Entrypoint (spin 16)|27|]]
 0. [[The Mapping Order (spin 17)|28|]]
 0. [[Magnitude Order (spin 18)|29|]]
