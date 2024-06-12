@@ -152,7 +152,7 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 
 On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
 
-Or may be [start again from the Euleur Function](https://youtu.be/FCpRl0NzVu4).
+Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
 
 ## Identition Zones
 
