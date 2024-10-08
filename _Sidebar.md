@@ -19,7 +19,7 @@
 0. [[Exchange Entrypoint (spin 16)|27|]]
 0. [[The Mapping Order (spin 17)|28|]]
 0. [[Magnitude Order (spin 18)|29|]]
-0. [[Numerical Symmetries(30-36)|30|]]
+0. [[Numerical Symmetries (30-36)|30|]]
 0. [[Electrodynamics (maps)|31|]]
 0. [[Quantum Gravity (feed)|32|]]
 0. [[Chromodynamics (lexer)|33|]]
