@@ -1,6 +1,6 @@
-We analyze the inference process of dynamic and observe that the dynamic tensor shapes and control flow hinder by prime numbers
+## Primed Platforms
 
-{% include list.liquid all=true %}
+We analyze the inference process of dynamic and observe that the dynamic tensor shapes and control flow hinder by prime numbers
 
 See [this paper](https://github.com/user-attachments/files/17277693/s11390-021-1161-y.pdf) for a discussion of the challenges imposed by dynamic shapes and one project's approach to addressing them.
 
