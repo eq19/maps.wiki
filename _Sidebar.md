@@ -1,4 +1,4 @@
-0. [[Prime Unit Identity|Home|]]
+0. [[Primes Platform|Home|]]
 0. [[Dynamic Shape (0-18)|1|]]
 0. [[True Prime Pairs|2|]]
 0. [[Primes Platform|3|]]
