@@ -1,4 +1,4 @@
-## Primed Platforms
+## Primes Platforms
 
 We analyze the inference process of dynamic and observe that the dynamic tensor shapes and control flow hinder by prime numbers
 
